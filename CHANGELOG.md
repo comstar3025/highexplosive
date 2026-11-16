@@ -25,6 +25,45 @@ record those commits do not carry.
 
 ---
 
+## v1.80 — Tactical Scenario Simulator · 16 Nov 2026
+
+8,895,886 bytes · `5e53615085d9eadd8dcd0f5c3efbe235`
+Rollback: v1.79, `61920cabea919aab1f216fe70cc51744`, with v1.79's `units-db.json`
+
+1. **Battles told as several fights** have one record per fight, each with its
+   own link; the battle's link still works.
+2. **The record's people** fight in their own formations; a senior officer
+   leads his side's Command formation.
+3. **Every side has a shape**: a company, Trinary, Level III or maniple, or
+   "Elements of" the formation above it; formations named in each realm's own
+   style.
+4. **Crews lean to their command's printed experience.**
+5. **The Stand-up Fight**: duels and Scale 1 sheets are fought on one map to the
+   last machine standing; Clan against Clan may be a Trial in the Circle of
+   Equals.
+6. **The record**: corrected from print; about 1,250 printed force names tied
+   to the right command.
+7. **The sheet**: the Instructor's notes show at every clearance; straight
+   quotation marks throughout.
+
+**Data.** One new units database on R2, `units-db-v1.80-2435c293.json.gz`
+(1,473,784 bytes, 3,613 battles), named by a new `units-db.json`. The
+order-of-battle database is unchanged. `units-db-v1.79-071a86d9.json.gz` stays
+on R2 for the v1.79 rollback.
+
+**What this does to old links.** With the year pinned, 40 sheets against v1.79
+kept their world, year and sides on 38 of 40; the other two now land on new
+records. The line under the heading is reworded on some sheets.
+
+*Measured on the byte-identical file, with the data files served beside it:*
+four data requests on a cold load and still four after five sheets; 418 crews on
+40 sheets, none empty; 0 page errors. With v1.79's manifest the page runs on
+v1.79's data; with none, the export reads *"Cannot export: database did not
+load"*. Same seed twice from cold is identical, and the button row holds at
+1180, 768 and 390px.
+
+---
+
 ## v1.79 — Tactical Scenario Simulator · 9 Nov 2026
 
 8,651,056 bytes · `61920cabea919aab1f216fe70cc51744`
