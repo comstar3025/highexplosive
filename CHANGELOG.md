@@ -25,6 +25,55 @@ record those commits do not carry.
 
 ---
 
+## v1.82 — Tactical Scenario Simulator · 23 Nov 2026
+
+3,557,025 bytes · `1723963ec0f56a5fd9b7bc2af405b48a`
+Rollback: v1.80, `5e53615085d9eadd8dcd0f5c3efbe235`, with v1.80's `units-db.json`
+and `oob-db.json`. v1.81 (20 Nov, `48f6aa8bdf7c4eab7b4f5378f9d9eb95`) was cut but
+never published; its changes go out here.
+
+1. **The page and its data are separate files.** The world data, the record and
+   the order of battle are three databases on R2, each named by its own
+   manifest (`world-db.json`, `units-db.json`, `oob-db.json`) and each carrying
+   its version. The page is a third of v1.80's size. The Notes and the Share
+   menu show the page version and the data's date.
+2. **The record box** (v1.81): search the records by world, year or command;
+   pick one and the sheet is built from it.
+3. **Worlds and time** (v1.81): who holds a world is read month by month; a free
+   sheet draws its month.
+4. **The record**: about 1,500 records name their commands (v1.81); 810
+   duplicates merged (v1.81); 167 engagements from the Technical Readouts' unit
+   histories and 150 from novel fights; fights inside one realm; 37 duels.
+5. **Forces**: hired commands fight for an employer their postings name
+   (v1.81); every record sheet is fitted to its Scale; a named person's skill
+   from print, then his command's rating, then his rank.
+6. **MegaMek 0.51.01.8's units and availability**: 11,254 units.
+7. **The sheet**: no middle dots (v1.81); sides told apart where their headings
+   would read the same.
+
+**Data.** Three new databases on R2: `world-db-v1.82-e42012b7.json.gz`
+(1,594,017 bytes, new), `units-db-v1.82-7bc0ddb4.json.gz` (1,619,219 bytes,
+4,455 battles) and `oob-db-v1.82-d1de8505.json.gz` (5,546,481 bytes, 11,254
+units), each named by its manifest. `units-db-v1.80-2435c293.json.gz` and
+`oob-db-15314060cf29.json.gz` stay on R2 for the v1.80 rollback.
+
+**What this does to old links.** v1.80 links draw differently: with the year
+pinned, 9 of 40 sheets kept their world, year and sides, and 18 of 40 their
+sides. The record grew from 3,613 battles to 4,455 and was rebuilt across two
+releases.
+
+*Measured on the byte-identical file, with the data files served beside it:*
+six data requests on a cold load (three manifests, three databases) and still
+six after five sheets; 439 crews on 40 sheets, none empty; 0 page errors. With
+v1.80's record and order of battle and v1.82's world data the page runs (the
+window between the push and the last two manifests); with no world data it says
+*"The world records did not arrive, so there is nothing to draw on."* and draws
+nothing. The v1.80 page runs on v1.82's record and order of battle, so a
+page-only rollback is safe. Same seed twice from cold is identical, and no
+horizontal scroll at 1180, 768 and 390px.
+
+---
+
 ## v1.80 — Tactical Scenario Simulator · 16 Nov 2026
 
 8,895,886 bytes · `5e53615085d9eadd8dcd0f5c3efbe235`
