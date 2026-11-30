@@ -25,6 +25,43 @@ record those commits do not carry.
 
 ---
 
+## v1.83 — Tactical Scenario Simulator · 30 Nov 2026
+
+3,733,586 bytes · `546c733dc732ddccc0963b5d4ac99561`
+Rollback: v1.82, `1723963ec0f56a5fd9b7bc2af405b48a`, with v1.82's three manifests
+(record `units-db-v1.82-7bc0ddb4`, the one live; the 25 Nov data update
+`4e6ca355` was never uploaded).
+
+1. **The order of battle from the record**: only people the record puts in the
+   fight are seated; what the record says must be on the table is always
+   fielded; the commander of record leads; 'Mechs only.
+2. **The record**: about 330 people recorded as fighting in person, about 100
+   printed 'Mechs added to their riders; missions from print on about 350
+   records; a firm month range or part of the year in the head.
+3. **Worlds**: printed populations; leanings toward the weather and ground
+   print describes; a sentence from print on 84 worlds.
+4. **The page**: Settings hide sections of the sheet, dismiss or recall the
+   staff, and switch the stamps on; Copy for Discord.
+
+**Data.** Three new databases on R2: `world-db-v1.83-4a6d08f1.json.gz`
+(1,614,552 bytes), `units-db-v1.83-b6998b06.json.gz` (1,686,450 bytes, 4,444
+battles) and `oob-db-v1.83-d1de8505.json.gz` (5,546,481 bytes, the same content
+as v1.82's under its v1.83 name), each named by its manifest. v1.82's three
+stay on R2 for the rollback.
+
+**What this does to old links.** With the year pinned, 40 sheets against v1.82
+kept their world, year and sides on 19 of 40.
+
+*Measured on the byte-identical file, with the data files served beside it:*
+six data requests on a cold load and still six after five sheets; 420 crews on
+40 sheets, none empty; 0 page errors. With v1.82's three databases the page
+runs, and the v1.82 page runs on v1.83's, so the order of push and manifests is
+safe either way; with no world data it says *"The world records did not arrive,
+so there is nothing to draw on."* Same seed twice from cold is identical, and no
+horizontal scroll at 1180, 768 and 390px.
+
+---
+
 ## v1.82 — Tactical Scenario Simulator · 23 Nov 2026
 
 3,557,025 bytes · `1723963ec0f56a5fd9b7bc2af405b48a`
