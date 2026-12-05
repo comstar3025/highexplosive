@@ -25,6 +25,37 @@ record those commits do not carry.
 
 ---
 
+## v1.84a — Tactical Scenario Simulator · 5 Dec 2026
+
+3,851,467 bytes · `a1e4c9ef0d528dbdea2a9d648cbc0b63`
+Rollback: v1.84, `eee77e7233886b8156220475ef5309fe`, with v1.84's `units-db.json`.
+A letter suffix marks a page patch; a `.1` suffix is kept for data-only updates.
+
+1. **The archive request slip**: while the data arrives, a slip stands where the
+   search box and the form will be, and turns over into the form as the first
+   sheet is drawn; with no data it says "The archive is closed to you." and
+   offers Retry.
+2. **The three files are asked for at once**; a request with no answer is given
+   up after 8 seconds and tried again.
+3. **A side topped up to its budget** adds its extra 'Mechs as a formation of
+   their own, at the ordinary rank.
+4. St. Ives 3026: Charlotte Chan flies in her lance; she does not lead it.
+
+**Data.** One new record database on R2, `units-db-v1.84a-a26b2649.json.gz`
+(1,897,947 bytes, 4,536 battles), named by a new `units-db.json`. The world data
+and the order of battle are v1.84's, unchanged.
+
+**What this does to old links.** With the year pinned, 40 sheets against v1.84
+kept their world, year and sides on 40 of 40.
+
+*Measured on the byte-identical file, with the data files served beside it:*
+no further data requests after five sheets; 444 crews on 40 sheets, none empty;
+0 page errors. The v1.84a page runs on v1.84's data and the v1.84 page on
+v1.84a's. Same seed twice from cold is identical, and no horizontal scroll at
+1180, 768 and 390px.
+
+---
+
 ## v1.84 — Tactical Scenario Simulator · 5 Dec 2026
 
 3,841,029 bytes · `eee77e7233886b8156220475ef5309fe`

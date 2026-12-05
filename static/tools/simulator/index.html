@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en">
-<head><script>window.__R618B='v1.84'; window._mc618draw=function(e,seed,sd,T){ try{ const L=(sd==='a'?e[4]:e[5])||[]; if(L.length<2)return null; const AT=((T&&T.attr)||{})[e[26]]||{};   const cnt=new Map(L.map(n=>[n,0])); for(const q of (e[17]||[])){ if(!q||q[0]!==sd)continue; const a=(Array.isArray(q[6])&&q[6].length)?q[6]:((AT[sd]||{})[q[2]]||null); if(a)for(const n of a)if(cnt.has(n))cnt.set(n,cnt.get(n)+1); }   const rr=rngFrom(((+seed||0)^0x618C0DE^(sd==='a'?17:29))>>>0), dd=1+Math.floor(rr()*6), W=L.filter(n=>cnt.get(n)>0); let ch;   if(dd<=2||!W.length)ch=L[Math.floor(rr()*L.length)];   else if(dd<=4){ let x=rr()*W.reduce((a,n)=>a+cnt.get(n),0); ch=W.find(n=>(x-=cnt.get(n))<0)||W[W.length-1]; }   else { const mx=Math.max(...W.map(n=>cnt.get(n))), Tt=W.filter(n=>cnt.get(n)===mx); ch=Tt[Math.floor(rr()*Tt.length)]; }   return {d:dd,ch,cnt:Object.fromEntries(cnt),eng:e[26]}; }catch(x){ return null; } };   /* r618b-9 (MC1, MC3): one draw, used by the Scale step, the stage and the pick */</script><script>window._desc628=function(n){ n=String(n==null?'':n); if(/^(the|a|an)\s/i.test(n))return null; const n0=n.replace(/\s*\([^)]*\)/g,'').replace(/\s+/g,' ').trim(); if(!n0)return null; if(/['\u2019]s(\s|$)|s['\u2019](\s|$)/.test(n0))return null;   /* a possessive does the article's work */ if(/^(\d+(st|nd|rd|th)|First|Second|Third|Fourth|Fifth|Sixth|Seventh|Eighth|Ninth|Tenth|Eleventh|Twelfth|Thirteenth|Fourteenth|Fifteenth|Sixteenth|Seventeenth|Eighteenth|Nineteenth|Twentieth)\b/.test(n0))return null;   /* a numbered unit is a name */ const core=n0.split(/ with /)[0], m=/^(.*?) of ([a-z].*)$/.exec(core), ws=(m?m[1]:core).split(' '), head=ws[ws.length-1], first=n0.split(' ')[0]; if(!(/^[a-z]/.test(head)||/^[a-z]/.test(first)))return null; const pl=(/[^s]s$/.test(head)&&!/(ss|us|is)$/.test(head))||/^(militia|security|personnel|staff|infantry|armou?r|artillery|police|cavalry|support|intelligence|resistance)$/.test(head); return {pl:pl,an:/^[aeiou]/i.test(n0)}; };   /* rc4 (RD5 a) */
+<head><script>window.__R618B='v1.84a'; window._mc618draw=function(e,seed,sd,T){ try{ const L=(sd==='a'?e[4]:e[5])||[]; if(L.length<2)return null; const AT=((T&&T.attr)||{})[e[26]]||{};   const cnt=new Map(L.map(n=>[n,0])); for(const q of (e[17]||[])){ if(!q||q[0]!==sd)continue; const a=(Array.isArray(q[6])&&q[6].length)?q[6]:((AT[sd]||{})[q[2]]||null); if(a)for(const n of a)if(cnt.has(n))cnt.set(n,cnt.get(n)+1); }   const rr=rngFrom(((+seed||0)^0x618C0DE^(sd==='a'?17:29))>>>0), dd=1+Math.floor(rr()*6), W=L.filter(n=>cnt.get(n)>0); let ch;   if(dd<=2||!W.length)ch=L[Math.floor(rr()*L.length)];   else if(dd<=4){ let x=rr()*W.reduce((a,n)=>a+cnt.get(n),0); ch=W.find(n=>(x-=cnt.get(n))<0)||W[W.length-1]; }   else { const mx=Math.max(...W.map(n=>cnt.get(n))), Tt=W.filter(n=>cnt.get(n)===mx); ch=Tt[Math.floor(rr()*Tt.length)]; }   return {d:dd,ch,cnt:Object.fromEntries(cnt),eng:e[26]}; }catch(x){ return null; } };   /* r618b-9 (MC1, MC3): one draw, used by the Scale step, the stage and the pick */</script><script>window._desc628=function(n){ n=String(n==null?'':n); if(/^(the|a|an)\s/i.test(n))return null; const n0=n.replace(/\s*\([^)]*\)/g,'').replace(/\s+/g,' ').trim(); if(!n0)return null; if(/['\u2019]s(\s|$)|s['\u2019](\s|$)/.test(n0))return null;   /* a possessive does the article's work */ if(/^(\d+(st|nd|rd|th)|First|Second|Third|Fourth|Fifth|Sixth|Seventh|Eighth|Ninth|Tenth|Eleventh|Twelfth|Thirteenth|Fourteenth|Fifteenth|Sixteenth|Seventeenth|Eighteenth|Nineteenth|Twentieth)\b/.test(n0))return null;   /* a numbered unit is a name */ const core=n0.split(/ with /)[0], m=/^(.*?) of ([a-z].*)$/.exec(core), ws=(m?m[1]:core).split(' '), head=ws[ws.length-1], first=n0.split(' ')[0]; if(!(/^[a-z]/.test(head)||/^[a-z]/.test(first)))return null; const pl=(/[^s]s$/.test(head)&&!/(ss|us|is)$/.test(head))||/^(militia|security|personnel|staff|infantry|armou?r|artillery|police|cavalry|support|intelligence|resistance)$/.test(head); return {pl:pl,an:/^[aeiou]/i.test(n0)}; };   /* rc4 (RD5 a) */
 window._art628=function(h){ try{ if(!window._descL628){ const S=new Set(), B=((typeof R190U==='object'&&R190U.db)?(R190U.db()||{}):{}).battles||[];  for(const e of B){ if(!e)continue; for(const L of [e[4],e[5]])for(const n of (L||[])){ if(!window._desc628(n))continue; S.add(String(n)); try{ if(R190U.disp)S.add(String(R190U.disp(n))); if(R190U.dispP)S.add(String(R190U.dispP(n))); }catch(x){} } }  window._descL628=[...S].filter(x=>window._desc628(x)).sort((a,b)=>b.length-a.length); }  let s=String(h); const E=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));  for(const n of window._descL628){ const D=E(n), i=s.indexOf(D); if(i<0)continue; const d=window._desc628(n), pre=s.slice(Math.max(0,i-4),i); let a0=i, st=false;   if(pre==='the '&&/in command of the $/.test(s.slice(Math.max(0,i-18),i)))continue;   /* rc5 (CK5) */
    if(pre==='the '||pre==='The '){ a0=i-4; st=(pre==='The '); } else if(i===0||/[.!?]\s+$/.test(s.slice(Math.max(0,i-3),i))){ st=true; } else continue;   let t=(d.pl?'':(d.an?'an ':'a '))+D; if(st)t=t.charAt(0).toUpperCase()+t.slice(1); s=s.slice(0,a0)+t+s.slice(i+D.length); }  return s; }catch(x){ return h; } };   /* rc4 (RD5 a): the first naming in the opening */</script><script>window._range626=function(id,seed,T){ try{ const e=(typeof _aRec==='function')?_aRec(id):null; let fl=+((T.floor||{})[id])||0; const FC=(T.floorc||{})[id]; if(FC&&e){ let big=0; for(const sd of ['a','d']){ const A=FC[sd]||{'*':0}; const m=window._mc618draw(e,seed,sd,T); let lo=+A['*']||0; if(m)lo+=+A[m.ch]||0; else for(const k in A)if(k!=='*')lo+=+A[k]||0; big=Math.max(big,lo); } fl=big>0?((typeof _r816==='function'&&_r816())?Math.ceil(big/2200):Math.min(8,Math.ceil(big/2200))):0; }   /* R816 (E2, RULINGS 1035): the floor is the Scale the Core needs, past 8 */ const du=(T.duels||[]).indexOf(id)>=0&&(function(){ try{ if(!e)return true; return ['a','d'].every(sd=>{ const m=window._mc618draw(e,seed,sd,T); return !m||window._own23(e,sd,m.ch); }); }catch(x){ return true; } })(); const ce=window._ceil17?window._ceil17(id,seed,T,fl):0; return {fl:fl,ce:ce,du:du}; }catch(x){ return {fl:0,ce:0,du:false}; } };   /* rc2 (RULINGS 684; SO5 a) */
 window._scaleWhy626=function(s,fl,ce,to){ const one=fl&&ce&&fl===ce; if(fl&&s<fl)return 'The record\u2019s force does not fit an exercise at Scale '+s+': it needs Scale '+fl+' at the least. Change the Scale to '+to+(one?'':' or more')+'.'; return 'At Scale '+s+' the exercise would outgrow the record: its whole force fills Scale '+ce+' at the most. Change the Scale to '+to+(one?'':' or less')+'.'; };   /* rc2 (SO10 a): DRAFT wording, for his approval */</script><script>window._mc618draw0=window._mc618draw;window._mc618draw=function(e,seed,sd,T){ try{ if(!e)return null; const K=e[26]+'|'+sd+'|'+((+seed||0)>>>0), S=window.__MC23||(window.__MC23={}); if(S[K])return S[K];  const L=(sd==='a'?e[4]:e[5])||[]; if(L.length<2)return null; T=T||{}; let e2=e;  if(((T.rc||{})[e[26]+'|'+sd])||((T.duels||[]).indexOf(e[26])>=0)){ const AT=((T.attr||{})[e[26]]||{})[sd]||{}, own=new Set();    for(const q of (e[17]||[])){ if(!q||q[0]!==sd)continue; const a=(Array.isArray(q[6])&&q[6].length)?q[6]:(AT[q[2]]||null); if(a)for(const n of a)if(L.indexOf(n)>=0)own.add(n); }    if(own.size&&own.size<L.length){ e2=e.slice(); e2[sd==='a'?4:5]=L.filter(n=>own.has(n)); } }  let m=null; const L2=(sd==='a'?e2[4]:e2[5]); if(L2.length>=2){ m=window._mc618draw0(e2,seed,sd,T); if(m&&e2!==e)m=Object.assign({},m,{dc1:L2.slice()}); } else m={d:0,ch:L2[0],cnt:{},eng:e[26],dc1:L2.slice()};  if(m){ S[K]=m; (window.__MC23L||(window.__MC23L={}))[e[26]+'|'+sd]=m; } return m; }catch(x){ return null; } };   /* r618b-23 (MC6, DC1 a): decided once, stored, read by all */window._own23=function(e,sd,ch){ try{ if(!e||!ch)return true; const T=((typeof R190U==='object'&&R190U.db)?(R190U.db()||{}):{}).r618||{}, AT=((T.attr||{})[e[26]]||{})[sd]||{}, S=new Set();  for(const q of (e[17]||[])){ if(!q||q[0]!==sd)continue; const a=(Array.isArray(q[6])&&q[6].length)?q[6]:(AT[q[2]]||null); if(a)a.forEach(n=>S.add(n)); }  for(const m of ((((T.mattr||{})[e[26]]||{})[sd])||[]))if(m&&m[1])m[1].forEach(n=>S.add(n));  if(!S.size)return true; const nk=window._nk618||(t=>String(t||'').toLowerCase()); return [...S].some(n=>nk(n)===nk(ch)); }catch(x){ return true; } };   /* r618b-23 (MC6 G3) */window._own23sz=function(n){ n=String(n||'').toLowerCase(); if(/\b(galaxy|army group|corps|brigade)\b/.test(n))return 'multi-regiment'; if(/\b(regiment|rct|cluster|keshik|division|legio|legion)\b/.test(n))return 'regiment';  if(/\bbattalion\b/.test(n))return 'battalion'; if(/\b(company|trinary|binary|supernova|task force)\b/.test(n))return 'company'; return null; };window._sz23=function(tag,name){ if(!tag||!name)return tag; const O=['lance','company','battalion','regiment','multi-regiment'], o=window._own23sz(name), i=O.indexOf(tag), j=O.indexOf(o); return (o&&i>=0&&j>=0&&j<i)?o:tag; };   /* r618b-23 (MC6 G3) */window._ech23=function(tag,name){ if(!tag||!name)return tag; const EC={company:1,lance:1,trinary:1,binary:1,star:1,battalion:2,cluster:2,regiment:3,brigade:3,division:3,corps:3,galaxy:3,keshik:3};  const n=String(name).toLowerCase().replace(/\brct\b/,'regiment'); let w=null; for(const k of ['galaxy','corps','brigade','division','regiment','keshik','cluster','battalion','company','trinary','binary'])if(new RegExp('\\b'+k+'\\b').test(n)){ w=k; break; }  const a=EC[String(tag).toLowerCase()], b=w?EC[w]:null; return (a&&b&&b<a)?w:tag; };   /* r618b-23 (MC6 G3) */window._duel15=function(e){ try{ const T=((typeof R190U==='object'&&R190U.db)?(R190U.db()||{}):{}).r618||{}; if((T.duels||[]).indexOf(e[26])<0)return false;  return ['a','d'].every(sd=>{ const m=(window.__MC23L||{})[e[26]+'|'+sd]; return !m||window._own23(e,sd,m.ch); }); }catch(x){ return false; } };   /* r618b-23 (MC6 G3) */window._mhit23=function(m0,k){ const m=String(m0||'').toLowerCase().replace(/\s*[x\u00d7]\s*\d+$/,'').trim(); k=String(k||'').toLowerCase().trim(); return !!k&&(m===k||m.indexOf(k+' ')===0||m.indexOf('('+k+')')>=0||k.indexOf(m+' ')===0); };window._mdrop23=function(Lm,k){ const L=(Lm||[]).slice(), i=L.findIndex(m=>window._mhit23(m,k)); if(i<0)return null; const nx=(String(L[i]).match(/\s*[x\u00d7]\s*(\d+)$/)||[])[1];  if(nx&&+nx>2)L[i]=String(L[i]).replace(/\s*[x\u00d7]\s*\d+$/,' x'+(+nx-1)); else if(nx&&+nx===2)L[i]=String(L[i]).replace(/\s*[x\u00d7]\s*\d+$/,''); else L.splice(i,1); return L; };window._core13_0=window._core13; window._core13=function(battle,out,r){ let B=window._core13_0(battle,out,r); try{ const T=((typeof R190U==='object'&&R190U.db)?(R190U.db()||{}):{}).r618||{}, MA=(T.mattr||{})[battle[26]]; if(!MA)return B;  const orig=B._orig13||battle, nk=window._nk618||(t=>String(t||'').toLowerCase()); let C=null; const lg=window.__CORE23={};  for(const side of ['attacker','defender']){ const code=r[side], sd=code===battle[2]?'a':(code===battle[3]?'d':null); if(!sd||!MA[sd])continue; const L=(sd==='a'?battle[4]:battle[5])||[]; if(L.length<2)continue;    const hn=out&&out[side]&&out[side].name; let cm=hn?(L.find(n=>nk(n)===nk(hn))||L.find(n=>nk(n).indexOf(nk(hn))>=0||nk(hn).indexOf(nk(n))>=0)):null; if(!cm){ const m=((window.__MC23L||{})[battle[26]+'|'+sd])||window._mc618draw(battle,r.seed,sd,T); cm=m&&m.ch; } if(!cm)continue;    for(const [mn,cs] of MA[sd]){ if(!cs||cs.some(n=>nk(n)===nk(cm)))continue; const src=C||B, li=sd==='a'?10:11; let L2=window._mdrop23(src[li],mn), slot=li; if(!L2){ L2=window._mdrop23(src[12],mn); slot=12; } if(!L2)continue;      if(!C)C=B.slice(); C[slot]=L2; (lg[side]||(lg[side]=[])).push(mn); } }  if(C){ try{ Object.defineProperty(C,'_orig13',{value:orig,enumerable:false}); }catch(e){} return C; } }catch(e){} return B; };   /* r618b-23 (AT2 a) */window._mbCore14_0=window._mbCore14; window._mbCore14=function(K,battle,code,cmd){ let out=window._mbCore14_0(K,battle,code,cmd); try{ if(!Array.isArray(out)||!out.length||!battle||!cmd)return out;  const sd=code===battle[2]?'a':(code===battle[3]?'d':null); if(!sd)return out; const L=(sd==='a'?battle[4]:battle[5])||[]; if(L.length<2)return out; const nk=window._nk618||(t=>String(t||'').toLowerCase());  const cm=L.find(n=>nk(n)===nk(cmd))||L.find(n=>nk(n).indexOf(nk(cmd))>=0||nk(cmd).indexOf(nk(n))>=0); if(!cm)return out; const T=((typeof R190U==='object'&&R190U.db)?(R190U.db()||{}):{}).r618||{}, MA=(((T.mattr||{})[battle[26]]||{})[sd])||[];  out=out.slice(); for(const [mn,cs] of MA){ if(!cs||cs.some(n=>nk(n)===nk(cm)))continue; const k=String(mn).toLowerCase().trim(), i=out.findIndex(m=>window._mhit23(k,m)||window._mhit23(m,k)); if(i>=0)out.splice(i,1); } }catch(e){} return out; };   /* r618b-23 (AT2 a) */</script><script>window._an10q22=function(R){ let P=0,M=0; for(const x of R){ if(!x)continue; if(x.recorded)P++; if(x.recMach||x.recRow617||(x.recorded&&!x.c1c22))M++; } return P>=2||M>=1; };   /* r618b-22 (AN10b a) */</script><script>window._ceil17=function(id,seed,T,fl){ try{ const C=((T&&T.ceilc)||{})[id]; if(!C)return 0; const e=(typeof _aRec==='function')?_aRec(id):null; if(!e)return 0; let c=0; for(const sd of ['a','d']){ const A=C[sd]; if(!A)continue; const m=window._mc618draw?window._mc618draw(e,seed,sd,T):null; const v=(m&&m.ch&&A[m.ch]!=null)?A[m.ch]:(A['*']!=null?A['*']:(m?0:Math.max(0,...Object.values(A)))); if(v>0)c=Math.max(c,Math.min((typeof _r816==='function'&&_r816())?99:8,Math.max(1,Math.floor(v*1.1/2000)))); }   /* r618b-18: rounded down */ if(c&&fl&&c<fl)c=fl; return c; }catch(x){ return 0; } };   /* r618b-17 (his p368): k x 2,000 x 1.10 >= the record-complete side's maximum; the floor wins */</script><script>window._reb16=function(code,pu,planet,year,opp,rid){ try{ if(code!=='REB')return code; const _c649=(typeof window._rebCult649==='function')?window._rebCult649(pu,rid):null; if(_c649)return _c649;   /* R649b (RULINGS 701): a rising side is built in its command's culture */ const ck=String((pu&&pu.ckey)||''); const m=/^c:([a-z0-9]+)\./.exec(ck); const F=(typeof D==='object'&&D.factions)||{}; if(m){ const k=m[1].toUpperCase(); if(/^(MERC|IND|PIR|REB|BAN)$/.test(k))return code; if(F[k])return k; } const o=(typeof owner==='function'&&planet)?(owner(planet,+year)||[]):[]; const h=o.find(c=>!/^(REB|IND|PIR|MERC|NONE)$/.test(c)&&F[c]); return h||code; }catch(e){ return code; } };   /* r618b-16 (P1 a) */</script><script>window._cmd16=function(g){ if(g&&typeof _n829==='function'&&_n829()&&typeof _ce741==='function')return _ce741(g,g.formationId);   /* R829: the place */ return !!g&&(/command/i.test(String(g.formationId||''))||/^command\b/i.test(String(g.formation||''))); };   /* r618b-16 (QB5 b) */</script><script>window._attrOK15=function(e,sd,q,cmd){ try{ if(!cmd)return true; const T=((typeof R190U==='object'&&R190U.db)?(R190U.db()||{}):{}).r618||{};
@@ -1647,6 +1647,46 @@ button.rgb820:hover,button.rgb820.open{color:var(--gold);opacity:1}
 button.rgb820:focus-visible{outline:2px solid var(--gold);outline-offset:1px}
 @media print{#out button.rgb820{display:inline-block!important}}   /* the page's print block hides every button; the open book printed before and still does */
 </style>
+<style id="r864l">
+/* R864 L (his chat, 5 Dec; Olivia's L1b): the archive request slip holds the search box's and the form's places while the
+   three databases load; it turns over into the form, the sheet is never held back */
+:root.ld864 .rb685{display:block!important;visibility:hidden}
+.rb685 .sh864{display:none}
+:root.ld864 .rb685 .sh864,.rb685 .sh864.out864{display:flex;visibility:visible;position:absolute;inset:0;align-items:center;font-family:var(--display);font-size:1.21875rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);background:var(--ground);opacity:0}
+:root.ld864.on864 .rb685 .sh864{opacity:1}
+.rb685 .sh864.out864{opacity:0;transition:opacity 150ms ease-out;pointer-events:none}
+:root.ld864 #f{position:relative;min-height:148px}
+#f.in864{position:relative}
+:root.ld864 #f>.grp{visibility:hidden}
+#slip864{display:none}
+:root.ld864 #slip864,#slip864.out864{display:block;position:absolute;left:0;right:0;top:0;z-index:3;pointer-events:none}
+#slip864 .r{display:grid;grid-template-columns:21ch 1fr;align-items:center;height:37px;box-sizing:border-box;border-bottom:1px solid var(--rule);background:var(--ground);font-family:var(--mono);font-size:var(--t-detail);letter-spacing:.12em;text-transform:uppercase;font-weight:500;white-space:nowrap}
+#slip864 .r>*{visibility:hidden}
+:root.on864 #slip864 .r>*,#slip864.out864 .r>*{visibility:visible}
+#slip864 .k,#slip864 .v.q{color:var(--ink-3)} #slip864 .v{color:var(--ink)}
+#slip864.out864 .r{animation:out864 180ms ease-out both}
+#slip864.out864 .r:nth-child(2){animation-delay:80ms} #slip864.out864 .r:nth-child(3){animation-delay:160ms} #slip864.out864 .r:nth-child(4){animation-delay:240ms}
+#f.in864>.grp{animation:in864 200ms ease-out both}
+#f.in864>.grp:nth-of-type(4){animation-delay:80ms} #f.in864>.grp:nth-of-type(5){animation-delay:160ms} #f.in864>.grp:nth-of-type(6){animation-delay:240ms} #f.in864>.grp:nth-of-type(7){animation-delay:240ms}
+.rb685.in864{animation:fd864 200ms ease-out 100ms both}
+#out.in864{animation:fd864 200ms ease-out both}
+@keyframes out864{to{opacity:0}} @keyframes in864{from{opacity:0;transform:translateY(4px)}} @keyframes fd864{from{opacity:0}}
+.cur864{display:inline-block;width:1ch;height:1.05em;background:currentColor;vertical-align:-2px;margin-left:.4ch;animation:blk864 1s steps(1) infinite}
+@keyframes blk864{50%{opacity:0}}
+:root.ld864 .actions{opacity:.4;pointer-events:none}
+.actions{transition:opacity 150ms ease-out 450ms}
+:root.ld864 .bb .actrack>.go{background:transparent;color:var(--ink-3);border-color:var(--rule)}
+.bb .actrack>.go{transition:background-color 150ms ease-out 600ms,color 150ms ease-out 600ms,border-color 150ms ease-out 600ms}
+:root.ld864 #out{min-height:55vh;opacity:0}
+#ar864{margin:0 0 16px;font-style:italic;color:var(--ink-3);font-size:var(--t-body);line-height:1.5}
+#ar864:empty{display:none}
+#ar864 button{display:block;margin-top:10px;font-family:var(--mono);font-size:var(--t-detail);letter-spacing:.12em;text-transform:uppercase;font-weight:500;font-style:normal;color:var(--ink);background:none;border:1px solid var(--rule);padding:6px 14px;cursor:pointer}
+@media (prefers-reduced-motion:reduce){ .cur864{animation:none} #slip864.out864 .r,#f.in864>.grp,.rb685.in864,#out.in864{animation-duration:120ms;animation-delay:0ms} #f.in864>.grp{animation-name:fd864} .actions,.bb .actrack>.go{transition-delay:0ms} }
+</style>
+<script>/* R864: the clearance's own icon from the first paint (part3's rule, read early), and the loading state on */
+(function(){ var M=['acolyte','adept','precentor'], m=null; try{ m=new URLSearchParams(location.search).get('mode'); }catch(e){}
+  if(M.indexOf(m)<0){ try{ m=localStorage.getItem('tacgen-mode'); }catch(e){ m=null; } } if(M.indexOf(m)<0)m='acolyte';
+  var d=document.documentElement; d.setAttribute('data-mode',m); d.classList.add('ld864'); })();</script>
 </head>
 <body>
 <div class="wrap">
@@ -1662,12 +1702,13 @@ button.rgb820:focus-visible{outline:2px solid var(--gold);outline-offset:1px}
       
       <p class="sub">Property of the Focht War College, Tukayyid.</p>
     </div>
-    <span class="ver">v1.84</span>
+    <span class="ver">v1.84a</span>
   </div>
   <hr class="titlerule">
 
   
   <div class="rb685" id="rb685" hidden>
+    <div class="sh864" aria-hidden="true">Archive request</div>
     <div class="rbbox" id="rb685box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></svg><input type="text" id="rb685q" placeholder="Search the record" aria-label="Search the record" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="rb685l" autocomplete="off" spellcheck="false"></div>
     <div class="rbcard" id="rb685card" hidden></div>
     <div class="rbl" id="rb685l" role="listbox" aria-label="The record" hidden></div>
@@ -1676,6 +1717,7 @@ button.rgb820:focus-visible{outline:2px solid var(--gold);outline-offset:1px}
   </div>
 
   <form id="f" autocomplete="off">
+    <div id="slip864" aria-hidden="true"><div class="r"><span class="k">Gazetteer</span><span class="v" data-k="w"></span></div><div class="r"><span class="k">Battle record</span><span class="v" data-k="u"></span></div><div class="r"><span class="k">Orders of battle</span><span class="v" data-k="o"></span></div><div class="r"><span class="k">Exercise</span><span class="v q">Awaiting</span></div></div>
     <div class="grp" id="grp-archive"><h2>Archive</h2><div id="g-archive"></div></div>   
     <div class="grp" id="grp-blue"><h2><span class="g1">Sides</span><span class="gpc">Blue force</span></h2><div id="g-forces"></div></div>
     <div class="grp" id="grp-red"><h2>Red force</h2><div id="g-red"></div></div>
@@ -1731,7 +1773,34 @@ button.rgb820:focus-visible{outline:2px solid var(--gold);outline-offset:1px}
 
   
   <p id="said" class="sr" role="status" aria-live="polite"></p>
+  <p id="ar864"></p><p id="lv864" class="sr" role="status" aria-live="polite"></p>
   <div id="out" role="region" aria-label="Exercise briefing"></div>
+<script>/* R864 L: the slip's states, read from the three loaders; it hands over to the first sheet (Olivia's L1b timings) */
+(function(){ var d=document.documentElement, t0=Date.now(), shown=0, done=false, slow=false, fatal=false;
+  var W={w:'Gazetteer',u:'Battle record',o:'Orders of battle'};
+  function sc(k){ return k==='w'?window.__TACGEN_WORLD:(k==='u'?(window.__TACGEN_REC701||window.__TACGEN_UNITS):window.__TACGEN_SIDECAR); }
+  function st(k){ var s=sc(k); return (s&&s.state==='ready')?'r':((s&&s.state==='failed')?'f':'g'); }
+  function sheet(){ var o=document.getElementById('out'); return st('w')!=='f'&&!!(o&&(o.textContent||'').trim().length>40&&!o.querySelector('#ar864')); }
+  function paint(){ var v=document.querySelectorAll('#slip864 .v[data-k]'); for(var i=0;i<v.length;i++){ var s=st(v[i].getAttribute('data-k')); if(v[i].getAttribute('data-s')===s)continue; v[i].setAttribute('data-s',s);
+      v[i].innerHTML=s==='r'?'Retrieved':(s==='f'?'Not retrieved':'Retrieving<span class="cur864"></span>'); } }
+  function say(t){ var l=document.getElementById('lv864'); if(l)l.textContent=t; }
+  function line(h){ var a=document.getElementById('ar864'); if(a)a.innerHTML=h; }
+  function finish(){ done=true; var f=document.getElementById('f'), s=document.getElementById('slip864'), h=document.querySelector('.rb685 .sh864'), o=document.getElementById('out'), rb=document.getElementById('rb685');
+    var miss=['u','o'].some(function(k){ return st(k)==='f'; });
+    if(shown){ if(s)s.classList.add('out864'); if(h)h.classList.add('out864'); if(f)f.classList.add('in864'); if(rb&&!rb.hidden)rb.classList.add('in864'); if(o)o.classList.add('in864'); }
+    d.classList.remove('ld864','on864'); line(miss?'Some files did not arrive. The College will make do.':''); say(miss?'Archive retrieved. Some files did not arrive.':'Archive retrieved.');
+    setTimeout(function(){ if(s)s.classList.remove('out864'); if(h)h.classList.remove('out864'); if(f)f.classList.remove('in864'); if(rb)rb.classList.remove('in864'); if(o)o.classList.remove('in864'); },900); }
+  function tick(){ if(done)return; var ms=Date.now()-t0;
+    if(st('w')==='f'&&!fatal){ fatal=true; if(!shown){ shown=ms; d.classList.add('on864'); } paint(); line('The archive is closed to you.<button type="button" onclick="location.reload()">Retry</button>'); say('The archive is closed to you. Retry button available.'); return; }
+    if(sheet()){ if(!shown||ms-shown>=600){ finish(); return; } }
+    if(!shown&&ms>=400){ shown=ms; d.classList.add('on864'); say('Retrieving archive files.'); }
+    if(shown)paint();
+    if(shown&&!slow&&ms>6000){ slow=true; line('Tukayyid is a long way from you. The archive does not hurry.'); }
+    setTimeout(tick,50); }
+  try{ var mo=new MutationObserver(function(){ if(!done&&sheet()&&(!shown||Date.now()-t0-shown>=600))finish(); }); mo.observe(document.getElementById('out'),{childList:true,subtree:true}); }catch(e){}
+  setTimeout(tick,0);
+  setTimeout(function(){ if(!done&&!fatal&&sheet())finish(); },30000); })();
+</script>
 
   <footer id="foot"></footer>
 </div>
@@ -1836,6 +1905,7 @@ button.rgb820:focus-visible{outline:2px solid var(--gold);outline-offset:1px}
     this.bytes = cfg.bytes || 0;
     this.retries = cfg.retries === undefined ? 1 : cfg.retries;
     this.timeoutMs = cfg.timeoutMs || 20000;
+    this.headMs = cfg.headMs || 8000;   /* R864: no answer at all in 8 s, the request is given up and retried */
     this.state = IDLE;
     this.db = null;
     this.why = null;          /* for the log, never for the sheet */
@@ -1926,7 +1996,7 @@ button.rgb820:focus-visible{outline:2px solid var(--gold);outline-offset:1px}
     var self = this, abs = u;
     try { abs = new URL(u, (typeof document !== 'undefined' && document.baseURI) || undefined).href; } catch (e) {}
     var ctl = (typeof AbortController === 'function') ? new AbortController() : null;
-    var timer = setTimeout(function () { if (ctl) ctl.abort(); }, this.timeoutMs);
+    var timer = setTimeout(function () { if (ctl) ctl.abort(); }, this.headMs || this.timeoutMs);   /* R864 */
     var opt = { cache: 'no-cache' };
     if (ctl) opt.signal = ctl.signal;
     return fetch(abs, opt).then(function (r) {
@@ -1962,10 +2032,11 @@ button.rgb820:focus-visible{outline:2px solid var(--gold);outline-offset:1px}
     var self = this;
     if (typeof fetch !== 'function') return Promise.reject(new Error('no fetch'));
     var ctl = (typeof AbortController === 'function') ? new AbortController() : null;
-    var timer = setTimeout(function () { if (ctl) ctl.abort(); }, this.timeoutMs);
+    var timer = setTimeout(function () { if (ctl) ctl.abort(); }, this.headMs || this.timeoutMs);
     var opt = { cache: 'force-cache' };
     if (ctl) opt.signal = ctl.signal;
     return fetch(this.url, opt).then(function (r) {
+      clearTimeout(timer); timer = setTimeout(function () { if (ctl) ctl.abort(); }, self.timeoutMs);   /* R864: the answer came; the body has the full time */
       if (!r.ok) throw new Error('http ' + r.status);
       return r.arrayBuffer();
     }).then(function (buf) {
@@ -2020,7 +2091,7 @@ button.rgb820:focus-visible{outline:2px solid var(--gold);outline-offset:1px}
 window.__TACGEN_SCHEMA={page:(window.__R618B||''),world:1,records:1};
 (function(){
   var W=1, MSG='The world records did not arrive, so there is nothing to draw on. Reload the page to try again.';
-  function say(){ var o=document.getElementById('out'); if(o){ o.textContent=MSG; return; } document.addEventListener('DOMContentLoaded',say); }
+  function say(){ if(document.getElementById('slip864'))return;   /* R864 L: the slip says it ('The archive is closed to you.') */ var o=document.getElementById('out'); if(o){ o.textContent=MSG; return; } document.addEventListener('DOMContentLoaded',say); }
   function run(){
     var el=document.getElementById('tg-code'); if(!el){ say(); return; }
     var late=document.readyState!=='loading', q=[], add=document.addEventListener;
@@ -2036,6 +2107,12 @@ window.__TACGEN_SCHEMA={page:(window.__R618B||''),world:1,records:1};
   c.check=function(db){ return !!(db&&db.v===W&&db.data&&typeof db.data==='object'); };
   var S=window.OOBSidecar&&window.OOBSidecar.Sidecar; if(!S){ say(); return; }
   var sc=new S(c); window.__TACGEN_WORLD=sc;
+  /* R864: the record and the order of battle are asked for now, beside the world data, into the browser's cache; their loaders
+     read them from there when the code asks (the same manifests and files the world data's own settings name) */
+  try{ var pf=function(m,sib){ var get=function(u){ return fetch(u,{cache:'no-cache'}).then(function(r){ if(!r.ok)throw 0; return r.json().then(function(j){ return [j,r.url||u]; }); }); };
+      get(m).catch(function(){ return get(sib); }).then(function(x){ var j=x[0], s=j&&j.schemas, e=s&&(s['1']||s[Object.keys(s)[0]]); if(!e||!e.file)return;
+        var u=new URL(e.file,new URL(x[1],document.baseURI)).href; return fetch(u,{cache:'force-cache'}).then(function(r){ return r.ok?r.arrayBuffer():null; }); }).catch(function(){}); };
+    if(!/[?&](unitsdb|oobdb|worlddb)=/.test(location.search)){ pf('https://archive.highexplosive.net/units-db.json','units-db.json'); pf('https://archive.highexplosive.net/oob-db.json','oob-db.json'); } }catch(e){}
   sc.start(); sc.ready().then(function(db){
     if(!db){ say(); return; }
     window.TACGEN_DATA=db.data; window.__TACGEN_WORLD_INFO={built:db.built||'',file:(sc.entry&&sc.entry.file)||'',sha256:sc.sha256||''};
@@ -8314,6 +8391,7 @@ window.__TACGEN_SCHEMA={page:(window.__R618B||''),world:1,records:1};
     this.bytes = cfg.bytes || 0;
     this.retries = cfg.retries === undefined ? 1 : cfg.retries;
     this.timeoutMs = cfg.timeoutMs || 20000;
+    this.headMs = cfg.headMs || 8000;   /* R864: no answer at all in 8 s, the request is given up and retried */
     this.state = IDLE;
     this.db = null;
     this.why = null;          /* for the log, never for the sheet */
@@ -8404,7 +8482,7 @@ window.__TACGEN_SCHEMA={page:(window.__R618B||''),world:1,records:1};
     var self = this, abs = u;
     try { abs = new URL(u, (typeof document !== 'undefined' && document.baseURI) || undefined).href; } catch (e) {}
     var ctl = (typeof AbortController === 'function') ? new AbortController() : null;
-    var timer = setTimeout(function () { if (ctl) ctl.abort(); }, this.timeoutMs);
+    var timer = setTimeout(function () { if (ctl) ctl.abort(); }, this.headMs || this.timeoutMs);   /* R864 */
     var opt = { cache: 'no-cache' };
     if (ctl) opt.signal = ctl.signal;
     return fetch(abs, opt).then(function (r) {
@@ -8440,10 +8518,11 @@ window.__TACGEN_SCHEMA={page:(window.__R618B||''),world:1,records:1};
     var self = this;
     if (typeof fetch !== 'function') return Promise.reject(new Error('no fetch'));
     var ctl = (typeof AbortController === 'function') ? new AbortController() : null;
-    var timer = setTimeout(function () { if (ctl) ctl.abort(); }, this.timeoutMs);
+    var timer = setTimeout(function () { if (ctl) ctl.abort(); }, this.headMs || this.timeoutMs);
     var opt = { cache: 'force-cache' };
     if (ctl) opt.signal = ctl.signal;
     return fetch(this.url, opt).then(function (r) {
+      clearTimeout(timer); timer = setTimeout(function () { if (ctl) ctl.abort(); }, self.timeoutMs);   /* R864: the answer came; the body has the full time */
       if (!r.ok) throw new Error('http ' + r.status);
       return r.arrayBuffer();
     }).then(function (buf) {
@@ -8587,6 +8666,11 @@ function _hd779(t,u){ try{ if(!_r779('hd')||typeof t!=='string'||!u||!R190U.pare
 function _r778(k){ try{ const c=D.forces&&D.forces.engine_rules_r736; return _x736()&&c['r778'+k]!==false; }catch(e){ return false; } }   /* R778: his p518 Q2 a */
 function _r776(k){ try{ const c=D.forces&&D.forces.engine_rules_r736; return _x736()&&c['r776'+k]!==false; }catch(e){ return false; } }   /* R776: his p516 B1 b */
 function _r775(k){ try{ const c=D.forces&&D.forces.engine_rules_r736; return _x736()&&c['r775'+k]!==false&&!!(D.forces.x775); }catch(e){ return false; } }   /* R775: N5bx labels, N5j1 openings */
+function _tg864(f){ const M8=G=>(G.roster||[]).filter(z=>z&&z.machine&&!z.liaison).length;
+  for(let i=f.groups.length-1;i>=0;i--){ const G=f.groups[i]; if(G.label||G.f727||G.c727||G.pl744)continue; if(M8(G)>0&&M8(G)<(+G.nominal||4))return G; }
+  const L8=f.groups[f.groups.length-1]; const g=Object.assign({},L8,{label:null,roster:[],units:Array.isArray(L8.units)?[]:0,cmdLevel:0,cmdLead:false,place741:false,co:null});
+  for(const k8 of ['ft819','keshik','lat666','pin492','pl744'])delete g[k8]; f.groups.push(g); return g; }   /* R864: R838 RC4's choice, for every refill */
+function _ln864(f){ try{ const LR=(D.forces||{}).rank_ladder||{}, L=LR[f.ladderKey]||LR[f.ladder]||LR[f.culture]||LR.generic||[]; return String(L[0]||'MechWarrior'); }catch(e){ return 'MechWarrior'; } }   /* R864: the side's line rank (R838 ms) */
 function _r864(k){ try{ const c=D.forces&&D.forces.engine_rules_r736; return _x736()&&c['r864'+k]!==false; }catch(e){ return false; } }   /* R864: his Desk p577-p579 */
 function _r861(k){ try{ const c=D.forces&&D.forces.engine_rules_r736; return _x736()&&c['r861'+k]!==false; }catch(e){ return false; } }   /* R861: his Desk p574 */
 function _r774(k){ try{ const c=D.forces&&D.forces.engine_rules_r736; return _x736()&&c['r774'+k]!==false; }catch(e){ return false; } }   /* R774: the check round's fixes */
@@ -21954,8 +22038,8 @@ const R190U=(function(){
       /* R726 A3 (G6): a side with a Composition list, not record-complete, draws to the budget window once its list is placed (S6): the dearest pool machine that fits the gap, as S4.4's refill */
       const PL=(_POOLOF.get(f)||[]).map(e=>e&&e.unit).filter(u=>u&&u.unitType==='Mek'&&!_isUnique(u.name)); let k=0;
       while(k<12&&f.bv<B-100&&PL.length){ const gap=B-f.bv; let best=null; for(const u of PL){ const v=pr(u,4,5); if(v<=gap&&(!best||v>best.v||(v===best.v&&String(u.name)<String(best.u.name))))best={u,v}; } if(!best)break;
-        const g=f.groups[f.groups.length-1], R=g.roster||(g.roster=[]), base=R.find(x=>x&&x.machine&&!x.liaison); if(!base)break;
-        const x=Object.assign({},base,{lead:false,name:'',rank:base.rank,machine:best.u.name,recorded:false,recMach:false,gun:4,pil:5}); for(const kk of ['recordedMachine','rebalanced','poolRide','roster','career','printedSkill','skillWas','imported','recOff','comp618','capNote'])delete x[kk];
+        const _q864=_r864('rc4'), g=_q864?_tg864(f):f.groups[f.groups.length-1], R=g.roster||(g.roster=[]), base=R.find(x=>x&&x.machine&&!x.liaison)||(_q864?[].concat(...f.groups.map(G=>G.roster||[])).find(x=>x&&x.machine&&!x.liaison&&!x.lead):null); if(!base)break;   /* R864 RC4 */
+        const x=Object.assign({},base,{lead:_q864?!R.some(z=>z&&z.machine&&!z.liaison):false,name:'',rank:_q864?_ln864(f):base.rank,machine:best.u.name,recorded:false,recMach:false,gun:4,pil:5}); for(const kk of ['recordedMachine','rebalanced','poolRide','roster','career','printedSkill','skillWas','imported','recOff','comp618','capNote'])delete x[kk];
         try{ Object.defineProperty(x,'recRow617',{value:false,writable:true,configurable:true,enumerable:false}); }catch(e){}
         const li=R.findIndex(z=>z&&z.liaison); R.splice(li<0?R.length:li,0,x); if(Array.isArray(g.units))g.units.push(best.u); else if(typeof g.units==='number')g.units++; if(typeof f.units==='number')f.units++; try{ repriceSide(f); }catch(e){} k++; }
       if(k){ try{ Object.defineProperty(f,'fill726',{value:k,writable:true,configurable:true,enumerable:false}); }catch(e){} try{ rebalance(f,B); }catch(e){} } }
@@ -22040,8 +22124,8 @@ const R190U=(function(){
       /* r618b-3 (S4.4, S6): more than 10% under after its drops, the side is filled back to the window with drawn seats */
       if(f.bv<B*0.90&&f.groups&&f.groups.length){ const PL=(_POOLOF.get(f)||[]).map(e=>e&&e.unit).filter(u=>u&&u.unitType==='Mek'&&!_isUnique(u.name)); let k=0;
         while(k<8&&f.bv<B-100&&PL.length){ const gap=B-f.bv; let best=null; for(const u of PL){ const v=pr(u,4,5); if(v<=gap&&(!best||v>best.v))best={u,v}; } if(!best)break;
-          const g=f.groups[f.groups.length-1], R=g.roster||(g.roster=[]), base=R.find(x=>x&&x.machine&&!x.liaison); if(!base)break;
-          const x=Object.assign({},base,{lead:false,name:'',rank:base.rank,machine:best.u.name,recorded:false,recMach:false,gun:4,pil:5}); for(const kk of ['recordedMachine','rebalanced','poolRide','roster','career','printedSkill','skillWas','imported','recOff'])delete x[kk];
+          const _q864=_r864('rc4'), g=_q864?_tg864(f):f.groups[f.groups.length-1], R=g.roster||(g.roster=[]), base=R.find(x=>x&&x.machine&&!x.liaison)||(_q864?[].concat(...f.groups.map(G=>G.roster||[])).find(x=>x&&x.machine&&!x.liaison&&!x.lead):null); if(!base)break;   /* R864 RC4 */
+          const x=Object.assign({},base,{lead:_q864?!R.some(z=>z&&z.machine&&!z.liaison):false,name:'',rank:_q864?_ln864(f):base.rank,machine:best.u.name,recorded:false,recMach:false,gun:4,pil:5}); for(const kk of ['recordedMachine','rebalanced','poolRide','roster','career','printedSkill','skillWas','imported','recOff'])delete x[kk];
           try{ Object.defineProperty(x,'recRow617',{value:false,writable:true,configurable:true,enumerable:false}); }catch(e){}
           R.push(x); if(Array.isArray(g.units))g.units.push(best.u); else if(typeof g.units==='number')g.units++; if(typeof f.units==='number')f.units++; try{ repriceSide(f); }catch(e){} k++; }
         if(k)Object.defineProperty(f,'fill618',{value:k,writable:true,configurable:true,enumerable:false}); try{ rebalance(f,B); }catch(e){} } }
