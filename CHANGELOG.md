@@ -25,6 +25,37 @@ record those commits do not carry.
 
 ---
 
+## v1.84b — Tactical Scenario Simulator · 7 Dec 2026
+
+3,906,622 bytes · `15f52690bcf88c778fee90928a28f422`
+Rollback: v1.84a, `a1e4c9ef0d528dbdea2a9d648cbc0b63`, with v1.84a's `world-db.json`
+and `units-db.json`.
+
+1. **A Scale slider in the record card**, from the record's floor to its
+   ceiling (+ carries it on to 24); moving it redraws the same exercise at the
+   new Scale, and the track marks where the record's own people end.
+2. **The sheet**: a side's machines settle to the budget in both directions;
+   print's formation labels split from the commands they name; ordinals as
+   numerals; more ranks read by their place.
+3. **The record**: 42 more records from 16 new books; duplicate commands merged;
+   2,813 sites on 616 worlds.
+
+**Data.** Two new databases on R2: `world-db-v1.84b-0b93cbd5.json.gz`
+(1,642,126 bytes) and `units-db-v1.84b-49ee23f7.json.gz` (1,953,243 bytes, 4,578
+battles), each named by its manifest. The order of battle is v1.84's.
+
+**What this does to old links.** With the year pinned, 40 sheets against v1.84a
+kept their world, year and sides on 34 of 40.
+
+*Measured on the byte-identical file, with the data files served beside it:*
+no further data requests after five sheets; 432 crews on 40 sheets, none empty;
+0 page errors. Every mix of old and new world and record data draws, and the
+v1.84a page runs on v1.84b's. The slider moves the Scale and redraws at 1180px
+and on a 390px touch screen, with no horizontal scroll. Same seed twice from
+cold is identical.
+
+---
+
 ## v1.84a — Tactical Scenario Simulator · 5 Dec 2026
 
 3,851,467 bytes · `a1e4c9ef0d528dbdea2a9d648cbc0b63`
