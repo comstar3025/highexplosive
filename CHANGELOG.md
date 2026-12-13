@@ -25,6 +25,44 @@ record those commits do not carry.
 
 ---
 
+## v1.85 — Focht War College: Historical Exercises · 13 Dec 2026
+
+4,133,400 bytes · `1bc7d260f14c332df709d26100abf74a`
+Rollback: v1.84b, `15f52690bcf88c778fee90928a28f422`, with v1.84b's `world-db.json`
+and `units-db.json`.
+
+1. **The page's new name and card**: the title and share tags read "Focht War
+   College: Historical Exercises", each sheet's tab "Focht War College -
+   EXERCISE [name] - [code]"; a new social card,
+   `social-card-tacgen-wars-years-battles-2026-12-11.png` (232,780 bytes, md5
+   `7cc45ad62e85b6340aeb0109e55d52a0`), beside the page. The old card stays,
+   unreferenced.
+2. **Record presets**: the Record as print fought it, and named Vignettes, on
+   the record card's slider.
+3. **Print's order of battle**: where print gives a side's lances or Stars, the
+   sheet fields them under print's labels; famous fights shaped from print;
+   printed maps drawn first.
+4. **About 150 new recorded fights**; Perrot is now Shaula (old Perrot links no
+   longer open).
+5. **Lopsided exercises say so**, with what the College recommends.
+
+**Data.** Two new databases on R2: `world-db-v1.85-00a3ef4f.json.gz`
+(1,645,516 bytes) and `units-db-v1.85-99db8516.json.gz` (2,105,590 bytes, 4,653
+battles), each named by its manifest. The order of battle is v1.84's.
+
+**What this does to old links.** With the year pinned, 40 sheets against v1.84b
+kept their world, year and sides on 21 of 40: famous fights are now shaped from
+print and about 150 fights are new.
+
+*Measured on the byte-identical file, with the data files served beside it:*
+no further data requests after five sheets; 441 crews on 40 sheets, none empty;
+0 page errors. Every mix of old and new world and record data draws, and the
+v1.84b page runs on v1.85's. The tab title and the share tags read as ruled.
+Same seed twice from cold is identical, and no horizontal scroll at 1180, 768
+and 390px.
+
+---
+
 ## v1.84b — Tactical Scenario Simulator · 7 Dec 2026
 
 3,906,622 bytes · `15f52690bcf88c778fee90928a28f422`
