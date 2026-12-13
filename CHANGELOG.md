@@ -25,6 +25,32 @@ record those commits do not carry.
 
 ---
 
+## v1.85 (recut) — Focht War College: Historical Exercises · 13 Dec 2026
+
+4,135,414 bytes · `e748881f4543d8d1ac24a067ffaac922`
+Same version number, recut at Mario's word. Rollback: the first v1.85 cut,
+`1bc7d260f14c332df709d26100abf74a`, with its `units-db.json` (record
+`units-db-v1.85-99db8516.json.gz`, kept on R2).
+
+1. **Kittery 3026**: the Training Battalion's lances are led by Corporals and
+   filled with Privates.
+2. **ComStar and Word of Blake ranks**: formation leads keep their seniority
+   numerals (Adept IV, Adept VIII), and a record formation's numerals follow
+   its final crews.
+
+**Data.** One new record on R2, `units-db-v1.85-8c1ed5ea.json.gz` (2,105,651
+bytes), named by a new `units-db.json`. World data, order of battle and the card
+are unchanged.
+
+*Measured on the byte-identical file, with the data files served beside it:*
+no further data requests after five sheets; 441 crews on 40 sheets, none empty;
+0 page errors; deterministic; no overflow at 390, 768 and 1,180 px. Against the
+first cut, 26 of 30 year-pinned sheets are identical and the other 4 differ only
+in ComStar and Word of Blake numerals. The first cut's page and v1.84b's run on
+the recut's record, and the recut's page on the first cut's.
+
+---
+
 ## v1.85 — Focht War College: Historical Exercises · 13 Dec 2026
 
 4,133,400 bytes · `1bc7d260f14c332df709d26100abf74a`

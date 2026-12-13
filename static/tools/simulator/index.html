@@ -37772,8 +37772,8 @@ window._f3824=function(){ try{ const c=D.forces&&D.forces.engine_rules_r736; ret
    formation's lead R185's leader numeral (I-XII, a tenth to XV), the others R183's career from their own crew within the rank word; and no
    drawn numeral (invented, or CS2's draw) ties or outranks its formation's lead or the side's CO in the same rank word (an Adept who would
    is an Acolyte, as R183 redraws). After R833, so the leads and the CO are final. */
-{ const _s839b=solve; solve=function(pins,seed,state){ const r=_s839b.apply(this,arguments);
-    try{ if(!_r839()||!r||r.fail||!r.forces||!r.aFirst||!r.aFirst.eng)return r; const CC=(D.forces||{}).comstar_careers||{}, CL=CC.classes||[[5,'elite'],[7,'veteran'],[9,'regular'],[99,'green']], CA=CC.careers||{}, WT=CC.weights||{};
+window._run839=function(r,redo){
+    try{ if(!_r839()||!r||r.fail||!r.forces||(!redo&&(!r.aFirst||!r.aFirst.eng)))return r; const CC=(D.forces||{}).comstar_careers||{}, CL=CC.classes||[[5,'elite'],[7,'veteran'],[9,'regular'],[99,'green']], CA=CC.careers||{}, WT=CC.weights||{};
       const h32=s=>{ let h=0x811C9DC5; s=String(s); for(let i=0;i<s.length;i++)h=Math.imul(h^s.charCodeAt(i),16777619)>>>0; return h; };
       const R=k=>{ let st=h32(k)||1; return ()=>{ st=Math.imul(st^(st>>>15),0x2c1b3c6d)>>>0; st=Math.imul(st^(st>>>12),0x297a2d39)>>>0; st=(st^(st>>>15))>>>0; return st/4294967296; }; };
       const lead839=q=>q()<0.1?13+Math.floor(q()*3):1+Math.floor(q()*12);
@@ -37781,14 +37781,17 @@ window._f3824=function(){ try{ const c=D.forces&&D.forces.engine_rules_r736; ret
       for(const side of ['attacker','defender']){ const f=r.forces[side]; if(!f||!f.groups||f.culture!=='comstar')continue; const nm=u=>((u.rank||'')+' '+(u.name||'')).trim();
         const all=f.groups.flatMap(g=>(g.roster||[]).filter(z=>z&&z.machine&&!z.liaison)), CO=all.find(z=>nm(z)===f.commander)||null; let n=0;
         const set=(x,rk)=>{ const was=nm(x); x.rank=rk; if(f.commander===was)f.commander=nm(x); if(f.senior===was)f.senior=nm(x); };
+        if(redo)for(const g of f.groups){ const S=(g.roster||[]).filter(z=>z&&z.machine&&!z.liaison), L=S.find(z=>z.lead)||S[0];   /* RULINGS 1304 (N3): a line numeral R839 drew before the formation's band re-skilled its crew is drawn again from the final crew */
+          for(const x of S)if(x!==L&&!x.recorded&&x.cs839==='draw'&&window._num839(x.rank))set(x,String(x.rank).replace(/[\s-][IVXL]+\s*$/i,'')); }
         for(const g of f.groups){ const S=(g.roster||[]).filter(z=>z&&z.machine&&!z.liaison), L=S.find(z=>z.lead)||S[0]; if(!L)continue;
           for(const x of [L].concat(S.filter(z=>z!==L))){ const w=window._cw839(x.rank); if(!w||(w!=='acolyte'&&w!=='adept')||x.recorded||window._num839(x.rank))continue; const q=R((+r.seed||0)+'|'+side+'|'+(x.name||'')+'|'+x.machine+'|cs3839');
             const v=(x===L)?lead839(q):career839(q,x,w); set(x,window._fmt839(x.rank,v)); try{ Object.defineProperty(x,'cs839',{value:'draw',enumerable:false,configurable:true,writable:true}); }catch(err){} n++; }
           for(const x of S){ if(!(!x.recorded||(x!==L&&x.cs839==='draw')))continue; for(const top of [L,CO]){ if(!top||top===x||(top===L&&x===L))continue; const w=window._cw839(x.rank); if(!w||w!==window._cw839(top.rank))continue; const tn=window._num839(top.rank), xn=window._num839(x.rank); if(xn<tn)continue;
               const base=String(x.rank).replace(/[\s-][IVXL]+\s*$/i,'');
               if(tn>1)set(x,window._fmt839(base,tn-1)); else if(w==='adept'&&!x.recorded){ const q=R((+r.seed||0)+'|'+side+'|'+(x.name||'')+'|acolyte839'); set(x,window._fmt839(base.replace(/\bAdept\b/i,'Acolyte'),career839(q,x,'acolyte'))); } } } }
-        if(n)(r.info||(r.info={}))[side+'.cs3839']=n; } }catch(err){ (r.info||(r.info={})).e839b=String(err).slice(0,120); }
-    return r; }; }
+        if(n)(r.info||(r.info={}))[side+(redo?'.cs3839r':'.cs3839')]=n; } }catch(err){ (r.info||(r.info={})).e839b=String(err).slice(0,120); }
+    return r; };
+{ const _s839b=solve; solve=function(pins,seed,state){ const r=_s839b.apply(this,arguments); return window._run839(r,false); }; }
 /* R827 (his p551, 'try it as proposed'): the Order lance. P2: a one-chassis formation may repeat a variant up to its size
    (oobfill, root._p2827). Switch engine_rules_r736.r827 (on unless false). */
 window._p2827=function(){ try{ const c=D.forces&&D.forces.engine_rules_r736; return typeof _x736==='function'&&_x736()&&c.r827!==false; }catch(e){ return false; } };
@@ -38055,7 +38058,7 @@ try{ if(document.readyState==='loading')document.addEventListener('DOMContentLoa
           const KS=new Set(keep); g.roster=(g.roster||[]).filter(z=>!_seat910(z)||KS.has(z)); if(U)g.units=keep.map(z=>uOf(z)||(()=>{ try{ return unitByName(z.machine); }catch(e){ return null; } })()); else g.units=keep.length; }
         for(const g of f.groups){ const S=(g.roster||[]).filter(_seat910); if(S.length<2)continue; const lead=S.find(z=>z.lead)||S[0];
           const _pp911=(typeof _r911==='function'&&_r911('rk')), _ir=z=>_pp911?!!(z&&z.recorded):_isrec910(z);
-          if(typeof _r911==='function'&&_r911('ld')&&!_ir(lead)&&(S.length>=3||g.f727||g.pl744)&&L.length>2&&ix(String(lead.rank||''))<2){   /* RULINGS 1168 (his Desk p607 D1 a): a formation's invented lead is at least a lance, Star or Level II commander (rung 2) */
+          if(typeof _r911==='function'&&_r911('ld')&&!_ir(lead)&&(S.length>=3||g.f727||g.pl744)&&L.length>2&&L.lastIndexOf(String(lead.rank||'').replace(/ [IVXL]+$/,''))<2&&ix(String(lead.rank||'').replace(/ [IVXL]+$/,''))<2){   /* RULINGS 1304 (N2): a numeral is not a different rank */   /* RULINGS 1168 (his Desk p607 D1 a): a formation's invented lead is at least a lance, Star or Level II commander (rung 2) */
             const was=String(lead.rank||''), w=L[2]; if(w&&w!==was){ lead.rank=w; lead.rung=2; rer++; const c=String(f.commander||''); if(was&&lead.name&&c===was+' '+lead.name)f.commander=w+' '+lead.name; } }
           const li=ix(String(lead.rank||''));   /* R911 rk (his chat, 8 Dec): a print or list machine's pilot is invented, so ranked by position too */
           const inv=S.filter(z=>z!==lead&&!_ir(z)); if(!inv.length)continue;
@@ -38312,6 +38315,13 @@ function _fb911(r){ if(!_r911('fb')||!r||r.fail||!r.forces||!r.plan724)return; c
     if(LDR)for(const g of f.groups){ const rg=LDR[lcs(lab(g))]; if(rg==null)continue; const S=(g.roster||[]).filter(z=>z&&z.machine&&!z.liaison), ld=S.find(z=>z.lead)||S[0]; if(!ld||ld.recorded)continue;
       const LR=(D.forces||{}).rank_ladder||{}, L=LR[f.ladderKey]||LR[f.ladder]||LR[f.culture]||LR.generic||[], w=L[rg]; if(!w||ld.rank===w)continue; const was=(String(ld.rank||'')+' '+String(ld.name||'')).trim();
       ld.rank=w; ld.rung=rg; for(const q of ['commander','senior'])if(f[q]===was)f[q]=(w+' '+String(ld.name||'')).trim(); n++; }
+    const MBR=(T.fmember911||{})[k];   /* RULINGS 1302 (his chat, 13 Dec, Kittery 3026): unnamed members at the rank he gives the formation */
+    if(MBR)for(const g of f.groups){ const w=MBR[lcs(lab(g))]; if(!w)continue; const S=(g.roster||[]).filter(z=>z&&z.machine&&!z.liaison), ld=S.find(z=>z.lead)||S[0];
+      const AL=(((D.forces||{}).rank_alias_by_ladder||{})[f.ladderKey]||{}), ra=(typeof AL[w]==='number')?AL[w]:null;
+      const rec=S.filter(z=>z.recorded), rr=z=>{ const v=(typeof z.rung==='number')?z.rung:((typeof AL[z.rank]==='number')?AL[z.rank]:0); return v; };
+      let nl=ld; if(rec.length){ const top=rec.slice().sort((x,y)=>rr(y)-rr(x))[0]; if(!ld||!ld.recorded||rr(top)>rr(ld))nl=top; }   /* the senior recorded member leads, before a drawn one */
+      for(const z of S){ if(z===nl||z.recorded||z.rank===w)continue; z.rank=w; if(ra!=null)z.rung=ra; n++; }
+      if(nl&&nl!==ld){ ld.lead=false; nl.lead=true; const i=g.roster.indexOf(nl); if(i>0){ g.roster.splice(i,1); g.roster.unshift(nl); } } }
     done[k]={f,fm,n}; }
   for(const k of Object.keys(done)){ try{ window._reprice814(done[k].f); }catch(e){} }
   for(const k of Object.keys(done)){ const o=done[k], f=o.f, inv=[].concat(...o.fm.map(m=>m.C.filter(c=>!c.named).map(c=>({x:c.x,m}))));
@@ -38393,7 +38403,8 @@ function _ov911(id,p){ const T=_T911(), db=R190U.db()||{}, e=[].concat(db.battle
 function _rs911(sv){ if(!sv)return; const T=_T911(); sv.e[17]=sv.e17; sv.e[10]=sv.e10; sv.e[11]=sv.e11; sv.e[4]=sv.e4; sv.e[5]=sv.e5; sv.e[31]=sv.e31; for(const k in (sv.L||{})){ const o=T.late||(T.late={}), x=sv.L[k]; if(x)o[k]=x.v; else delete o[k]; }
   for(const k in sv.T)for(const t in sv.T[k]){ const o=T[t]||(T[t]={}), x=sv.T[k][t]; if(x)o[k]=x.v; else delete o[k]; } }
 { const _rg911=window._range626; if(typeof _rg911==='function')window._range626=function(id,seed,T){ const g=_rg911.apply(this,arguments); try{ if(window.__PSBASE911)return g; const P=_ps911(id); if(P&&g&&_r911('pa'))return Object.assign({},g,{fl:Math.min(+g.fl||P[0].s,P[0].s),ce:g.ce?Math.max(+g.ce,P[P.length-1].s):0,ps911:P.map(x=>x.s)});   /* RULINGS 1186 (his p619 A9 a): every Scale in the record's range, and its presets */ if(P&&g)return Object.assign({},g,{fl:P[0].s,ce:P[P.length-1].s,ps911:P.map(x=>x.s)}); }catch(e){} return g; }; }
-{ const _s1204=solve; solve=function(pins,seed,state){ const r=_s1204.apply(this,arguments); try{ _fb911(r); }catch(e){} return r; }; }   /* RULINGS 1204: after every other pass, inside a preset's draw */
+{ const _s1204=solve; solve=function(pins,seed,state){ const r=_s1204.apply(this,arguments); try{ _fb911(r); }catch(e){} return r; }; }
+{ const _s1304=solve; solve=function(pins,seed,state){ const r=_s1304.apply(this,arguments); try{ window._run839(r,true); }catch(e){} return r; }; }   /* RULINGS 1304 (N2, N3): ComStar and WoB numerals once the ranks and crews are final: a lead R910 K1 raised to a bare Adept gets its numeral, a line numeral follows its final crew */   /* RULINGS 1204: after every other pass, inside a preset's draw */
 { const _sps=solve; let _dps=0;
   const go=function(pins,seed,state,id,p,free){ const sv=_ov911(id,p); window.__PS911=p; _dps++; let r; try{ r=_sps(Object.assign({},pins,{eng:pins.eng||id,scale:p.s}),seed,state); }finally{ _dps--; window.__PS911=null; _rs911(sv); }
     try{ if(r&&typeof r==='object')Object.defineProperty(r,'ps911',{value:{k:p.k,n:p.n,s:p.s,name:_psName911(p),free:!!free},enumerable:false,configurable:true}); }catch(e){} return r; };
