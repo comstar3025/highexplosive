@@ -25,6 +25,35 @@ record those commits do not carry.
 
 ---
 
+## v1.85a2 — Focht War College: Historical Exercises · 16 Dec 2026
+
+4,222,640 bytes · `17feeb57caf82b7d72500653fa3da9f3`
+Rollback: v1.85a1, `773d74c6b5ed05d167a6586f91029470`, with v1.85a1's
+`world-db.json` and `units-db.json`.
+
+1. **The book glyph on every machine print lists**, even where its pilot is
+   unnamed.
+2. **The Scale slider reaches the larger side** where both sides are as print
+   has them; 29 records that had a single Scale now have a range.
+3. **A cut keeps the Core's recorded people.**
+4. **Records**: Somerset 3049; Van Zandt 3050 under Operation REVIVAL, on the
+   Cocytus River; Phelan's Wolfhound IIC.
+
+**Data.** Two new databases on R2: `world-db-v1.85a2-d1966558.json.gz`
+(1,646,063 bytes) and `units-db-v1.85a2-55c24747.json.gz` (2,131,097 bytes, 4,642
+battles), each named by its manifest. The order of battle is v1.84's.
+
+**What this does to old links.** With the year pinned, 40 sheets against
+v1.85a1 kept their world, year and sides on 40 of 40.
+
+*Measured on the byte-identical file, with the data files served beside it:*
+no further data requests after five sheets; 441 crews on 40 sheets, none empty;
+0 page errors; deterministic; no overflow at 390, 768 and 1,180 px. Every mix of
+old and new world and record data draws, and the v1.85a1 page runs on v1.85a2's.
+No data gives "The archive is closed to you."
+
+---
+
 ## v1.85a1 — Focht War College: Historical Exercises · 16 Dec 2026
 
 4,215,998 bytes · `773d74c6b5ed05d167a6586f91029470`
