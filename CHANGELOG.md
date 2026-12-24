@@ -25,6 +25,41 @@ record those commits do not carry.
 
 ---
 
+## v1.86 — Focht War College: Historical Exercises · 24 Dec 2026
+
+4,320,411 bytes · `2078567ca3e412ca166e2a0cff5304f5`
+Rollback: v1.85a2, `17feeb57caf82b7d72500653fa3da9f3`, with v1.85a2's
+`world-db.json` and `units-db.json`.
+
+1. **One seat list per record side**: each recorded person paired with his
+   machine once; record machines from print.
+2. **The Core follows the hero formation** where print makes another formation
+   the heart of the fight.
+3. **Labels, ranks and names**: print's ancestry on formation labels; one name
+   per command, nicknames by year; members sorted by the ladder.
+4. **Scale**: the ceiling from the record's structure; capped at 100.
+5. **The Archivist** on old postings and long routes; sheets with no war line
+   print the kind of hire.
+6. **Records**: about 200 new fights from the Field Manuals, Field Reports and
+   Era Reports; one id per unit; duplicates out; corrected records; Elite
+   ratings for the Royal Divisions, Keshiks and House Guards.
+
+**Data.** Two new databases on R2: `world-db-v1.86-a7b4aa40.json.gz`
+(1,651,057 bytes) and `units-db-v1.86-90477f52.json.gz` (2,563,701 bytes, 4,858
+records), each named by its manifest. The order of battle is v1.84's.
+
+**What this does to old links.** With the year pinned, 40 sheets against
+v1.85a2 kept their world, year and sides on 23 of 40: about 200 fights are new
+and many sides now carry print's commands.
+
+*Measured on the byte-identical file, with the data files served beside it:*
+no further data requests after five sheets; 427 crews on 40 sheets, none empty;
+0 page errors; deterministic; no overflow at 390, 768 and 1,180 px. Every mix of
+old and new world and record data draws, and the v1.85a2 page runs on v1.86's.
+No data gives "The archive is closed to you."
+
+---
+
 ## v1.85a2 — Focht War College: Historical Exercises · 16 Dec 2026
 
 4,222,640 bytes · `17feeb57caf82b7d72500653fa3da9f3`
