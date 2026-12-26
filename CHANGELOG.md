@@ -25,6 +25,39 @@ record those commits do not carry.
 
 ---
 
+## v1.86a — Focht War College: Historical Exercises · 26 Dec 2026
+
+4,344,570 bytes · `7921034563bc878aead739a0082f5496`
+Rollback: v1.86, `2078567ca3e412ca166e2a0cff5304f5`, with v1.86's
+`world-db.json` and `units-db.json`.
+
+1. **Each command keeps its own people and machines**; lead seats only for a
+   lead of the right rung; every drawn seat takes its own rank.
+2. **Unnamed formations named by type**; machine seats print names are kept.
+3. **Presets keep their shape**: a Record keeps its Scale, a drawn side its
+   formations at print size.
+4. **Records**: Twycross 3057 split into the duel and the battle; Coromodir
+   3025's Record and a new Vignette; Capra 3017 and 3025 new; others corrected;
+   duplicates merged.
+5. **Sources**: every book glyph names a library or approved book, each under
+   one title.
+
+**Data.** Two new databases on R2: `world-db-v1.86a-43af9a40.json.gz`
+(1,651,229 bytes) and `units-db-v1.86a-3c883eaf.json.gz` (2,565,130 bytes, 4,857
+records), each named by its manifest. The order of battle is v1.84's.
+
+**What this does to old links.** With the year pinned, 40 sheets against v1.86
+kept their world, year and sides on 32 of 40, most changes in 3025, where new
+and corrected records join the pool.
+
+*Measured on the byte-identical file, with the data files served beside it:*
+no further data requests after five sheets; 444 crews on 40 sheets, none empty;
+0 page errors; deterministic; no overflow at 390, 768 and 1,180 px. Every mix of
+old and new world and record data draws, and the v1.86 page runs on v1.86a's.
+No data gives "The archive is closed to you."
+
+---
+
 ## v1.86 — Focht War College: Historical Exercises · 24 Dec 2026
 
 4,320,411 bytes · `2078567ca3e412ca166e2a0cff5304f5`
