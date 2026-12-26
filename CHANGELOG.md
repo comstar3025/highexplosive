@@ -25,6 +25,34 @@ record those commits do not carry.
 
 ---
 
+## v1.86b — Focht War College: Historical Exercises · 26 Dec 2026
+
+4,347,948 bytes · `bb34e26401a4a7c16d5d65cbdd3ef556`
+Rollback: v1.86a, `7921034563bc878aead739a0082f5496`, with v1.86a's
+`units-db.json`.
+
+1. **The briefing names the lance the order of battle states**; "a command
+   lance" only where that type is Command.
+2. **Copy for Discord quotes the briefing as the sheet prints it.**
+3. **Twycross 3057 .1**: Echo Nova with the Falcon Guards.
+4. **A site's own map comes first** when it is on the shelf, print's maps when
+   it is not.
+
+**Data.** One new record on R2, `units-db-v1.86b-58bf058c.json.gz` (2,565,218
+bytes), named by a new `units-db.json`. World data and the order of battle are
+unchanged.
+
+**What this does to old links.** With the year pinned, 40 sheets against
+v1.86a kept their world, year and sides on 40 of 40.
+
+*Measured on the byte-identical file, with the data files served beside it:*
+no further data requests after five sheets; 444 crews on 40 sheets, none empty;
+0 page errors; deterministic; no overflow at 390, 768 and 1,180 px. The v1.86a
+page runs on v1.86b's record and the v1.86b page on v1.86a's. No data gives
+"The archive is closed to you."
+
+---
+
 ## v1.86a — Focht War College: Historical Exercises · 26 Dec 2026
 
 4,344,570 bytes · `7921034563bc878aead739a0082f5496`
