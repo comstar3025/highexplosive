@@ -14,7 +14,7 @@ groups:
     links:
       - title: Weapon Package Comparator
         url: /tools/comparator/
-      - title: Tactical Scenario Simulator
+      - title: Historical Exercises
         url: /tools/simulator/
 
   - heading: ComStar Entertainment Ltd
