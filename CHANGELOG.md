@@ -25,6 +25,42 @@ record those commits do not carry.
 
 ---
 
+## v1.86c — Focht War College: Historical Exercises · 28 Dec 2026
+
+4,364,323 bytes · `ffd0ebf4d1fb8d316521d25dc4d7c675`
+Rollback: v1.86b, `bb34e26401a4a7c16d5d65cbdd3ef556`, with v1.86b's
+`world-db.json` and `units-db.json`.
+
+1. **Records that name no command are released**: 1,237 records held back now
+   draw, the Archivist's note saying what the exercise assumes.
+2. **Forces print only describes** take print's own description as their name.
+3. **Commands**: names by year (the Twelfth FedCom RCT to 3057, then the 4th
+   Alliance Guards); the Steel Wolves as faction and as hired Cluster; commands
+   filed twice made one.
+4. **Records**: Smithson's Chinese Bandits, Electra 3068, Waldorff 3050 .1,
+   Fanardir 3143, and Vignettes one Scale lower where their larger side fills it.
+5. **Worlds and boards**: populations grow between known figures; the lean
+   weighs the whole field.
+6. **Notes**: Land-Air 'Mechs point to Interstellar Operations; page numbers
+   without leading zeros; source titles in italics.
+7. **The homepage link** reads "Historical Exercises" (Mario, 26 Dec).
+
+**Data.** Two new databases on R2: `world-db-v1.86c-6e3d63ac.json.gz`
+(1,651,344 bytes) and `units-db-v1.86c-7f989375.json.gz` (2,579,038 bytes),
+each named by its manifest. The order of battle is v1.84's.
+
+**What this does to old links.** With the year pinned, 40 sheets against
+v1.86b kept their world, year and sides on 17 of 40: 1,237 released records
+join the pool.
+
+*Measured on the byte-identical file, with the data files served beside it:*
+no further data requests after five sheets; 452 crews on 40 sheets, none empty;
+0 page errors; deterministic; no overflow at 390, 768 and 1,180 px. Every mix of
+old and new world and record data draws, and the v1.86b page runs on v1.86c's.
+No data gives "The archive is closed to you."
+
+---
+
 ## v1.86b — Focht War College: Historical Exercises · 26 Dec 2026
 
 4,347,948 bytes · `bb34e26401a4a7c16d5d65cbdd3ef556`
