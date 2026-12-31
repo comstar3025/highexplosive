@@ -25,6 +25,39 @@ record those commits do not carry.
 
 ---
 
+## v1.87 — Focht War College: Historical Exercises · 31 Dec 2026
+
+4,421,511 bytes · `29c15bf472c471a97eb61cfb0b8bb064`
+Rollback: v1.86c, `ffd0ebf4d1fb8d316521d25dc4d7c675`, with v1.86c's
+`world-db.json` and `units-db.json`.
+
+1. **The page heading reads "Historical Exercises".**
+2. **Temperature** changes gradually with latitude and moves with the ground
+   and the weather in force; steady through polar night and midnight sun.
+3. **Who is drawn**: a command is not drawn in the years print says it was
+   gone; equipment from print's own rating first.
+4. **Orders of battle**: a Core's own print formation seated with the Core;
+   pirate bands named; twin formation names take their leaders' surnames;
+   ranks follow the side's size; surname particles kept.
+5. **Records mended from print**, among them Capra 3025, the Kungsarme's 3rd
+   Hussars, Coventry 3058's raid, Icar 3017 and Outreach 3077.
+
+**Data.** Two new databases on R2: `world-db-v1.87-4b5f0d54.json.gz`
+(1,688,052 bytes) and `units-db-v1.87-6ee1208d.json.gz` (2,612,681 bytes), each
+named by its manifest. The order of battle is v1.84's.
+
+**What this does to old links.** With the year pinned, 40 sheets against
+v1.86c kept their world, year and sides on 21 of 40.
+
+*Measured on the byte-identical file, with the data files served beside it:*
+no further data requests after five sheets; 459 crews on 40 sheets, none empty;
+0 page errors; deterministic; no overflow at 390, 768 and 1,180 px. Every mix of
+old and new world and record data draws; the v1.86c page runs on v1.87's data
+(MMMC measured one record it refuses, Kelenfold 3042). No data gives "The
+archive is closed to you."
+
+---
+
 ## v1.86c — Focht War College: Historical Exercises · 28 Dec 2026
 
 4,364,323 bytes · `ffd0ebf4d1fb8d316521d25dc4d7c675`

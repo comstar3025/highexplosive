@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en">
-<head><script>window.__R618B='v1.86c'; window._mc618draw=function(e,seed,sd,T){ try{ const L=(sd==='a'?e[4]:e[5])||[]; if(L.length<2)return null; const AT=((T&&T.attr)||{})[e[26]]||{};   const cnt=new Map(L.map(n=>[n,0])); for(const q of (e[17]||[])){ if(!q||q[0]!==sd)continue; const a=(Array.isArray(q[6])&&q[6].length)?q[6]:((AT[sd]||{})[q[2]]||null); if(a)for(const n of a)if(cnt.has(n))cnt.set(n,cnt.get(n)+1); }   const rr=rngFrom(((+seed||0)^0x618C0DE^(sd==='a'?17:29))>>>0), dd=1+Math.floor(rr()*6), W=L.filter(n=>cnt.get(n)>0); let ch;   if(dd<=2||!W.length)ch=L[Math.floor(rr()*L.length)];   else if(dd<=4){ let x=rr()*W.reduce((a,n)=>a+cnt.get(n),0); ch=W.find(n=>(x-=cnt.get(n))<0)||W[W.length-1]; }   else { const mx=Math.max(...W.map(n=>cnt.get(n))), Tt=W.filter(n=>cnt.get(n)===mx); ch=Tt[Math.floor(rr()*Tt.length)]; }   return {d:dd,ch,cnt:Object.fromEntries(cnt),eng:e[26]}; }catch(x){ return null; } };   /* r618b-9 (MC1, MC3): one draw, used by the Scale step, the stage and the pick */</script><script>window._desc628=function(n){ n=String(n==null?'':n); if(/^(the|a|an)\s/i.test(n))return null; const n0=n.replace(/\s*\([^)]*\)/g,'').replace(/\s+/g,' ').trim(); if(!n0)return null; if(/['\u2019]s(\s|$)|s['\u2019](\s|$)/.test(n0))return null;   /* a possessive does the article's work */ if(/^(\d+(st|nd|rd|th)|First|Second|Third|Fourth|Fifth|Sixth|Seventh|Eighth|Ninth|Tenth|Eleventh|Twelfth|Thirteenth|Fourteenth|Fifteenth|Sixteenth|Seventeenth|Eighteenth|Nineteenth|Twentieth)\b/.test(n0))return null;   /* a numbered unit is a name */ const core=n0.split(/ with /)[0], m=/^(.*?) of ([a-z].*)$/.exec(core), ws=(m?m[1]:core).split(' '), head=ws[ws.length-1], first=n0.split(' ')[0]; if(!(/^[a-z]/.test(head)||/^[a-z]/.test(first)))return null; const pl=(/[^s]s$/.test(head)&&!/(ss|us|is)$/.test(head))||/^(militia|security|personnel|staff|infantry|armou?r|artillery|police|cavalry|support|intelligence|resistance)$/.test(head); return {pl:pl,an:/^[aeiou]/i.test(n0)}; };   /* rc4 (RD5 a) */
+<head><script>window.__R618B='v1.87'; window._mc618draw=function(e,seed,sd,T){ try{ const L=(sd==='a'?e[4]:e[5])||[]; if(L.length<2)return null; const AT=((T&&T.attr)||{})[e[26]]||{};   const cnt=new Map(L.map(n=>[n,0])); for(const q of (e[17]||[])){ if(!q||q[0]!==sd)continue; const a=(Array.isArray(q[6])&&q[6].length)?q[6]:((AT[sd]||{})[q[2]]||null); if(a)for(const n of a)if(cnt.has(n))cnt.set(n,cnt.get(n)+1); }   const rr=rngFrom(((+seed||0)^0x618C0DE^(sd==='a'?17:29))>>>0), dd=1+Math.floor(rr()*6), W=L.filter(n=>cnt.get(n)>0); let ch;   if(dd<=2||!W.length)ch=L[Math.floor(rr()*L.length)];   else if(dd<=4){ let x=rr()*W.reduce((a,n)=>a+cnt.get(n),0); ch=W.find(n=>(x-=cnt.get(n))<0)||W[W.length-1]; }   else { const mx=Math.max(...W.map(n=>cnt.get(n))), Tt=W.filter(n=>cnt.get(n)===mx); ch=Tt[Math.floor(rr()*Tt.length)]; }   return {d:dd,ch,cnt:Object.fromEntries(cnt),eng:e[26]}; }catch(x){ return null; } };   /* r618b-9 (MC1, MC3): one draw, used by the Scale step, the stage and the pick */</script><script>window._desc628=function(n){ n=String(n==null?'':n); if(/^(the|a|an)\s/i.test(n))return null; const n0=n.replace(/\s*\([^)]*\)/g,'').replace(/\s+/g,' ').trim(); if(!n0)return null; if(/['\u2019]s(\s|$)|s['\u2019](\s|$)/.test(n0))return null;   /* a possessive does the article's work */ if(/^(\d+(st|nd|rd|th)|First|Second|Third|Fourth|Fifth|Sixth|Seventh|Eighth|Ninth|Tenth|Eleventh|Twelfth|Thirteenth|Fourteenth|Fifteenth|Sixteenth|Seventeenth|Eighteenth|Nineteenth|Twentieth)\b/.test(n0))return null;   /* a numbered unit is a name */ const core=n0.split(/ with /)[0], m=/^(.*?) of ([a-z].*)$/.exec(core), ws=(m?m[1]:core).split(' '), head=ws[ws.length-1], first=n0.split(' ')[0]; if(!(/^[a-z]/.test(head)||/^[a-z]/.test(first)))return null; const pl=(/[^s]s$/.test(head)&&!/(ss|us|is)$/.test(head))||/^(militia|security|personnel|staff|infantry|armou?r|artillery|police|cavalry|support|intelligence|resistance)$/.test(head); return {pl:pl,an:/^[aeiou]/i.test(n0)}; };   /* rc4 (RD5 a) */
 window._art628=function(h){ try{ if(!window._descL628){ const S=new Set(), B=((typeof R190U==='object'&&R190U.db)?(R190U.db()||{}):{}).battles||[];  for(const e of B){ if(!e)continue; for(const L of [e[4],e[5]])for(const n of (L||[])){ if(!window._desc628(n))continue; S.add(String(n)); try{ if(R190U.disp)S.add(String(R190U.disp(n))); if(R190U.dispP)S.add(String(R190U.dispP(n))); }catch(x){} } }  window._descL628=[...S].filter(x=>window._desc628(x)).sort((a,b)=>b.length-a.length); }  let s=String(h); const E=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));  for(const n of window._descL628){ const D=E(n), i=s.indexOf(D); if(i<0)continue; const d=window._desc628(n), pre=s.slice(Math.max(0,i-4),i); let a0=i, st=false;   if(pre==='the '&&/in command of the $/.test(s.slice(Math.max(0,i-18),i)))continue;   /* rc5 (CK5) */
    if(pre==='the '||pre==='The '){ a0=i-4; st=(pre==='The '); } else if(i===0||/[.!?]\s+$/.test(s.slice(Math.max(0,i-3),i))){ st=true; } else continue;   let t=(d.pl?'':(d.an?'an ':'a '))+D; if(st)t=t.charAt(0).toUpperCase()+t.slice(1); s=s.slice(0,a0)+t+s.slice(i+D.length); }  return s; }catch(x){ return h; } };   /* rc4 (RD5 a): the first naming in the opening */</script><script>window._range626=function(id,seed,T){ try{ const e=(typeof _aRec==='function')?_aRec(id):null; let fl=+((T.floor||{})[id])||0; const FC=(T.floorc||{})[id]; if(FC&&e){ let big=0; for(const sd of ['a','d']){ const A=FC[sd]||{'*':0}; const m=window._mc618draw(e,seed,sd,T); let lo=+A['*']||0; if(m)lo+=+A[m.ch]||0; else for(const k in A)if(k!=='*')lo+=+A[k]||0; big=Math.max(big,lo); } fl=big>0?((typeof _r816==='function'&&_r816())?Math.ceil(big/2200):Math.min(8,Math.ceil(big/2200))):0; }   /* R816 (E2, RULINGS 1035): the floor is the Scale the Core needs, past 8 */ const du=(T.duels||[]).indexOf(id)>=0&&(function(){ try{ if(!e)return true; return ['a','d'].every(sd=>{ const m=window._mc618draw(e,seed,sd,T); return !m||window._own23(e,sd,m.ch); }); }catch(x){ return true; } })(); const ce=window._ceil17?window._ceil17(id,seed,T,fl):0; return {fl:fl,ce:ce,du:du}; }catch(x){ return {fl:0,ce:0,du:false}; } };   /* rc2 (RULINGS 684; SO5 a) */
 window._scaleWhy626=function(s,fl,ce,to){ const one=fl&&ce&&fl===ce; if(fl&&s<fl)return 'The record\u2019s force does not fit an exercise at Scale '+s+': it needs Scale '+fl+' at the least. Change the Scale to '+to+(one?'':' or more')+'.'; return 'At Scale '+s+' the exercise would outgrow the record: its whole force fills Scale '+ce+' at the most. Change the Scale to '+to+(one?'':' or less')+'.'; };   /* rc2 (SO10 a): DRAFT wording, for his approval */</script><script>window._mc618draw0=window._mc618draw;window._mc618draw=function(e,seed,sd,T){ try{ if(!e)return null; const K=e[26]+'|'+sd+'|'+((+seed||0)>>>0), S=window.__MC23||(window.__MC23={}); if(S[K])return S[K];  const L=(sd==='a'?e[4]:e[5])||[]; if(L.length<2)return null; T=T||{}; let e2=e;  if(((T.rc||{})[e[26]+'|'+sd])||((T.duels||[]).indexOf(e[26])>=0)){ const AT=((T.attr||{})[e[26]]||{})[sd]||{}, own=new Set();    for(const q of (e[17]||[])){ if(!q||q[0]!==sd)continue; const a=(Array.isArray(q[6])&&q[6].length)?q[6]:(AT[q[2]]||null); if(a)for(const n of a)if(L.indexOf(n)>=0)own.add(n); }    if(own.size&&own.size<L.length){ e2=e.slice(); e2[sd==='a'?4:5]=L.filter(n=>own.has(n)); } }  let m=null; const L2=(sd==='a'?e2[4]:e2[5]); if(L2.length>=2){ m=window._mc618draw0(e2,seed,sd,T); if(m&&e2!==e)m=Object.assign({},m,{dc1:L2.slice()}); } else m={d:0,ch:L2[0],cnt:{},eng:e[26],dc1:L2.slice()};  if(m){ S[K]=m; (window.__MC23L||(window.__MC23L={}))[e[26]+'|'+sd]=m; } return m; }catch(x){ return null; } };   /* r618b-23 (MC6, DC1 a): decided once, stored, read by all */window._own23=function(e,sd,ch){ try{ if(!e||!ch)return true; const T=((typeof R190U==='object'&&R190U.db)?(R190U.db()||{}):{}).r618||{}, AT=((T.attr||{})[e[26]]||{})[sd]||{}, S=new Set();  for(const q of (e[17]||[])){ if(!q||q[0]!==sd)continue; const a=(Array.isArray(q[6])&&q[6].length)?q[6]:(AT[q[2]]||null); if(a)a.forEach(n=>S.add(n)); }  for(const m of ((((T.mattr||{})[e[26]]||{})[sd])||[]))if(m&&m[1])m[1].forEach(n=>S.add(n));  if(!S.size)return true; const nk=window._nk618||(t=>String(t||'').toLowerCase()); return [...S].some(n=>nk(n)===nk(ch)); }catch(x){ return true; } };   /* r618b-23 (MC6 G3) */window._own23sz=function(n){ n=String(n||'').toLowerCase(); if(/\b(galaxy|army group|corps|brigade)\b/.test(n))return 'multi-regiment'; if(/\b(regiment|rct|cluster|keshik|division|legio|legion)\b/.test(n))return 'regiment';  if(/\bbattalion\b/.test(n))return 'battalion'; if(/\b(company|trinary|binary|supernova|task force)\b/.test(n))return 'company'; return null; };window._sz23=function(tag,name){ if(!tag||!name)return tag; const O=['lance','company','battalion','regiment','multi-regiment'], o=window._own23sz(name), i=O.indexOf(tag), j=O.indexOf(o); return (o&&i>=0&&j>=0&&j<i)?o:tag; };   /* r618b-23 (MC6 G3) */window._ech23=function(tag,name){ if(!tag||!name)return tag; const EC={company:1,lance:1,trinary:1,binary:1,star:1,battalion:2,cluster:2,regiment:3,brigade:3,division:3,corps:3,galaxy:3,keshik:3};  const n=String(name).toLowerCase().replace(/\brct\b/,'regiment'); let w=null; for(const k of ['galaxy','corps','brigade','division','regiment','keshik','cluster','battalion','company','trinary','binary'])if(new RegExp('\\b'+k+'\\b').test(n)){ w=k; break; }  const a=EC[String(tag).toLowerCase()], b=w?EC[w]:null; return (a&&b&&b<a)?w:tag; };   /* r618b-23 (MC6 G3) */window._duel15=function(e){ try{ const T=((typeof R190U==='object'&&R190U.db)?(R190U.db()||{}):{}).r618||{}; if((T.duels||[]).indexOf(e[26])<0)return false;  return ['a','d'].every(sd=>{ const m=(window.__MC23L||{})[e[26]+'|'+sd]; return !m||window._own23(e,sd,m.ch); }); }catch(x){ return false; } };   /* r618b-23 (MC6 G3) */window._mhit23=function(m0,k){ const m=String(m0||'').toLowerCase().replace(/\s*[x\u00d7]\s*\d+$/,'').trim(); k=String(k||'').toLowerCase().trim(); return !!k&&(m===k||m.indexOf(k+' ')===0||m.indexOf('('+k+')')>=0||k.indexOf(m+' ')===0); };window._mdrop23=function(Lm,k){ const L=(Lm||[]).slice(), i=L.findIndex(m=>window._mhit23(m,k)); if(i<0)return null; const nx=(String(L[i]).match(/\s*[x\u00d7]\s*(\d+)$/)||[])[1];  if(nx&&+nx>2)L[i]=String(L[i]).replace(/\s*[x\u00d7]\s*\d+$/,' x'+(+nx-1)); else if(nx&&+nx===2)L[i]=String(L[i]).replace(/\s*[x\u00d7]\s*\d+$/,''); else L.splice(i,1); return L; };window._core13_0=window._core13; window._core13=function(battle,out,r){ let B=window._core13_0(battle,out,r); try{ const T=((typeof R190U==='object'&&R190U.db)?(R190U.db()||{}):{}).r618||{}, MA=(T.mattr||{})[battle[26]]; if(!MA)return B;  const orig=B._orig13||battle, nk=window._nk618||(t=>String(t||'').toLowerCase()); let C=null; const lg=window.__CORE23={};  for(const side of ['attacker','defender']){ const code=r[side], sd=code===battle[2]?'a':(code===battle[3]?'d':null); if(!sd||!MA[sd])continue; const L=(sd==='a'?battle[4]:battle[5])||[]; if(L.length<2)continue;    const hn=out&&out[side]&&out[side].name; let cm=hn?(L.find(n=>nk(n)===nk(hn))||L.find(n=>nk(n).indexOf(nk(hn))>=0||nk(hn).indexOf(nk(n))>=0)):null; if(!cm){ const m=((window.__MC23L||{})[battle[26]+'|'+sd])||window._mc618draw(battle,r.seed,sd,T); cm=m&&m.ch; } if(!cm)continue;    for(const [mn,cs] of MA[sd]){ if(!cs||cs.some(n=>nk(n)===nk(cm)))continue; const src=C||B, li=sd==='a'?10:11; let L2=window._mdrop23(src[li],mn), slot=li; if(!L2){ L2=window._mdrop23(src[12],mn); slot=12; } if(!L2)continue;      if(!C)C=B.slice(); C[slot]=L2; (lg[side]||(lg[side]=[])).push(mn); } }  if(C){ try{ Object.defineProperty(C,'_orig13',{value:orig,enumerable:false}); }catch(e){} return C; } }catch(e){} return B; };   /* r618b-23 (AT2 a) */</script><script>window._an10q22=function(R){ let P=0,M=0; for(const x of R){ if(!x)continue; if(x.recorded)P++; if(x.recMach||x.recRow617||(x.recorded&&!x.c1c22))M++; } return P>=2||M>=1; };   /* r618b-22 (AN10b a) */</script><script>window._ceil17=function(id,seed,T,fl){ try{ const C=((T&&T.ceilc)||{})[id]; if(!C)return 0; const e=(typeof _aRec==='function')?_aRec(id):null; if(!e)return 0; let c=0; for(const sd of ['a','d']){ const A=C[sd]; if(!A)continue; const m=window._mc618draw?window._mc618draw(e,seed,sd,T):null; const v=(m&&m.ch&&A[m.ch]!=null)?A[m.ch]:(A['*']!=null?A['*']:(m?0:Math.max(0,...Object.values(A)))); if(v>0)c=Math.max(c,Math.min((typeof _r816==='function'&&_r816())?99:8,Math.max(1,Math.floor(v*1.1/2000)))); }   /* r618b-18: rounded down */ if(c&&fl&&c<fl)c=fl; return c; }catch(x){ return 0; } };   /* r618b-17 (his p368): k x 2,000 x 1.10 >= the record-complete side's maximum; the floor wins */</script><script>window._reb16=function(code,pu,planet,year,opp,rid){ try{ if(code!=='REB')return code; const _c649=(typeof window._rebCult649==='function')?window._rebCult649(pu,rid):null; if(_c649)return _c649;   /* R649b (RULINGS 701): a rising side is built in its command's culture */ const ck=String((pu&&pu.ckey)||''); const m=/^c:([a-z0-9]+)\./.exec(ck); const F=(typeof D==='object'&&D.factions)||{}; if(m){ const k=m[1].toUpperCase(); if(/^(MERC|IND|PIR|REB|BAN)$/.test(k))return code; if(F[k])return k; } const o=(typeof owner==='function'&&planet)?(owner(planet,+year)||[]):[]; const h=o.find(c=>!/^(REB|IND|PIR|MERC|NONE)$/.test(c)&&F[c]); return h||code; }catch(e){ return code; } };   /* r618b-16 (P1 a) */</script><script>window._cmd16=function(g){ if(g&&typeof _n829==='function'&&_n829()&&typeof _ce741==='function')return _ce741(g,g.formationId);   /* R829: the place */ return !!g&&(/command/i.test(String(g.formationId||''))||/^command\b/i.test(String(g.formation||''))); };   /* r618b-16 (QB5 b) */</script><script>window._attrOK15=function(e,sd,q,cmd){ try{ if(!cmd)return true; const T=((typeof R190U==='object'&&R190U.db)?(R190U.db()||{}):{}).r618||{};
@@ -1809,11 +1809,11 @@ button.rgb820:focus-visible{outline:2px solid var(--gold);outline-offset:1px}
     <img class="mark" src="data:image/png;base64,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" alt=""
          width="14" height="30">
     <div class="titles">
-      <h1>Tactical Scenario Simulator</h1>
+      <h1>Historical Exercises</h1>   
       
       <p class="sub">Property of the Focht War College, Tukayyid.</p>
     </div>
-    <span class="ver">v1.86c</span>
+    <span class="ver">v1.87</span>
   </div>
   <hr class="titlerule">
 
@@ -6331,6 +6331,10 @@ window.__TACGEN_SCHEMA={page:(window.__R618B||''),world:1,records:1};
       var fid = formations[g] ? formations[g].id : null;
       var gq = gQual[g];
       var gRung = gKesh[g] ? ((KCFG && KCFG.rung) || 'Keshik') : null;
+      if (!gRung && o.eq1489f && typeof o.eq1489f.at === 'function') {   /* RULINGS 1489 (S-SKEQ rung 6): a veteran formation +1 on the roll, an elite +2, as steps above the side's skill */
+        var _qi89 = _QL504.indexOf(gq), _si89 = _QL504.indexOf(o.quality);
+        if (_qi89 >= 0 && _si89 >= 0 && _qi89 > _si89) { var _l89 = o.eq1489f.at(_qi89 - _si89); if (_l89 && _l89 !== o.rn1489) gRung = _l89; }
+        if (root.__EQ89DBG) root.__EQ89DBG.push([gq, o.quality, o.rn1489, gRung]); }
       /* The machines are bought at THIS formation's target, out of THIS
          formation's pool - which is the half rev 1 got wrong: moving the skill
          anchor alone left the gear exactly where it was. */
@@ -6393,7 +6397,8 @@ window.__TACGEN_SCHEMA={page:(window.__R618B||''),world:1,records:1};
                     idx: [], unmet: unmetOf(o.rules, fid, picked, shape.sizes[g], picked.waiver) });
       try { Object.defineProperty(groups[g], 'pool', { value: gPool, enumerable: false }); } catch (e) {}
       if (_F652 && g < _F652.G.length) { try { Object.defineProperty(groups[g], '_fx6', { value: picked._k6e || [], enumerable: false }); Object.defineProperty(groups[g], '_nl6', { value: !!_F652.NL[g], enumerable: false }); } catch (e) {} }   /* R652 step 2: for the lead seat (nameCommanders) */
-      try { Object.defineProperty(groups[g], 'fid504q', { value: fid, enumerable: false }); } catch (e) {}   /* R504 QR2 b */   /* R369 (his PR2): this formation's own pool */
+      try { Object.defineProperty(groups[g], 'fid504q', { value: fid, enumerable: false }); } catch (e) {}   /* R504 QR2 b */
+      try { Object.defineProperty(groups[g], 'q1489', { value: gq, enumerable: false }); } catch (e) {}   /* RULINGS 1489: the skill this formation's machines were drawn at (R504 may raise it after) */   /* R369 (his PR2): this formation's own pool */
       if (_u504 !== null) groups[g].lvl504u = _u504;   /* R504 R3L a */
       for (i = 0; i < picked.length; i++) { groups[g].idx.push(all.length); all.push(picked[i]); }
     }
@@ -7859,6 +7864,7 @@ window.__TACGEN_SCHEMA={page:(window.__R618B||''),world:1,records:1};
         split5: !!(SHAPE.splits && SHAPE.splits(o.shapecfg, { mission: o.mission, side: o.role || o.side, complication: o.complication })),   /* R504 A2 a */
         entriesFor: entriesForQuality,
         ratingFor: ratingForQuality,      /* R142 (K3) */
+        eq1489f: o.eq1489f || null, rn1489: o.ratingName || null,   /* RULINGS 1489: rung 6's roll and the side's letter, into the attempt (the recurring fault) */
         echelon: ech, shapecfg: o.shapecfg, poolcfg: poolcfg, choice: ch,
         driftRelax: relax.pilot_skill,
         /* under the window we need dearer crews, over it cheaper ones */
@@ -8096,6 +8102,7 @@ window.__TACGEN_SCHEMA={page:(window.__R618B||''),world:1,records:1};
                  bookName: g.formation ? (g.formation.bookName || null) : null,
                  idx: g.idx, unmet: g.unmet, report: g.report || null,
                  waiver: !!g.waiver, co: g.co, coHow: g.coHow };
+        try { Object.defineProperty(_o369, 'q1489', { value: g.q1489 || null, enumerable: false }); } catch (e) {}   /* RULINGS 1489: carried for the probe */
         if (g.place741 !== undefined) _o369.place741 = !!g.place741;   /* R829: the place reaches the sheet (it was dropped here) */
         try { Object.defineProperty(_o369, 'pool', { value: g.pool || null, enumerable: false }); } catch (e) {}   /* R369 (his PR2): carried, not dropped (the recurring fault) */
         return _o369;
@@ -8395,6 +8402,18 @@ window.__TACGEN_SCHEMA={page:(window.__R618B||''),world:1,records:1};
       if (ctx.keshikRec) quality = ctx.keshikQ || 'elite';   /* R427 (his KSH3 a, KSH3U a) */
       if (ctx.qcap541) quality = _qcap541(quality, ctx.qcap541);   /* R541 (his p257 Q8 a) */
     }
+    /* RULINGS 1489 (S-SKEQ rung 6): the centre plus the side's skill as drawn (or MMR's Regular), half grades each half the time,
+       then the side's 2D6 (2: two tables worse; 3-5 one; 6-8 as centred; 9-11 one better; 12 two); a formation above the side's
+       skill adds its steps to the roll (oobfill) */
+    var _rn89 = ctx.ratingName || null, _f89 = null, _e89 = ctx.eq1489;
+    if (_e89 && !_rn89) { try {
+      var _sq = _e89.skill || quality, _v = (_e89.cs !== null && _e89.cs !== undefined) ? _e89.cs : _e89.base + ((_e89.sm || {})[_sq] || 0);
+      _v = Math.max(0, Math.min(4, _v)); var _lo = Math.floor(_v + 1e-9), _gi = (_v - _lo > 1e-9) ? (_e89.u < 0.5 ? _lo : Math.min(4, _lo + 1)) : _lo;
+      var _T = _e89.tab || {}, _sh = function (t) { t = Math.max(2, Math.min(12, t)); var x = _T[String(t)]; return (typeof x === 'number') ? x : (t <= 2 ? -2 : (t <= 5 ? -1 : (t <= 8 ? 0 : (t <= 11 ? 1 : 2)))); };
+      var _L = 'FDCBA', _at = function (st) { return _L.charAt(Math.max(0, Math.min(4, _gi + _sh(_e89.roll + (st > 0 ? st * (_e89.per || 1) : 0))))); };
+      _rn89 = _at(0); _f89 = { at: _at, gi: _gi, roll: _e89.roll };
+      try { var _W89 = (typeof window !== 'undefined') ? window : globalThis; (_W89.__EQ1489B = _W89.__EQ1489B || {})[ctx.side] = { letter: _rn89, centre: _v, gi: _gi, roll: _e89.roll, q: quality, how: _e89.how }; } catch (e2) {}
+    } catch (e1) { _rn89 = ctx.ratingName || null; _f89 = null; } }
 
     var r;
     try {
@@ -8435,7 +8454,8 @@ window.__TACGEN_SCHEMA={page:(window.__R618B||''),world:1,records:1};
         boost: ctx.boost || null,   /* R234: the recorded battle's machines */
         exclude: ctx.exclude || null,   /* R319 (his UV1): unique machines, never drawn into a pool */
         cmdRules: ctx.cmdRules || null,   /* R589m (his FR1, AG1): the fielded command's own rules */
-        ratingName: ctx.ratingName || null,   /* R298 (his SOL1): a Solahma command draws from the Solahma table */
+        ratingName: _rn89,   /* R298 (his SOL1): a Solahma command draws from the Solahma table; RULINGS 1489: rung 6's letter */
+        eq1489f: _f89,   /* RULINGS 1489: a formation's steps above the side's skill on the roll */
         shape655: ctx.shape655 || null,   /* R655 */
         pinForms: ctx.pinForms || null, noCmd22: !!ctx.noCmd22, fix652: ctx.fix652 || null, place741: !!ctx.place829, hq829: !!ctx.hq829   /* R829 */   /* R652 step 2 */   /* r618b-22 (AN1b) */   /* R492 (his PM3): a Precentor's formations, fielded first */
       });
@@ -8846,6 +8866,33 @@ function _steps760(mo,h){ if(!(mo>=1&&mo<=12)||!h)return null; let i=mo-1; if(h=
 let _SK760=null;   /* the season steps a record's month allows, while its hour is resolved */
 function _r759(k){ try{ const c=D.forces&&D.forces.engine_rules_r736; return _x736()&&c['r759'+k]!==false; }catch(e){ return false; } }   /* R759: p505 builds, sub-switches r759<key> */
 function _r758(k){ try{ const c=D.forces&&D.forces.engine_rules_r736; return _x736()&&c['r758'+k]!==false; }catch(e){ return false; } }   /* R758: p505 builds, sub-switches r758<key> */
+/* RULINGS 1472 (his Desk p786 Q1 a, Q2 a): S-STATUS. A command is not drawn in the years it is gone: from a loss (db.cstat, from
+   data/registry/command-status.csv) until a rebuild, or until a posting, an event or a battle of its own shows it in the field again.
+   Careful (Q2 a): a loss counts from its range's first year and a rebuild from its last; a posting inside a loss's range shows the
+   command was still there, so the loss counts from the year after it (a loss bounded only above, from the year after the last posting
+   before the bound). Not for a command the record names on the sheet, nor a pinned or contracted one. Switch: r1472. */
+function _r1472(){ try{ const c=D.forces&&D.forces.engine_rules_r736; return _x736()&&c.r1472!==false; }catch(e){ return false; } }
+let _GN1472=null;
+function _gone1472(k,Y){ try{ if(!k||Y===null||Y===undefined||isNaN(+Y)||!_r1472()||typeof R190U!=='object'||!R190U.db)return false;
+  const DB=R190U.db(); const S=DB&&DB.cstat&&DB.cstat[k]; if(!S)return false; Y=+Y;
+  if(!_GN1472||_GN1472.db!==DB)_GN1472={db:DB,c:new Map()};
+  const _f79=_r1479('f'); let o=_GN1472.c.get(k+'|'+_f79);   /* RULINGS 1479: the formation rule's switch in the key */
+  if(!o){ const P=[]; for(const f in (DB.units||{}))for(const u of DB.units[f])if(u[10]===k&&!/^(destroyed|disbanded|not yet formed)$/.test(u[11]||'')&&typeof u[1]==='number')P.push(u[1]);
+    P.sort((a,b)=>a-b); const L=[], R=[];
+    for(const x of S){ const y=x[1], lo=x[2], hi=x[3];
+      if(x[0]===2){ if(!_f79)continue; let F=(y!=null)?y:(hi!=null?hi:lo); if(F==null)continue; if(P.length&&P[0]<F)continue; L.push(-1e9); R.push(F); continue; }   /* RULINGS 1479: not drawn before it was formed (a range's last year); a posting before that year shows it there (Q2 a): the row then says nothing about the years before (an earlier unit of the name, or a wrong year: to MMR) */
+      if(x[0]===1){ let b=null;
+        if(y!=null)b=y;
+        else if(hi!=null){ let p=null; for(const q of P)if(q<=hi&&(lo==null||q>=lo))p=q; b=(p!==null)?Math.min(hi,p+1):(lo!=null?lo:hi); if(lo!=null&&b<lo)b=lo; }
+        else if(lo!=null)b=lo;
+        if(b!==null)L.push(b); }
+      else{ const v=(y!=null)?y:(hi!=null?hi:lo); if(v!=null)R.push(v); } }
+    o={P,L,R}; _GN1472.c.set(k+'|'+_f79,o); }
+  let b=null; for(const x of o.L)if(x<=Y&&(b===null||x>b))b=x;
+  if(b===null)return false;
+  for(const x of o.R)if(x>b&&x<=Y)return false;
+  for(const q of o.P)if(q>b&&q<=Y)return false;
+  return true; }catch(e){ return false; } }
 function _r1461(k){ try{ const c=D.forces&&D.forces.engine_rules_r736; return _x736()&&c.r1461!==false&&(!k||c['r1461'+k]!==false); }catch(e){ return false; } }
 /* RULINGS 1461 (his Desk p780 J1 a): a command's display name (command-names.csv, column display) for the year: the narrowest marked row covering it;
    with no year, or none covering it, the one covering its whole life (J2 a: once units-config's display_names); else null (the one-name rule, R518t) */
@@ -8854,6 +8901,67 @@ function _dsp1461(ck,y){ try{ const DB=(typeof R190U==='object'&&R190U.db)?R190U
   if(!L.length)return W; L.sort((a,b)=>((a[2]||9999)-(a[1]||0))-((b[2]||9999)-(b[1]||0))); return L[0][0]; }catch(e){ return null; } }
 function _r1460(k){ try{ const c=D.forces&&D.forces.engine_rules_r736; return _x736()&&c.r1460!==false&&(!k||c['r1460'+k]!==false); }catch(e){ return false; } }   /* RULINGS 1460: switch (cl) */
 function _cl1460(ck){ try{ if(!ck||!_r1460('cl'))return false; const DB=(typeof R190U==='object'&&R190U.db)?R190U.db():null; const o=DB&&DB.cult2&&DB.cult2[ck]; return !!(o&&o[0]==='clan'); }catch(e){ return false; } }   /* RULINGS 1460 (his Desk p779 H1 a): a command whose rank culture is 'clan' (command-culture-overrides.csv) fields Stars and Clan ranks on any side, with the side's own machines */
+function _r1489(){ try{ const c=D.forces&&D.forces.engine_rules_r736; return _x736()&&c.r1489===true; }catch(e){ return false; } }   /* RULINGS 1489 (his chat, 31 Dec; MMR's R589e): S-SKEQ, the equipment quality ladder; on (r1489 false: the build as it was) */
+function _eq1489(o){ try{   /* RULINGS 1489: o {ck, year, seed, side, code, merc, mil, clan}; a letter (rungs 1-5, 7) or rung 6's centre for the bridge; null: today's rule */
+  const CE=((D.units_cfg||{}).command_equipment)||{}, X=CE.r589e; if(!X||o.clan)return null;
+  const G='FDCBA', LM=CE.letter_map||{}, P=X.params||{}, N=(v,d)=>(typeof v==='number')?v:d, H=N(P.hold,2), Z=N(P.gone,22), y=+o.year, c0=String(o.code||'');
+  if(c0==='SLIE'||c0==='MT')return null;   /* the Exiles: R415, R416 as built */
+  if(c0==='SL'||(o.ck&&/^c:sl\./.test(o.ck))){ const SD=X.sldf||{}, RW=SD.rw||null;   /* the SLDF rule (R589b S1-S4; his 'yes', 'agree', 'yes'): no ladder; RULINGS 1490 (W1 a, W2 a) */
+    const inRW=!!(RW&&y>=N(RW.from,2577)&&y<=N(RW.to,2597));
+    if(!SD.holder||y<N(SD.from,2577)||y>N(SD.to,2784)||(!o.ck&&!inRW))return null;   /* outside 2577-2784, or an unnamed SLDF side outside the war: today's rule */
+    if(o.ck&&(SD.royal||[]).indexOf(o.ck)>=0)return {rung:'S',letter:'A',how:'sldf royal',faction:'TH',src:'Field Manual: SLDF 240'};   /* a Royal command: the Hegemony's table */
+    let L=null, how=null;
+    if(inRW){ const s1=((+o.seed||0)^(o.side==='attacker'?0x2545F491:0x9E3779B1))>>>0;   /* RULINGS 1490 W2 a: the nation of origin on 2D6 (Historical: Reunification War p. 170; 4 rolls again) */
+      const d6=k=>{ let h=Math.imul((s1^(0x7F4A7C15+k))>>>0,2246822519)>>>0; h^=h>>>13; h=Math.imul(h,3266489917)>>>0; h^=h>>>16; return 1+Math.floor((h>>>0)/4294967296*6); };
+      let n=null; for(let t=0;t<12&&!n;t++)n=(RW.nation||{})[String(d6(2*t)+d6(2*t+1))]||null;
+      if(n&&SD.holder[n]){ L=SD.holder[n]; how='sldf nation '+n; } }
+    else try{ if(o.world){ if(!X._pw){ X._pw=new Map(); for(const q of (D.planets||[]))if(q&&q.n&&!X._pw.has(q.n))X._pw.set(q.n,q); }
+      const wp=X._pw.get(o.world), ow=wp?owner(wp,y):null; let h=Array.isArray(ow)?ow[0]:ow, via='';
+      if(wp&&(h==='SL'||h==='AE')){ let pr=null; for(const e of (wp.o||[])){ if(e[0]>y)break; const q=(e[1]||[]).filter(x=>x!=='SL'&&x!=='AE'); if(q.length)pr=q[0]; }   /* RULINGS 1490 W1 a: the realm that held it before the Star League or Amaris */
+        if(pr){ via=' (held by '+h+')'; h=pr; } }
+      if(h&&SD.holder[h]){ L=SD.holder[h]; how='sldf posting '+h+via; } } }catch(e){ L=null; }
+    if(!L&&o.ck&&(SD.station||{})[o.ck]){ L=SD.station[o.ck]; how='sldf station'; }   /* the printed station where the posting world says nothing */
+    if(!L)return null;
+    let g=G.indexOf(L); if(o.ck&&(SD.up||[]).indexOf(o.ck)>=0){ g=Math.min(4,g+1); how+=', one up'; }   /* an Independent Regiment or an Olympiad champion */
+    return {rung:'S',letter:G.charAt(g),how:how,src:'Field Manual: SLDF 240'}; }
+  const s0=((+o.seed||0)^(o.side==='attacker'?0x2545F491:0x9E3779B1))>>>0;
+  const hs=t=>{ let h=Math.imul((s0^t)>>>0,2246822519)>>>0; h^=h>>>13; h=Math.imul(h,3266489917)>>>0; h^=h>>>16; return (h>>>0)/4294967296; };
+  if(!X._ms){ X._ms=new Set(X.mil||[]); X._cs=new Set(X.csw||[]); }
+  const spans=k=>{ const out=[]; for(const s of ((CE.ratings||{})[k]||[]).concat((X.ratings||{})[k]||[])){ const L=String(s[2]||'').toUpperCase(), L2=LM[L]||L, g=L2.length===1?G.indexOf(L2):-1; if(g>=0)out.push([+s[0],+s[1],g,s[3]||null]); } return out; };
+  const near=k=>spans(k).filter(s=>s[0]-H<=y&&y<=s[1]+H).map(s=>s[2]);
+  const R=(rung,g,how,src)=>({rung:rung,letter:G.charAt(Math.max(0,Math.min(4,g))),how:how,src:src||null});
+  const M=P.modifiers||{}, C0=P.centre||{};
+  const M6=(mil,cs,sk,how)=>{ let b=(y>=3025&&y<=3067)?N(C0['3025-3067'],2.5):N(C0['default'],2);
+    if(mil)b+=N(M.militia,-1); if(y>=2765&&y<=2864)b+=N(M.years_2765_2864,-0.5); if(y>3085)b+=N(M.years_after_3085,0.5);
+    return {rung:6, how:how, base:b, cs:cs?N(P.comstar_word_of_blake_centre,3.5):null, skill:sk||null, u:hs(0x6A09E667),
+            roll:(1+Math.floor(hs(0xBB67AE85)*6))+(1+Math.floor(hs(0x3C6EF372)*6)),
+            sm:{green:N(M.green,-0.5),regular:0,veteran:N(M.veteran,0.5),elite:N(M.elite,1)}, tab:P.side_roll_2d6||null,
+            per:N((P.formation_bonus_on_the_roll||{}).per_step_above_the_side_skill,1)}; };
+  if(o.ck){ const sp=spans(o.ck);
+    if(sp.length){ const ins=sp.filter(s=>s[0]-H<=y&&y<=s[1]+H);   /* rung 1: a printed reading, held two years either side */
+      if(ins.length){ const ex=ins.filter(s=>s[0]<=y&&y<=s[1]), L=(ex.length?ex:ins).slice().sort((a,b)=>(b[0]-a[0])||((a[1]-a[0])-(b[1]-b[0])))[0]; return R(1,L[2],'printed',L[3]); }
+      const pv=sp.filter(s=>s[1]<y), nx=sp.filter(s=>s[0]>y);
+      if(pv.length&&nx.length){ const a=pv.reduce((m,s)=>s[1]>m[1]?s:m), b=nx.reduce((m,s)=>s[0]<m[0]?s:m), w=(y<=(a[1]+b[0])/2)?a:b; return R(2,w[2],'between',w[3]); }   /* rung 2 */
+      const e=pv.length?pv.reduce((m,s)=>s[1]>m[1]?s:m):nx.reduce((m,s)=>s[0]<m[0]?s:m), d=pv.length?(y-e[1]):(e[0]-y);
+      if(d<Z){ const h=Math.imul(s0,2246822519)>>>0; if(h/4294967296<(Z-d)/(Z-H))return R(3,e[2],'fade',e[3]); } }   /* rung 3: the fade as built (its die) */
+    const kd=(X.parents||{})[o.ck]; if(kd){ const k=[]; for(const c of kd)k.push(...near(c)); if(k.length)return R(4,Math.round(k.reduce((a,b)=>a+b,0)/k.length+1e-9),'parent'); }   /* rung 4 */
+    const bk=(X.brigade||{})[o.ck]; if(bk){ const s=[]; for(const c of ((X.members||{})[bk]||[]))if(c!==o.ck)s.push(...near(c)); if(s.length>=2)return R(5,Math.round(s.reduce((a,b)=>a+b,0)/s.length+1e-9),'sisters'); }   /* rung 5 */
+    return M6(X._ms.has(o.ck),X._cs.has(o.ck),null,'modifiers'); }   /* rung 6 */
+  if(o.mil)return M6(true,false,null,'militia');   /* an unnamed militia or local force: rung 6, the militia step */
+  const pw=o.merc?'MERC':String(o.code||''), row=((X.mix||{})[pw]||[]).find(r=>r[0]<=y&&y<=r[1]);
+  if(row){ const sh=row[2], t=sh.reduce((a,b)=>a+b,0)||1, u=hs(0x51A7E589)*t; let acc=0; for(let i=0;i<5;i++){ acc+=sh[i]; if(u<acc)return R(7,4-i,'mix'); } return R(7,0,'mix'); }   /* rung 7 */
+  return M6(false,pw==='CS'||pw==='WOB','regular','no mix row');   /* MMR's proposal: rung 6 at Regular */
+}catch(e){ return null; } }
+function _r1481(){ try{ const c=D.forces&&D.forces.engine_rules_r736; return _x736()&&c.r1481===true; }catch(e){ return false; } }   /* RULINGS 1482 (his Desk p797): C-LABEL by the story tags in the data (data/story-labels.csv); on (r1481 false turns it off; r1481a false, the arrival form); was RULINGS 1480 B6: C-LABEL, off until he rules (r1481 true turns it on) */
+function _sl1481(g){ try{ if(!g||!g.label||/^Elements of /i.test(g.label))return null; const DB=(typeof R190U==='object'&&R190U.db)?R190U.db():null, M=DB&&DB.r618&&DB.r618.sl1481; if(!M)return null;   /* RULINGS 1482 (his Desk p797): the label's story tag, [form, story] */
+    const L=String(g.label).split(',')[0].replace(/\u2019/g,"'").trim(); return M[L]||null; }catch(e){ return null; } }
+function _lab1481(g,f,ladder,t){ try{ if(!_r1481())return null; const x=_sl1481(g); if(!x||x[0]!=='F')return null; return t?x[1]+', '+t:x[1]; }catch(e){ return null; } }   /* RULINGS 1482: form F, the forces sentence names the label, then its type */
+function _a1481(g){ try{ if(!_r1481()||!(D.forces.engine_rules_r736.r1481a!==false))return null; const x=_sl1481(g); return (x&&x[0]==='A')?x[1]:null; }catch(e){ return null; } }   /* RULINGS 1482: form A, the arrival sentence names the label */
+function _r1483(k){ try{ const c=D.forces&&D.forces.engine_rules_r736; return _x736()&&c.r1483!==false&&(!k||c['r1483'+k]!==false); }catch(e){ return false; } }   /* RULINGS 1483: switch (k3, k5) */
+function _r1480(k){ try{ const c=D.forces&&D.forces.engine_rules_r736; return _x736()&&c.r1480!==false&&(!k||c['r1480'+k]!==false); }catch(e){ return false; } }   /* RULINGS 1480: switch (ro, kf) */
+function _nm1480(id){ try{ if(!_r1480('ro'))return false; const e=_aRec(id), t=e&&e[31]; return !(t&&typeof t==='object'&&Array.isArray(t.m)&&t.m.length); }catch(e){ return false; } }   /* RULINGS 1480 (his Desk p793 B3 a): a record with no recorded mission cannot reach A+, so Align is not offered */
+function _r1479(k){ try{ const c=D.forces&&D.forces.engine_rules_r736; return _x736()&&c.r1479!==false&&(!k||c['r1479'+k]!==false); }catch(e){ return false; } }   /* RULINGS 1479: switch (nc) */
+function _nc1479(e){ return !!(e&&_r1479('nc')&&_r1442('bx')&&_x688('sbx')&&e[31]&&typeof e[31]==='object'&&e[31].nc1479); }   /* RULINGS 1479 (his Desk p792 NC1 a): a record naming no command, in db.battles */
 function _r1458(k){ try{ const c=D.forces&&D.forces.engine_rules_r736; return _x736()&&c.r1458!==false&&(!k||c['r1458'+k]!==false); }catch(e){ return false; } }   /* RULINGS 1458: switch (e1, rg, rct) */
 function _r1449(k){ try{ const c=D.forces&&D.forces.engine_rules_r736; return _x736()&&c.r1449!==false&&(!k||c['r1449'+k]!==false); }catch(e){ return false; } }   /* RULINGS 1449: switch (pz, it) */
 function _pz1449(s){ s=String(s==null?'':s); try{ if(!_r1449('pz'))return s; return s.replace(/(^|[^\d.])0+(\d)/g,'$1$2'); }catch(e){ return s; } }   /* RULINGS 1449 (his p771 Y2 a): 'p. 007' prints 'p. 7' */
@@ -8877,6 +8985,7 @@ function _seat1431(f,base,o,del){
   return x;
 }
 try{ window._seat1431=_seat1431; }catch(e){}
+function _r1495(k){ try{ const c=D.forces&&D.forces.engine_rules_r736; return _x736()&&c.r1495!==false&&(!k||c['r1495'+k]!==false); }catch(e){ return false; } }   /* RULINGS 1495 (his Desk p805): sub-switches cp (T2), and the p805 page items */
 function _r1430(k){ try{ const c=D.forces&&D.forces.engine_rules_r736; return _x736()&&c.r1430!==false&&(!k||c['r1430'+k]!==false); }catch(e){ return false; } }   /* R1430: a formation table person with no machine takes a drawn one in his seat */
 function _r1429(){ try{ const c=D.forces&&D.forces.engine_rules_r736; return _x736()&&c.r1429!==false; }catch(e){ return false; } }   /* R1429: a record's time of day with Extreme Heat */
 function _r757(k){ try{ const c=D.forces&&D.forces.engine_rules_r736; return _x736()&&c['r757'+k]!==false; }catch(e){ return false; } }   /* R757: W1a S-TERRA, sub-switches r757<key> */
@@ -9027,7 +9136,7 @@ function _bxRow688(id){ if(!id||!_x688('sbx'))return null; try{ const DB=(typeof
       for(const e of (DB.battles_x||[])){ if(!e||!e[26]||e[1]<FL)continue; if(_x697('sb1')&&_held697(DB,e[26]))continue;   /* R697 SB1 b */ const c=e.slice(); if(!K691.has(e[26])){ c[4]=[]; c[5]=[]; } c[17]=[]; M.set(e[26],c); }
       _BX688={db:DB,m:M}; }
     return _BX688.m.get(id)||null; }catch(e){ return null; } }
-function _bxIs688(e){ return !!(e&&e[26]&&_bxRow688(e[26])===e); }
+function _bxIs688(e){ return !!(e&&e[26]&&(_bxRow688(e[26])===e||_nc1479(e))); }   /* RULINGS 1479: a record naming no command is read as S-BX read it, from db.battles */
 /* R691 (his p442 BX3: 'use that clause when there is no command on record'): side c of a keyed S-BX record names its commands */
 function _bxNamed691(e,c){ if(!_x691('bxk')||!e)return false; const i=e[2]===c?4:(e[3]===c?5:-1); return i>0&&(e[i]||[]).length>0; }
 /* a count per rule for the sheet's r.info (x688.*), so the bar reads what fired without a debug copy */
@@ -9312,6 +9421,183 @@ function _localTemp0(p,locale){
   const m=latModel(p);
   return Math.round(bandTempK(eqMeanK(p,m),m,locale)-273.15);
 }
+/* ===================================================================
+   RULINGS 1471 (his Desk p787 CT1-CT8 a, 29 Dec 2026; Prototype/r1469/CTEMP-PROPOSAL-1469.md). C-TEMP P1: THE PLACE.
+   T1 a latitude gradient: a curve through the world's four band means that keeps each band's area-weighted mean, read at
+      the sheet's own latitude (the sky's); the day and season half-ranges move between the band centres.
+   T2 drift: a regional figure per world, landmass and band, the same on every sheet, its side steered by the world's
+      leanings (R766: arctic or snow cold, arid, tropical, volcanic or heat warm); a local figure per sheet.
+   T8 the day: the day's own departure from the normal, its sigma by band and continentality.
+   T6 (in solveOnce): a record's leeway.
+   Read by tempAt, the hour and season search, the board draw's seasonal mean, the Now line, the forecast and the Local
+   figure. The band choice, the condition propensities and the extremes' reach stay on the band figures (T7), so they are
+   untouched: localTemp, dielOf and seasonOf are not changed. Sub-switches r1471<key>: t1, t2, t6, t8. Dials:
+   missions.json temperature_model.place.
+   =================================================================== */
+function _r1471(k){ try{ const c=D.forces&&D.forces.engine_rules_r736; return _x736()&&c.r1471!==false&&(!k||c['r1471'+k]!==false); }catch(e){ return false; } }
+const _BN1471=['equatorial','tropical','temperate','polar'], _E1471=[0,15,30,60,90];
+/* per band: the cosine-weighted mean position inside it (0..1) and its cosine-weighted centre, in degrees */
+const _W1471=(function(){ const wb=[],cen=[]; for(let i=0;i<4;i++){ const a=_E1471[i],b=_E1471[i+1]; let sw=0,sf=0,sx=0;
+  for(let j=0;j<=600;j++){ const x=a+(b-a)*j/600, w=Math.cos(x*Math.PI/180); sw+=w; sf+=w*(x-a)/(b-a); sx+=w*x; } wb.push(sf/sw); cen.push(sx/sw); }
+  return {wb,cen}; })();
+const _dial1471=()=>((((typeof D==='object'&&D.missions)||{}).temperature_model||{}).place)||{};
+function _lin1471(M,v){ const n=v.length, A=M.map((r,i)=>r.concat([v[i]]));
+  for(let c=0;c<n;c++){ let p=c; for(let r=c+1;r<n;r++)if(Math.abs(A[r][c])>Math.abs(A[p][c]))p=r; const t=A[c]; A[c]=A[p]; A[p]=t;
+    const d=A[c][c]; if(Math.abs(d)<1e-12)return null;
+    for(let r=0;r<n;r++){ if(r===c)continue; const f=A[r][c]/d; if(f)for(let k=c;k<=n;k++)A[r][k]-=f*A[c][k]; } }
+  return A.map((r,i)=>r[n]/r[i]); }
+/* the curve's values at 0, 15, 30, 60 and 90 degrees: band means kept exactly, the bends as small as can be, flat at the
+   equator (least squares under the four constraints) */
+function _edges1471(Tb){ const E=_E1471, WB=_W1471.wb, A=[], P=[];
+  for(let i=0;i<4;i++){ const r=[0,0,0,0,0]; r[i]=1-WB[i]; r[i+1]=WB[i]; A.push(r); }
+  for(let i=0;i<3;i++){ const r=[0,0,0,0,0], h0=E[i+1]-E[i], h1=E[i+2]-E[i+1]; r[i]+=1/h0; r[i+1]-=1/h0; r[i+1]-=1/h1; r[i+2]+=1/h1; P.push(r); }
+  P.push([-2/15,2/15,0,0,0]);
+  const K=[]; for(let i=0;i<9;i++)K.push([0,0,0,0,0,0,0,0,0]);
+  for(let i=0;i<5;i++)for(let j=0;j<5;j++){ let x=0; for(const r of P)x+=r[i]*r[j]; K[i][j]=2*x; }
+  for(let i=0;i<4;i++)for(let j=0;j<5;j++){ K[5+i][j]=A[i][j]; K[j][5+i]=A[i][j]; }
+  const x=_lin1471(K,[0,0,0,0,0].concat(Tb)); return x?x.slice(0,5):null; }
+const _CV1471=new Map();
+function _curve1471(p){ const k=p.n+'|'+p.t+'|'+p.pr+'|'+p.g+'|'+p.w; let c=_CV1471.get(k);
+  if(c===undefined){ try{ const m=latModel(p), T=eqMeanK(p,m); c=_edges1471(_BN1471.map(b=>bandTempK(T,m,b)-273.15)); }catch(e){ c=null; } _CV1471.set(k,c); }
+  return c; }
+function _tLat1471(p,lat){ const t=_curve1471(p); if(!t)return null; const E=_E1471, L=Math.min(90,Math.abs(lat));
+  for(let i=0;i<4;i++)if(L<=E[i+1]){ const f=(L-E[i])/(E[i+1]-E[i]); return t[i]+(t[i+1]-t[i])*f; } return t[4]; }
+function _atCen1471(v,lat){ const C=_W1471.cen, L=Math.min(90,Math.abs(lat)); if(L<=C[0])return v[0];
+  for(let i=0;i<3;i++)if(L<=C[i+1]){ const f=(L-C[i])/(C[i+1]-C[i]); return v[i]+(v[i+1]-v[i])*f; } return v[3]; }
+/* the day's sigma at a latitude (or the band's, where the world has no sky) and a continentality */
+function _sdDay1471(lat,locale,cont){ const Q=_dial1471(), Bs=Q.day_sigma||[1,2,3.5,5], CF=Q.day_cont||[0.8,1.2];
+  const base=(lat===null||lat===undefined)?Bs[Math.max(0,_BN1471.indexOf(locale))]:_atCen1471(Bs,lat);
+  const c=Math.min(Math.max(0,+cont||0),CONT_SAT)/CONT_SAT; return base*(CF[0]+(CF[1]-CF[0])*c); }
+/* T2's side: -1 the cold half, +1 the warm half, 0 either, from the world's, the landmass's and the band's leanings */
+function _side1471(p,year,lm,band){ let cold=0,warm=0;
+  for(const o of [_af766(p,year,null),lm?_af766(p,year,{lm}):null,_af766(p,year,{band})]){ if(!o)continue;
+    if((o['c:snowfall']||1)>1||(o['c:extreme_cold']||1)>1||(o['t:arctic']||0)>0)cold=1;
+    if((o['c:extreme_heat']||1)>1||(o['t:arid']||0)>0||(o['t:tropical']||0)>0||(o['t:volcanic']||0)>0)warm=1; }
+  return (cold&&!warm)?-1:((warm&&!cold)?1:0); }
+const _g1471=r=>{ const u1=Math.max(1e-9,r()), u2=r(); return Math.sqrt(-2*Math.log(u1))*Math.cos(2*Math.PI*u2); };
+let _PL1471=null;   /* the sheet's place while it is solved: {n, band, lat, reg, loc, day, sd, C (a cache by continentality)} */
+function _mkPlace1471(planet,locale,landmass,skyU,cont,seed,year){
+  if(!_r1471()||!planet||_al518(planet)||!gradientApplies(planet)||_BN1471.indexOf(locale)<0)return null;
+  if(!(_r1471('t1')||_r1471('t2')||_r1471('t8')))return null;
+  const Q=_dial1471(), RG=Q.drift_regional||[3,6], LC=Q.drift_local||[1.5,3], CL=(Q.day_clip===undefined?2.5:Q.day_clip);
+  const lat=(skyApplies(planet)&&skyU!==null&&skyU!==undefined)?skyLat(locale,skyU):null;
+  let h=2166136261>>>0; const s=String(planet.n)+'|'+String(landmass||'')+'|'+locale;
+  for(let i=0;i<s.length;i++){ h^=s.charCodeAt(i); h=Math.imul(h,16777619)>>>0; }
+  let z=_g1471(rngFrom((h^0x1471BEEF)>>>0)); const sd0=_side1471(planet,(year===undefined?null:year),landmass,locale);
+  if(sd0<0)z=-Math.abs(z); else if(sd0>0)z=Math.abs(z);
+  const reg=Math.max(-RG[1],Math.min(RG[1],RG[0]*z));
+  const rl=rngFrom(((seed|0)^0x1471C0DE)>>>0);   /* its own stream: no other draw moves */
+  const loc=Math.max(-LC[1],Math.min(LC[1],LC[0]*_g1471(rl)));
+  const sd=_sdDay1471(lat,locale,cont), day=Math.max(-CL*sd,Math.min(CL*sd,sd*_g1471(rl)));
+  return {n:planet.n,band:locale,lat,reg,loc,day,sd,C:{},gm:0,gd:1}; }
+function _pOn1471(p,locale){ return !!(_PL1471&&p&&p.n===_PL1471.n&&locale===_PL1471.band&&!_al518(p)&&gradientApplies(p)); }
+/* the place's mean, degrees C, with or without the day */
+function _pT1471(p,locale,withDay){ const P=_PL1471; let v=null;
+  if(_r1471('t1')&&P.lat!==null){ v=_tLat1471(p,P.lat); if(v!==null&&_TO911&&p.n===_TO911.n)v+=_TO911.d; }   /* R1184 still leans it */
+  if(v===null)v=localTemp(p,locale);
+  if(_r1471('t2'))v+=P.reg+P.loc;
+  if(withDay&&_r1471('t8'))v+=P.day;
+  return v; }
+/* the place's day and season half-ranges, between the band centres */
+function _pDS1471(p,locale,cont){ const P=_PL1471, k=(cont===undefined||cont===null)?'m':(+cont).toFixed(4); let o=P.C[k];
+  if(!o){ o=(_r1471('t1')&&P.lat!==null)?[_atCen1471(_BN1471.map(b=>dielOf(p,b,cont)),P.lat),_atCen1471(_BN1471.map(b=>seasonOf(p,b,cont)),P.lat)]
+                                        :[dielOf(p,locale,cont),seasonOf(p,locale,cont)]; P.C[k]=o; }
+  return o; }
+function meanAt1471(p,locale,withDay){ return _pOn1471(p,locale)?_pT1471(p,locale,withDay):localTemp(p,locale); }
+function dielAt1471(p,locale,cont){ return _pOn1471(p,locale)?_pDS1471(p,locale,cont)[0]*_PL1471.gd:dielOf(p,locale,cont); }
+/* RULINGS 1473 (his Desk p787 CT3 a, CT5 a, CT7 a; Prototype/r1469/CTEMP-PROPOSAL-1469.md T3, T5). C-TEMP P2: THE GROUND.
+   T3: the boards laid move the place's reading - hills by elevation, woods toward 20 C and a calmer day, water and rivers a calmer
+   day, towns warmer, arid ground a wider day, arctic ground colder and tropical ground a calmer day where the season allows the
+   tag, volcanic ground warmer. The tags are the boards' mean, by sheets; the dials are missions.json temperature_model.ground.
+   T5 (his note: 'Keep this one behind a switch. I'm not sure of its impact on the maps.'): a board whose ground would break a
+   condition in force at the sheet's hour, or bring an extreme nobody rolled, is not drawn, as the climate gate removes a board
+   that contradicts the climate; never the last board, nor a board carrying the record's own terrain. With or without T5, where the laid ground would break the conditions the
+   ground terms drop for that sheet, so the printed reading always meets them. Sub-switches r1473<key>: t3, t5. */
+function _r1473(k){ try{ const c=D.forces&&D.forces.engine_rules_r736; return _x736()&&c.r1473!==false&&(!k||c['r1473'+k]!==false); }catch(e){ return false; } }
+let _GH1473=null;   /* the hour the boards are drawn for: {n, locale, phi, so, th, cont, conds, levels, capped, Tm, M (a cache by board)} */
+const _gv1473=(o,k,d)=>(o&&typeof o[k]==='number')?o[k]:d;
+function _gnd1473(tags,Tm){ const G=((((typeof D==='object'&&D.missions)||{}).temperature_model||{}).ground)||{}; let m=0,d=1;
+  const g=k=>Math.max(0,+(tags[k]||0));
+  const h=g('hills'); if(h>0){ const E=G.hills||[0,-0.5,-1.5,-3], lo=Math.min(3,Math.floor(h)), hi=Math.min(3,lo+1), f=Math.min(1,h-lo); m+=E[lo]+(E[hi]-E[lo])*f; }
+  const w=g('woods'); if(w>0){ const W=G.woods||{}, pg=_gv1473(W,'per_grade',1), to=_gv1473(W,'toward',20); m+=Math.max(-pg*w,Math.min(pg*w,to-Tm)); d*=1+_gv1473(W,'day',-0.1)*w; }
+  for(const k of ['water','river']){ const v=g(k); if(v>0)d*=1+_gv1473(G[k],'day',-0.07)*v; }
+  m+=_gv1473(G.urban,'mean',0.5)*g('urban')+_gv1473(G.industrial,'mean',0.3)*g('industrial');
+  d*=1+_gv1473(G.arid,'day',0.1)*g('arid');
+  if(Tm>=_gv1473(G.tropical,'min',20))d*=1+_gv1473(G.tropical,'day',-0.08)*g('tropical');
+  if(Tm<=_gv1473(G.arctic,'max',10))m+=_gv1473(G.arctic,'mean',-1)*g('arctic');
+  m+=_gv1473(G.volcanic,'mean',2)*g('volcanic');
+  return {m,d:Math.max(0.2,d)}; }
+function _tags1473(L){ const o={}; let n=0; for(const b of L){ if(!b)continue; const w=(b.sh||1); n+=w; let t=null; try{ t=mapTags(b); }catch(e){ t=null; }
+    if(t)t.forEach((g,k)=>{ if(typeof g==='number')o[k]=(o[k]||0)+g*w; }); }
+  if(n)for(const k in o)o[k]/=n; return o; }
+/* the conditions in force still hold at the hour with the place's current ground: their own thresholds, the extremes' level, no
+   extreme nobody rolled (the same tests as resolveHour and the level re-cap) */
+function _ok1473(p,H){ const T=_wx1474(p,H.locale,H.conds,tempAt(p,H.locale,H.phi,H.cont,H.th),H.so), Tp=Math.round(T);   /* RULINGS 1474: the weather */
+  const TH=(((D.missions||{}).temperature_model||{}).levels||{}).thresholds_C||{}, hot=(TH.extreme_heat||[])[0], cold=(TH.extreme_cold||[])[0];
+  const ids=new Set((H.conds||[]).map(c=>c.id)), wind=ids.has('wind');
+  if(!ids.has('extreme_heat')&&hot!==undefined&&Tp>=hot)return false;
+  if(!ids.has('extreme_cold')&&cold!==undefined&&Tp<=cold)return false;
+  for(let i=0;i<(H.conds||[]).length;i++){ const c=H.conds[i], nd=c.needs||{};
+    if(nd.temp_max!==undefined&&T>nd.temp_max)return false;
+    if(nd.temp_min!==undefined&&T<nd.temp_min)return false;
+    const th=TEMP_LEVELS[c.id]; if(!th)continue;
+    if(!extremeOK(p,c.id,T,wind))return false;
+    if(H.capped&&H.capped[i])continue;
+    const cl=(c.id==='extreme_cold'); let e=effTemp(p,T); if(cl&&wind)e-=12*Math.sqrt(PRESSURE_BAR[p.pr]!==undefined?PRESSURE_BAR[p.pr]/(p.g||1):1);
+    const lv=Math.max(1,Math.min(3,(H.levels&&H.levels[i])||1)); if(!(cl?e<=th[lv-1]:e>=th[lv-1]))return false; }
+  return true; }
+/* RULINGS 1474 (his Desk p787 CT4 a, CT7 a; Prototype/r1469/CTEMP-PROPOSAL-1469.md T4). C-TEMP P3: THE WEATHER. The conditions in
+   force move the place's reading after the day and season: rain a quarter of the way toward 10 C and a day range x0.6, snowfall a
+   quarter toward 0 C and x0.6, Low Visibility x0.7 where it is fog (water 15% or more), wind x0.85. Read wherever the hour is judged
+   and printed (the hour and season search, the level re-cap, the ground's check, the backstop, the Now line); not the forecast, whose
+   weather is its own, nor the board draw or the ground phrase, which read the climate. The game effects are the book's. Dials:
+   missions.json temperature_model.weather. Switch: r1474. */
+function _r1474(){ try{ const c=D.forces&&D.forces.engine_rules_r736; return _x736()&&c.r1474!==false; }catch(e){ return false; } }
+const _WX1474=new Map();
+function _wxOf1474(p,conds){ const ids=(conds||[]).map(c=>c&&c.id).filter(Boolean).sort().join('|'), k=ids+'|'+(typeof p.w==='number'?p.w:'');
+  let o=_WX1474.get(k); if(o)return o;
+  const W=((((typeof D==='object'&&D.missions)||{}).temperature_model||{}).weather)||{}; let f=1; const pl=[];
+  const has=x=>ids.split('|').indexOf(x)>=0;
+  if(has('rain')){ const q=W.rain||{}; f*=_gv1473(q,'day',0.6); pl.push([_gv1473(q,'toward',10),_gv1473(q,'share',0.25)]); }
+  if(has('snowfall')){ const q=W.snowfall||{}; f*=_gv1473(q,'day',0.6); pl.push([_gv1473(q,'toward',0),_gv1473(q,'share',0.25)]); }
+  if(has('low_visibility')&&(typeof p.w==='number'?p.w:0)>=_gv1473(W.low_visibility,'water_min',15))f*=_gv1473(W.low_visibility,'day',0.7);
+  if(has('wind'))f*=_gv1473(W.wind,'day',0.85);
+  let kk=1; for(const x of pl)kk*=(1-x[1]);
+  o={f,pl,dk:f*kk}; _WX1474.set(k,o); return o; }
+/* a reading at the hour (tempAt's value and the season's offset), with the weather in force */
+function _wx1474(p,locale,conds,Tat,so){ const R=Tat+so; if(!_r1474()||!_pOn1471(p,locale))return R;
+  const W=_wxOf1474(p,conds); if(W.f===1&&!W.pl.length)return R;
+  const base=_pT1471(p,locale,true)+_PL1471.gm; let v=base+so+W.f*(Tat-base);
+  for(const x of W.pl)v+=x[1]*(x[0]-v); return v; }
+/* what the weather does to the day's swing (and to its rate) */
+function _wxD1474(p,locale,conds){ return (_r1474()&&_pOn1471(p,locale))?_wxOf1474(p,conds).dk:1; }
+/* with these boards as the ground: does the sheet still hold? (the place is left as it was) */
+function _bOK1473(p,L){ const H=_GH1473, P=_PL1471; if(!H||!P)return true; const g0=[P.gm,P.gd];
+  const G=_gnd1473(_tags1473(L),H.Tm); P.gm=G.m; P.gd=G.d; let ok=true; try{ ok=_ok1473(p,H); }finally{ P.gm=g0[0]; P.gd=g0[1]; } return ok; }
+function seasonAt1471(p,locale,cont){ return _pOn1471(p,locale)?_pDS1471(p,locale,cont)[1]:seasonOf(p,locale,cont); }
+/* T6: values nearest the drawn one first */
+function _grid1471(c0,lo,hi,step){ const o=[]; for(let x=lo;x<=hi+1e-9;x+=step)o.push(Math.round(x*100)/100); return o.sort((a,b)=>Math.abs(a-c0)-Math.abs(b-c0)); }
+/* T6 (his CT6 a, the order as corrected 29 Dec): another latitude in the band, then a day up to two sigmas, then the local
+   drift up to two sigmas, then another continentality; each tried against the record's own slice (pr). The place is left
+   at the first that fits (okq) and that is returned, or restored and null. */
+function _t6of1471(planet,locale,u0,c0,pr,okq,latFixed,contFixed,cmax){
+  const P=_PL1471, P0={lat:P.lat,day:P.day,loc:P.loc,sd:P.sd};
+  const sky=_r1471('t1')&&skyApplies(planet)&&u0!==null&&u0!==undefined&&!latFixed;
+  const us=[u0]; if(sky){ const g=[]; for(let i=0;i<=10;i++){ const u=i/10; if(Math.abs(u-u0)>1e-6)g.push(u); } g.sort((a,b)=>Math.abs(a-u0)-Math.abs(b-u0)); us.push(...g); }
+  const cs=[c0]; if(!contFixed&&cmax>0){ cs.push(...[0,0.25,0.5,0.75,1].map(x=>x*cmax).filter(x=>Math.abs(x-c0)>1e-6).sort((a,b)=>Math.abs(a-c0)-Math.abs(b-c0))); }
+  const latOf=u=>(u!==null&&u!==undefined&&skyApplies(planet))?skyLat(locale,u):P0.lat;
+  const at=(u,c,day,loc)=>{ P.lat=latOf(u); P.sd=_sdDay1471(P.lat,locale,c); P.day=day; P.loc=loc; P.C={}; const q=pr(u,c); return okq(q); };
+  const t8=_r1471('t8'), t2=_r1471('t2'), sl=(_dial1471().drift_local||[1.5,3])[0];
+  for(const c of cs){
+    for(const u of us)if(at(u,c,P0.day,P0.loc))return {u,c,how:'latitude'};
+    const sd=_sdDay1471(latOf(u0),locale,c);
+    if(t8)for(const d of _grid1471(P0.day,-2*sd,2*sd,1)){ if(Math.abs(d-P0.day)<1e-6)continue; for(const u of us)if(at(u,c,d,P0.loc))return {u,c,how:'day'}; }
+    if(t2){ if(t8){ const t0=P0.day+P0.loc, R=2*sd+2*sl;
+        for(const T of _grid1471(t0,-R,R,1)){ const d=Math.max(-2*sd,Math.min(2*sd,T-P0.loc)), l=T-d; if(Math.abs(l-P0.loc)<1e-6||Math.abs(l)>2*sl+1e-6)continue;
+          for(const u of us)if(at(u,c,d,l))return {u,c,how:'drift'}; } }
+      else for(const l of _grid1471(P0.loc,-2*sl,2*sl,0.5)){ if(Math.abs(l-P0.loc)<1e-6)continue; for(const u of us)if(at(u,c,P0.day,l))return {u,c,how:'drift'}; } }
+  }
+  P.lat=P0.lat; P.day=P0.day; P.loc=P0.loc; P.sd=P0.sd; P.C={}; return null; }
 // half the day/night range at this band, degrees C
 /* ===================================================================
    ROUND 43T. CONTINENTALITY. Mario, 3 September:
@@ -9433,7 +9719,7 @@ function swingOf(p,locale,cont){ return dielOf(p,locale,cont)+seasonOf(p,locale,
    0.5 local noon, 0.75 sunset. */
 function tempAt(p,locale,phi,cont,th){
   if(_al518(p))return _alAt518(p,locale,phi,th);   /* R518j: th, the season's phase, sets the airless body's sunrise */
-  const T=localTemp(p,locale), A=dielOf(p,locale,cont);
+  const _o1471=_pOn1471(p,locale), T=_o1471?_pT1471(p,locale,true)+_PL1471.gm:localTemp(p,locale), A=_o1471?_pDS1471(p,locale,cont)[0]*_PL1471.gd:dielOf(p,locale,cont);   /* RULINGS 1471: the place; 1473: its ground */
   const lag=gradientApplies(p)?latModel(p).lag:0.06;
   return T+A*Math.cos(2*Math.PI*(phi-0.5-lag));
 }
@@ -12165,7 +12451,7 @@ function condWeight(c,p,locale){
    readings and thresholds (the rounded figure, level 1) - so the refusal can name that and not the condition asked. */
 function _extEvery(p,locale,cont){
   const TH=((((D.missions||{}).temperature_model||{}).levels||{}).thresholds_C)||{};
-  const hot=(TH.extreme_heat||[])[0], cold=(TH.extreme_cold||[])[0], S=seasonOf(p,locale,cont);
+  const hot=(TH.extreme_heat||[])[0], cold=(TH.extreme_cold||[])[0], S=seasonAt1471(p,locale,cont);   /* RULINGS 1471 */
   let lo=Infinity, hi=-Infinity;
   for(let i=0;i<96;i++){ const base=tempAt(p,locale,(i+0.5)/96,cont);
     for(let k=0;k<24;k++){ const Tp=Math.round(base-S*Math.cos(2*Math.PI*(k/24))); if(Tp<lo)lo=Tp; if(Tp>hi)hi=Tp; } }
@@ -12189,7 +12475,7 @@ function resolveHour(p,locale,conds,r,cont,pt,recNight,lv,sku,tm,tmStrict,probe)
      degrees. It is a continuous phase now: theta = 0 is midwinter, 0.5 is
      midsummer, and the offset is the cosine of it. Twenty-four steps, which is
      a fortnight of a Terran year and finer than any word the sheet will print. */
-  const S=seasonOf(p,locale,cont), ok=[], moonOk=[];
+  const S=seasonAt1471(p,locale,cont), ok=[], moonOk=[];   /* RULINGS 1471: the place's season */
   const windOn0=(conds||[]).some(c=>c.id==='wind');
   const STEPS=24;
   /* R405: the sky for each of the season's steps, at the sheet's own latitude (sku: the latitude draw). */
@@ -12215,7 +12501,7 @@ function resolveHour(p,locale,conds,r,cont,pt,recNight,lv,sku,tm,tmStrict,probe)
       if(SK){ const s=SK[k], dk=skyDark(s,phi), e=skyEq(s,phi); eq=e;
         moonSlot=moonWant&&dk&&e>=MOON_FROM&&e<MOON_TO;
         if(wantDark!==dk&&!moonSlot)continue; }
-      const th=k/STEPS, so=-S*Math.cos(2*Math.PI*th), T=(_al518(p)?tempAt(p,locale,phi,cont,{th:th,lat:_skLat}):base)+so;   /* R518j */
+      const th=k/STEPS, so=-S*Math.cos(2*Math.PI*th), T=_wx1474(p,locale,conds,(_al518(p)?tempAt(p,locale,phi,cont,{th:th,lat:_skLat}):base),so);   /* RULINGS 1474: the weather */   /* R518j */
       /* M9: the extremes ask the EFFECTIVE reading, which is the same question
          `tempLevelReach` asks. Before this the two disagreed on 41.2% of the
          worlds that matter. */
@@ -12276,7 +12562,7 @@ function resolveHour(p,locale,conds,r,cont,pt,recNight,lv,sku,tm,tmStrict,probe)
       if(_TS&&!moonSlot&&eq>=_TS[0]&&eq<_TS[1])okT.push([phi,so,th,atLv]);   /* R449 TIME1 */
     }
   }
-  if(probe)return {nT:okT.length,nTH:nTH1429};   /* R1429 */
+  if(probe)return {nT:okT.length,nTH:nTH1429,n:ok.length+moonOk.length};   /* R1429; RULINGS 1471 T6: n, every legal slot */
   if(tmStrict&&_TS&&!okT.length)return null;   /* R480 (his PM5): a pinned band that cannot be had refuses (R1-a) */
   if(_TS&&okT.length&&(okT.some(x=>x[3])||!ok.some(x=>x[3]))){ ok.length=0; ok.push(...okT); }   /* R449 TIME1: the record's slice, unless only the slice misses the rolled level */
   { const _f=L=>{ const k=L.filter(x=>x[3]); const u=(k.length?k:L).map(x=>x.slice(0,3)); L.length=0; L.push(...u); };
@@ -12350,7 +12636,7 @@ function resolveHour(p,locale,conds,r,cont,pt,recNight,lv,sku,tm,tmStrict,probe)
          with it, and one sheet in 1,500 came out forecasting rain at -3 C -
          inside the twilight band, outside Rain's own threshold. Re-test before
          accepting the nudge; keep the grid slot otherwise. */
-      const T2=tempAt(p,locale,phi2,cont,{th:hit[2],lat:_skLat})+hit[1];   /* R518j */
+      const T2=_wx1474(p,locale,conds,tempAt(p,locale,phi2,cont,{th:hit[2],lat:_skLat}),hit[1]);   /* R518j; RULINGS 1474 */
       let fits=(phi2>=0&&phi2<1&&_dk(phi2,hit[2])===_dk(hit[0],hit[2]));
       if(fits&&wantHot&&!extremeOK(p,'extreme_heat',T2,windOn0))fits=false;
       if(fits&&wantCold&&!extremeOK(p,'extreme_cold',T2,windOn0))fits=false;
@@ -13047,7 +13333,7 @@ function _aIndex(DB){
   const B=new Map();
   for(const e of (DB.battles||[])){
     const _n4=!!(e[4]&&e[4].length), _n5=!!(e[5]&&e[5].length);
-    if(!(_n4&&_n5)&&!((_n4||_n5)&&e[2]!==e[3]))continue;   /* GR10; R439 (his OS2 a): a battle whose record names one side only is drawn like any other */
+    if(!(_n4&&_n5)&&!((_n4||_n5)&&e[2]!==e[3])&&!_nc1479(e))continue;   /* GR10; R439 (his OS2 a): a battle whose record names one side only is drawn like any other; RULINGS 1479: one naming neither, as RULINGS 1442 drew it */
     if(e[18]==='sarna')continue;                          /* SR1 */
     const k=e[25]||(e[0]+'|'+e[1]+'|'+[e[2],e[3]].sort().join('-'));
     if(!B.has(k))B.set(k,[]); B.get(k).push(e);
@@ -13990,6 +14276,7 @@ function _loc525(pins){ const v=String((pins&&pins.site)||''); if(!v||!pins.plan
   return {label:x.label, lm:x.lm||null, reg:v.indexOf('pl:')===0?x.label:null, ph:ph, tags:(st&&st.tags&&Object.keys(st.tags).length)?st.tags:null}; }
 function solveOnce(pins,seed,state,attempt,seed0){
   _KH694OFF=null;   /* R694 KH1 */
+  _PL1471=null; _GH1473=null;   /* RULINGS 1471: no place until this solve draws one; 1473: no hour for the boards */
   try{ _sdy683(0); }catch(x){}   /* R683: no year yet; the year rule until the solve fixes one */
   const _LC525=_loc525(pins);   /* R525c (his p235 LC1-LC4): the Locale box */
   const _SP=(pins&&pins._studio)||{};   /* R226: the studio's pins */
@@ -16549,9 +16836,21 @@ function solveOnce(pins,seed,state,attempt,seed0){
   const _recTm=_pTm||(_recE&&_aTags(_recE).tm)||'';   /* R449 TIME1: the record's time of day */
   { const _t483=_recE?_aTags(_recE):null; _REC478.rec=_t483?{tm:(_t483.tm||(((_t483.k||[]).indexOf('night')>=0)?'night':'')),c:(_t483.c||[]).slice(),k:(_t483.k||[]).slice()}:null; }   /* R483: the record's time, complications and conditions, for F4 */
   const _recNight=!!((_pTm==='night'||(!_pTm&&_recE&&((_aTags(_recE).k||[]).indexOf('night')>=0||_recTm==='night')))&&!conds.some(c=>c.id==='night'));   /* R289 (his VG3, VN1) */
-  const _skyU=_sku757(skyApplies(planet)?rngFrom((seed^0x51C7E2A9)>>>0)():null,locale,_lat757);   /* R757: a known place's own latitude */   /* R405: the latitude, on its own stream */
+  let _skyU=_sku757(skyApplies(planet)?rngFrom((seed^0x51C7E2A9)>>>0)():null,locale,_lat757);   /* R757: a known place's own latitude */   /* R405: the latitude, on its own stream */
   const _hm760=_r760('tm')?_hemi760(planet,landmass,_pl757,seed):null;   /* R760 */
   _SK760=(_hm760&&_recE)?_steps760(_recMo683(_recE),_hm760):null;   /* R760: a record with a month: its season is that month's */
+  _PL1471=_mkPlace1471(planet,locale,landmass,_skyU,contV,seed,year);   /* RULINGS 1471 (T1, T2, T8): the sheet's place */
+  /* RULINGS 1471 T6 (his Desk p787 CT6 a): a record's leeway. Where no hour of the record's own slice is legal at the drawn
+     place, or no hour at all carries the conditions in force (a record's pulled extreme, R1184), the place gives way
+     before the time or the condition does; before the pair check, so a record's second condition is not dropped first
+     (R1184 and R1429 stay last). Not for a pinned time or hour. */
+  if(_PL1471&&_r1471('t6')&&_recE&&!_pTm&&!_PT){
+    const _sl6=!!(_recTm&&TM_SLICE[_recTm]), _ok6=q=>!!(q&&(_sl6?q.nT:q.n));
+    const _pr6=(u,c)=>resolveHour(planet,locale,conds,()=>0.5,c,_PT,_recNight,condLevelWant,u,_sl6?_recTm:'',false,true);
+    const _q6=_pr6(_skyU,contV);
+    if(_q6&&!_ok6(_q6)){ const _f6=_t6of1471(planet,locale,_skyU,contV,_pr6,_ok6,_lat757!==null,!!(_pl757&&_pl757.o&&typeof _pl757.o.cont==='number'),contMaxV);
+      if(_f6){ _skyU=_f6.u; contV=_f6.c; _PL1471.t6=_f6.how; } }
+  }
   if(conds.length>1&&!resolveHour(planet,locale,conds,r,contV,_PT,_recNight,condLevelWant,_skyU,_recTm,!!_pTm&&_pTm!=='night')){
     const dropped=conds.pop(); condLevels.pop(); condLevelWant.pop();
     unmet.push({slot:'condition',
@@ -16637,7 +16936,7 @@ function solveOnce(pins,seed,state,attempt,seed0){
      and the tool claims no temperature it cannot show. */
   if(_xh1429>=0)condLevelWant[_xh1429]=3;   /* R1429: the level the hour reaches (capped below) */
   if(phi!==null){
-    const aNow=tempAt(planet,locale,phi,contV,_alTh518)+seasonOff;
+    const aNow=_wx1474(planet,locale,conds,tempAt(planet,locale,phi,contV,_alTh518),seasonOff);   /* RULINGS 1474 */
     const eNow=effTemp(planet,aNow);
     const windOn2=conds.some(c=>c.id==='wind');
     conds.forEach((c,i)=>{
@@ -17029,7 +17328,7 @@ function solveOnce(pins,seed,state,attempt,seed0){
   /* ROUND 43C. The SEASONAL MEAN goes in, so the picker and the ground phrase
      read one temperature. `seatOf` is the seat of power, already resolved below
      for the prose; it is computed here only for `worldfeature=capital`. */
-  const _seasonMeanT=localTemp(planet,locale)+(seasonOff||0);
+  const _seasonMeanT=meanAt1471(planet,locale,false)+(seasonOff||0);   /* RULINGS 1471: the place's climate, not the day (T5) */
   const _seat=(function(){
     const o=(owner(planet,year)||[]);
     for(const c of o){ const f2=D.factions[c]; if(f2&&_capAt518(c,year)===planet.n)return c;   /* R518n */ }
@@ -17065,6 +17364,7 @@ function solveOnce(pins,seed,state,attempt,seed0){
                                  !!(pins.planet&&planet&&planet.n==='Solaris'),
                                  _seasonMeanT,_seat,onBody?onBody.body:null,contV,sd,undefined,boardMore.length?boardMore:null);   /* R491 */
   _RM1271G=((pins&&pins._rm1271)||[]).map(k=>boards.find(b=>(b.n+'@'+b.set)===k)).filter(Boolean);   /* RULINGS 1272: a record's further maps, laid first */
+  _GH1473=(_PL1471&&_pOn1471(planet,locale)&&_r1473('t3')&&phi!==null&&phi!==undefined)?{n:planet.n,locale,phi,so:seasonOff,th:_alTh518,cont:contV,conds:conds.slice(),levels:condLevels.slice(),capped:condCapped.slice(),Tm:_seasonMeanT,M:new Map()}:null;   /* RULINGS 1473: the hour the boards are drawn for */
   let _PB589;
   try{ _PB589=_pb589(seed);
   /* R589h (his p309 AL5 a, 1 Nov): a sheet pinned to its record (Align, or a Precentor's record pin) draws boards that carry
@@ -18228,8 +18528,11 @@ function solveOnce(pins,seed,state,attempt,seed0){
            ('mercenaries'), the generic mercenary pool. The pilots stay the side's own; recorded machines stay recorded. */
         /* R590e (his p320 ER2 a): a command with a printed equipment rating that year draws its machines from that letter's
            table (E and F read D); its crews stay as rolled. Not over a Solahma, Keshik or Exile Royal table, nor a false flag below. */
+        let _q1489=null; try{ if(_r1489()&&!_sfA.ratingName&&!_kRec){ const _pu89=_preUnits&&_preUnits[side];   /* RULINGS 1489: S-SKEQ, the ladder */
+          _q1489=_eq1489({ck:(_pu89&&_pu89.ckey)||null, year:year, seed:seed, side:side, code:code, merc:!!(merc||hf), mil:!!(_pu89&&_pu89.militia)||!!_loc, clan:isClan(code)||_cl1460((_pu89&&_pu89.ckey)||null), world:(_pu89&&_pu89.world)||null});
+          if(_q1489){ if(_q1489.letter)_sfA.ratingName=_q1489.letter; else _sfA.eq1489=_q1489; if(_q1489.faction){ _sfA.faction=_q1489.faction; _sfA.tags=(TG[_q1489.faction]||[]); } try{ (window.__EQ1489=window.__EQ1489||{})[side]=_q1489; }catch(x){} } } }catch(x){ _q1489=null; }
         try{ const _ck590=_preUnits&&_preUnits[side]&&_preUnits[side].ckey, _ER=(((D.units_cfg||{}).command_equipment||{}).ratings)||{};
-          if(!_sfA.ratingName&&!_kRec&&_ck590&&_ER[_ck590]){
+          if(!_q1489&&!_sfA.ratingName&&!_kRec&&_ck590&&_ER[_ck590]){   /* RULINGS 1489: only where the ladder gave nothing */
             /* R590f (his chat: as skills): inside a span, its letter; between two spans of one letter, that letter; between two
                letters, the earlier to the midpoint, the later after it; before the first or after the last, held for the skills'
                hold, then fading (R590h below) */
@@ -19435,6 +19738,10 @@ function solveOnce(pins,seed,state,attempt,seed0){
          meant the outer levels of the book's own table were never reached. */
       why:`the exercise calls for a gravity condition; this ground is ${_g518(planet.g)} g, which the exercise takes as ${gravRolled} g`});   /* R533 (his p252 V13 a, his shape) */
 
+  /* RULINGS 1473 T3: the ground the boards laid show moves the reading; where it would break the conditions in force, it drops */
+  if(_GH1473&&_PL1471){ const G=_gnd1473(_tags1473((picks||[]).map(x=>x&&x[1])),_GH1473.Tm); _PL1471.gm=G.m; _PL1471.gd=G.d;
+    if(!_ok1473(planet,_GH1473)){ _PL1471.gm=0; _PL1471.gd=1; _PL1471.gdrop=true; } }
+  _GH1473=null;
   /* ROUND 40 (S5), the exact half of the gate. `resolveHour` filters on the
      temperature it computes; the sheet prints `tempNow`, which is the same
      figure by a slightly different route - the diurnal term is applied by
@@ -19444,7 +19751,7 @@ function solveOnce(pins,seed,state,attempt,seed0){
      retry loop draws another world rather than telling the reader about a pin
      they never made. */
   {
-    const _tp=(phi===null)?null:Math.max(-273,Math.round(tempAt(planet,locale,phi,contV,_alTh518)+seasonOff));
+    const _tp=(phi===null)?null:Math.max(-273,Math.round(_wx1474(planet,locale,conds,tempAt(planet,locale,phi,contV,_alTh518),seasonOff)));   /* RULINGS 1474 */
     if(_tp!==null){
       const _TH=(((D.missions||{}).temperature_model||{}).levels||{}).thresholds_C||{};
       const _hot=(_TH.extreme_heat||[])[0], _cold=(_TH.extreme_cold||[])[0];
@@ -19475,7 +19782,7 @@ function solveOnce(pins,seed,state,attempt,seed0){
       const _TH2=(((D.missions||{}).temperature_model||{}).levels||{}).thresholds_C||{};
       const _h2=(_TH2.extreme_heat||[])[0], _c2=(_TH2.extreme_cold||[])[0];
       const _ids2=new Set((conds||[]).map(c=>c.id));
-      const _ef=Math.round(effTemp(planet,localTemp(planet,locale)));
+      const _ef=Math.round(effTemp(planet,meanAt1471(planet,locale,true)));   /* RULINGS 1471 */
       const _rr2=(!pins.condition&&!pins.condition2)?{roll:1}:null, _pp2=pins.planet?['planet']:[];   /* R390 (his RB1 a, B1, B2) */
       if(!_ids2.has('extreme_heat')&&_h2!==undefined&&_ef>=_h2)
         return{fail:true,pins:_pp2,soft:true,_redraw:_rr2,
@@ -19569,7 +19876,7 @@ function solveOnce(pins,seed,state,attempt,seed0){
       else unmet.push({slot:'always',why:`this world would ordinarily carry ${_lv597} g; however, gravity is not part of this exercise`});
     }
     if(phi===null){
-      const _raw=localTemp(planet,locale);
+      const _raw=meanAt1471(planet,locale,true);   /* RULINGS 1471 */
       const _eff=Math.round(effTemp(planet,_raw));
       const _lvOf=id=>{const th=TEMP_LEVELS[id]; let l=0;
         for(let i=0;i<3;i++) if(id==='extreme_cold'?_eff<=th[i]:_eff>=th[i])l=i+1;
@@ -19943,17 +20250,17 @@ function solveOnce(pins,seed,state,attempt,seed0){
     moonlit:moonlit,                                     /* 43L */
     moonName:moonlit?moonNameOf(planet):null,            /* 43L */
     cont:+contV.toFixed(3), contMax:+contMaxV.toFixed(3),   /* 43T */
-    tempNow:(phi===null)?null:Math.max(-273,Math.round(tempAt(planet,locale,phi,contV,_alTh518)+seasonOff)),
+    tempNow:(phi===null)?null:Math.max(-273,Math.round(_wx1474(planet,locale,conds,tempAt(planet,locale,phi,contV,_alTh518),seasonOff))),   /* RULINGS 1474 */
     tempNowEff:(phi===null)?null:Math.max(-273,
-      Math.round(effTemp(planet,tempAt(planet,locale,phi,contV,_alTh518)+seasonOff))),
+      Math.round(effTemp(planet,_wx1474(planet,locale,conds,tempAt(planet,locale,phi,contV,_alTh518),seasonOff)))),   /* RULINGS 1474 */
     seasonOffset:seasonOff,
     tempRate:(phi===null)?null:(function(){
-      const A=dielOf(planet,locale,contV), d=planet.d||24,
+      const A=dielAt1471(planet,locale,contV), d=planet.d||24,   /* RULINGS 1471 */
             lag=gradientApplies(planet)?latModel(planet).lag:0.06;
       if(_al518(planet)){ const h=0.25/d; return (tempAt(planet,locale,phi+h,contV,_alTh518)-tempAt(planet,locale,phi-h,contV,_alTh518))/0.5; }   /* R518j: degrees an hour on the airless curve */
-      return -(2*Math.PI*A/d)*Math.sin(2*Math.PI*(phi-0.5-lag));
+      return -(2*Math.PI*A*_wxD1474(planet,locale,conds)/d)*Math.sin(2*Math.PI*(phi-0.5-lag));   /* RULINGS 1474: the weather calms the day */
     })(),
-    tempDiel:dielOf(planet,locale,contV), tempSeason:seasonOf(planet,locale,contV),
+    tempDiel:Math.round(dielAt1471(planet,locale,contV)*_wxD1474(planet,locale,conds)),   /* RULINGS 1474 */ tempSeason:Math.round(2*seasonAt1471(planet,locale,contV))/2,   /* RULINGS 1471: the place's */
     /* M1. Where in the year, and by how much. The WORD is the renderer's, out of
        blurb.json; this is the point on the orbit it names and the degrees it is
        worth, so the sheet can show one and explain it with the other. */
@@ -20038,7 +20345,8 @@ function solveOnce(pins,seed,state,attempt,seed0){
       let day=0;
       for(let k=1;k<=3;k++){
         const ph=PH[(cur+k)%3];
-        const T=tempAt(planet,locale,ph.at,contV,_alTh518)+seasonOff;
+        const _dw1471=(ph.id==='morning'&&k>1)?day+1:day, _fc1471=_dial1471().forecast_carry;   /* RULINGS 1471 T8: tomorrow keeps part of today's departure */
+        const T=tempAt(planet,locale,ph.at,contV,_alTh518)+seasonOff-((_dw1471>=1&&_pOn1471(planet,locale)&&_r1471('t8'))?(1-(typeof _fc1471==='number'?_fc1471:0.6))*_PL1471.day:0);
         const cand=pool.filter(c=>{
           /* J147 / P301, found independently by both readers at the same rate -
              50 of 595 sheets, 22 forecasting rain below freezing and 40 snow
@@ -20109,7 +20417,8 @@ function solveOnce(pins,seed,state,attempt,seed0){
     onBody:onBody?{host:onBody.host.n, name:onBody.body.n, pos:onBody.body.pos,
                    type:onBody.body.ty, moon:onBody.body.ty==='MOON', ast:onBody.body.ty==='ASTEROID', of:onBody.body.of||null, inh:!!onBody.body.inhabited, unnamed:!!onBody.body.unnamed, ph:onBody.body.ph||null}:null,   /* R518i (MOON1); R524a (OW2) */
     tempEq:(typeof planet.t==='number')?planet.t:null,
-    tempLocal:(typeof planet.t==='number')?localTemp(planet,locale):null,
+    tempLocal:(typeof planet.t==='number')?Math.round(meanAt1471(planet,locale,false)):null,   /* RULINGS 1471: the place's mean, not the day */
+    place1471:_pOn1471(planet,locale)?{lat:_PL1471.lat===null?null:Math.round(_PL1471.lat*10)/10,reg:Math.round(_PL1471.reg*10)/10,loc:Math.round(_PL1471.loc*10)/10,day:Math.round(_PL1471.day*10)/10,t6:_PL1471.t6||null,gm:Math.round(_PL1471.gm*10)/10,gd:Math.round(_PL1471.gd*100)/100,gdrop:!!_PL1471.gdrop}:null,
     tempGradient:gradientApplies(planet),
     boards:picks,unmet,heldSince:_heldSinceShift(planet,year),   /* R271 (Olivia O16): the holder the sheet uses, not the table's year-end one */
     /* THE WORLD CARD's own facts, round 21. Everything here is read out of the
@@ -20715,6 +21024,12 @@ function pickBoards(planet,mission,target,r,boardPin,boards,locale,clanTrial,yea
     if(typeof _pp==='number'&&_pp>1e6){ const k=poolB.filter(b=>!/(^|\/)Alien Worlds/i.test(String(b.set||b._k||''))); if(k.length)poolB=k; } }
   const climKept=poolB.filter(b=>!climateGated(b,T));
   if(climKept.length)poolB=climKept;
+  /* RULINGS 1473 T5 (his CT5 a, behind its own switch): a board whose ground would break the conditions at the sheet's hour is not
+     drawn; never the last board (where none would do, the ground terms drop for the sheet, below in solveOnce) */
+  if(_GH1473&&_GH1473.n===planet.n&&_PL1471&&_r1473('t3')&&_r1473('t5')){ const M=_GH1473.M;
+    const _rq=(_REC_TERRAIN&&_REC_TERRAIN.length)?_REC_TERRAIN:null;   /* the record's own terrain is never gated away (his ruling: the map draw enforces it) */
+    const gk=poolB.filter(b=>{ if(_rq&&_rq.some(t=>(mapTags(b).get(t)||0)>0))return true; const k=boardKey(b); let v=M.get(k); if(v===undefined){ v=_bOK1473(planet,[b]); M.set(k,v); } return v; });
+    if(gk.length)poolB=gk; }
   else if(poolB.length)notes.push({slot:'board',
     why:`none of the available training grounds suit ${Math.round(T)} \u00b0C at this latitude. The exercise proposes a substitution from the portfolio`});   /* R330 (his Notes Studio) */
   /* ROUND 42P. SOLARIS IS A VENUE, NOT TERRAIN, AND THE FIELD IS AN ARENA.
@@ -21623,7 +21938,7 @@ const R190U=(function(){
     if(pin){ const pt=cmdTestN(pin,(function(){ for(const k in (D.commands||{}))if(String(D.commands[k][0]).trim()===String(pin).trim())return k; return null; })()); if(pt)rows=rows.filter(u=>pt(u[0],u[1])); if(!rows.length)return null; }   /* R408c: plurals folded; R409: the brigade table */
     const snaps=snapsOf(rowsAll), clan=(typeof isClan==='function')?isClan(code):false;
     const GAR=/garrison cluster|solahma|provisional garrison|\bPGC\b/i;
-    const bad=u=>{ const st=u[11]||''; return st==='destroyed'||st==='disbanded'||st==='not yet formed'||(st==='raised'&&(+u[12]||0)>Y); };
+    const bad=u=>{ const st=u[11]||''; return st==='destroyed'||st==='disbanded'||st==='not yet formed'||(st==='raised'&&(+u[12]||0)>Y)||(!rec.has(u[0])&&_gone1472(u[10],Y)); };   /* RULINGS 1472: S-STATUS, not a command the record names */
     let bl=battlesOf(DB,W.id,Y).filter(e=>(e[2]===code&&e[3]===other)||(e[2]===other&&e[3]===code));
     if(eng)bl=bl.filter(e=>e[26]===eng);   /* R259b (B1): only the drawn engagement */
     const rec=new Set(); for(const e of bl)for(const n of ((e[2]===code?e[4]:e[5])||[]))rec.add(n);
@@ -23026,7 +23341,7 @@ const R190U=(function(){
           if(typeof g.units==='number')g.units++; else if(Array.isArray(g.units)&&unitByName(u.name))g.units.push(unitByName(u.name)); if(typeof f.units==='number')f.units++; }
         if(f.groups.length===1&&f.sizeKey!=='full'&&(+f.units)>=(+f.nominal)){ f.sizeKey='full'; f.size=(((D.forces||{}).size_words||{}).full)||''; f.title=f.label=f.echelonName||f.title; }
         repriceSide(f); } }catch(e){}
-    const _R3=_r3737(), _T737=((DB||{}).r618)||{}, _lc737=v=>String(v||'').toLowerCase().replace(/\u2019/g,"'").trim(), _r2737=new Set([].concat(...['a','d'].map(x=>(((_T737.r2||{})[battle[26]+'|'+x])||[]).map(n=>x+'|'+_lc737(n))))), _lp737=new Set([].concat(...['a','d'].map(x=>(((_T737.comp||{})[battle[26]+'|'+x])||[]).filter(z=>z&&typeof z==='object').map(z=>x+'|'+_lc737(z.p)))));
+    const _R3=_r3737(), _T737=((DB||{}).r618)||{}, _lc737=v=>String(v||'').toLowerCase().replace(/\u2019/g,"'").trim(), _r2737=new Set([].concat(...['a','d'].map(x=>(((_T737.r2||{})[battle[26]+'|'+x])||[]).map(n=>x+'|'+_lc737(n))))), _lp737=new Set([].concat(...['a','d'].map(x=>(((_T737.comp||{})[battle[26]+'|'+x])||[]).filter(z=>z&&typeof z==='object').map(z=>x+'|'+_lc737(z.p))))); const _cp1495=new Set([].concat(...['a','d'].map(x=>(((_T737.corep1345||{})[battle[26]+'|'+x])||[]).map(z=>x+'|'+_lc737(z&&z[0])))));
     /* R737 rule 3 (FORCE-RULES F1; RULINGS 895, 896): with the rules on, everyone else keeps the record's order; rule 3 people come after
        them, most senior first (R183's tie: record order), so two of them for one seat go to the senior */
     const _isR3=q=>_R3&&q&&!String(q[1]||'').trim()&&!q[7]&&!_r2737.has(q[0]+'|'+_lc737(q[2]))&&!_lp737.has(q[0]+'|'+_lc737(q[2]));
@@ -23046,7 +23361,7 @@ const R190U=(function(){
       if(!_R3&&!String(mm||'').trim()&&!reg&&!fo)continue;   /* R526a (his p236 T8 a): fighting in person, registry or not */
       /* R504 (his option 4, 16 Oct): a rung 4+ person the record gives no 'Mech is force-fielded only where the summary has him
          fighting in person (fo); otherwise only at the lead of a command formation the builder drew itself, of his own level */
-      const _ft1430=_r1430()&&!String(mm||'').trim()&&arm736==='Mech'&&_lp737.has(s+'|'+_lc737(nm));   /* RULINGS 1430 (his Desk p744 S3 a): a 'Mech person with no machine in print, named in the formation table */
+      const _ft1430=_r1430()&&!String(mm||'').trim()&&arm736==='Mech'&&(_lp737.has(s+'|'+_lc737(nm))||(_r1495('cp')&&_cp1495.has(s+'|'+_lc737(nm))));   /* RULINGS 1495 (his Desk p805 T2 a): the formation table's Core rows too (db.r618.corep1345), as _cp1430 below reads them */   /* RULINGS 1430 (his Desk p744 S3 a): a 'Mech person with no machine in print, named in the formation table */
       const _nat504=_ft1430?false:(_r3p?(+rg)>=3:((+rg)>=4&&!String(mm||'').trim()&&!fo));   /* R1430: his formation row seats him, as a person fighting in person */   /* R737 rule 3: rung 3 and above, only the lead of a command formation of his level */
       const side=_sp712(battle,s,r); if(!side||!F[side])continue;   /* R712 C-SAME: by side index where the codes are one */
       const f=F[side]; let _mm=String(mm||'').trim();
@@ -23337,6 +23652,7 @@ const R190U=(function(){
          unit destroyed, disbanded or not yet formed is not a posting, and a
          unit raised after the exercise's year is not there yet. */
       const posting=u=>{ const st=u[11]||'';
+        if(!_mrows&&_gone1472(u[10],Y)&&!(battleUnits(side)&&battleUnits(side).has(u[0])))return false;   /* RULINGS 1472: S-STATUS */
         if(st==='destroyed'||st==='disbanded'||st==='not yet formed')return false;
         if(st==='raised'&&(+u[12]||0)>Y)return false;
         return true; };
@@ -23792,6 +24108,8 @@ const R190U=(function(){
             else{ const t=unitText(n); if(t&&u.indexOf(t)<0)u.push(t); } }
           return u.map(x=>typeof x==='string'?x:_lst(G.get(x.p))+' of '+unitText(x.p)); };   /* sub-units of one command share it */
         const uA=_cl(cA), uB=_cl(cB);
+        if(typeof _r1478==='function'&&_r1478('ld')){ try{ const _M8=((db()||{}).indnames||{})[battle[26]]||{}, _l8a=_M8[(sw?'d':'a')+'l'], _l8b=_M8[(sw?'a':'d')+'l'];
+          if(_l8a&&!uA.length)uA.push(String(_l8a)); if(_l8b&&!uB.length)uB.push(String(_l8b)); }catch(e){} }   /* RULINGS 1478 PB3 (his Desk p790 PB3 a): a band known only by its leader - the note names him */
         const war=r.conflict?String(r.conflict):'';
         const _ind536=c=>(c==='IND'&&r.h2&&r.h2.stand&&r.h2.name)?String(r.h2.name):_fn(c);   /* R536 (his p256 V1 a): an independent side by its own name */
         const T={year:String(Y),world:W.n,sideA:_th(_ind536(r.attacker)),sideB:_th(_ind536(r.defender)),
@@ -24413,10 +24731,10 @@ function _alt443(r,pins,seed){
       if(req.length){ let BB=[]; try{ BB=enabledBoards(state); }catch(x){ BB=[]; } const hv=new Set(); for(const b of BB){ try{ const t=mapTags(b); req.forEach(k=>{ if((t.get(k)||0)>0)hv.add(k); }); }catch(x){} } ok=req.every(k=>hv.has(k)); }
       if(ok&&e){ const P=B.pins, ks=[P.condition,P.condition2].concat(String(P.ovrK||'').split(';')).filter(Boolean).map(id=>D.missions.conditions.find(c=>c.id===id)).filter(Boolean), pl=_aWorld(e[0])||r.planet;
         if(ks.length&&!(pl&&localeForConds(pl,ks,ks.map(()=>1),null)))ok=false; }
-      if(ok){ bucket='alt'; try{ Object.defineProperty(r,'altBtn',{value:{pins:B.pins,seed:+seed||0},enumerable:false}); }catch(x){} } }
+      if(ok){ bucket='alt'; try{ if(!_nm1480(B.id))Object.defineProperty(r,'altBtn',{value:{pins:B.pins,seed:+seed||0},enumerable:false}); }catch(x){} } }
     else if(B){ for(const BP of (B.pins2?[B.pins,B.pins2]:[B.pins])){ for(let t=0;t<3&&bucket!=='alt';t++){ const sd=(+seed||0)+t*104729; let r2=null; _ALT443=true; try{ r2=solve(BP,sd,{rolls:1}); }catch(x){ r2=null; } _ALT443=false;   /* R583m (his p308 AL3 a): up to three tries; R589e: each pin set */
       if(r2&&!r2.fail&&r2.units&&r2.units.grade==='A'&&r2.units.aSub==='A+'&&r2.aFirst&&r2.aFirst.eng===B.id){
-        bucket='alt'; try{ Object.defineProperty(r,'altBtn',{value:{pins:BP,seed:sd},enumerable:false}); }catch(x){} } } if(bucket==='alt')break; } } }
+        bucket='alt'; try{ if(!_nm1480(B.id))Object.defineProperty(r,'altBtn',{value:{pins:BP,seed:sd},enumerable:false}); }catch(x){} } } if(bucket==='alt')break; } } }
   if(bucket==='alt'&&typeof _r745==='function'&&_r745('am')&&r.aRec&&r.aRec.mission==='differs')bucket='loose';   /* R745 am (RQ20 a): a record set as another mission is A-, not an alternative; Align (altBtn) stays */
   r.units.aBucket=bucket;
   const K=r.units.card, EB=((((D.units_cfg||{}).archivist||{}).linked||{}).event_by_grade)||{};
@@ -26009,6 +26327,7 @@ function collect(){
    The drawn sheet stays one Back away. The Ambush deployment rides only with the sheet the button (or its link) made. */
 let _DEPLOY443=null, _ENG448=null, _OVR448=false, _OVRC458=null, _OVRK458=null;
 function _alt443Go(r){ const B=r&&r.altBtn; if(!B)return;
+  const _L0=_LAST550?{pins:Object.assign({},_LAST550.pins),seed:_LAST550.seed}:null;   /* RULINGS 1480: the sheet Align starts from */
   try{ history.pushState(null,'',location.search); }catch(e){}
   clearDerived();
   for(const k in B.pins){ if(k==='deploy'||k==='eng'||k==='ovr'||k==='ovrC'||k==='ovrK')continue; const inp=$('#in-'+k); if(!inp)continue;
@@ -26020,7 +26339,10 @@ function _alt443Go(r){ const B=r&&r.altBtn; if(!B)return;
     markPinned(k,true); }
   _DEPLOY443=B.pins.deploy||null; _ENG448=B.pins.eng||null; _OVR448=B.pins.ovr==='1';
   _OVRC458=B.pins.ovrC||null; _OVRK458=B.pins.ovrK||null;   /* R458 */
-  { const _P=collect(); _P._align583=1; run(_P,B.seed); } }   /* R583 (his p301 RV2 a) */
+  { const _P=collect(); _P._align583=1;
+    try{ if(typeof _r1480==='function'&&_r1480('kf')&&_L0&&_L0.seed!=null){ const P0=_L0.pins||{}, ks=Object.keys(_P).filter(k=>k.charAt(0)!=='_'&&k!=='alo'&&k!=='ala'&&k!=='offrec'&&_P[k]!==undefined&&_P[k]!==''&&String(_P[k])!==String(P0[k]===undefined?'':P0[k]));
+      if(ks.length){ _P.alo=String(_L0.seed>>>0); _P.ala=ks.join(';'); } } }catch(e){}   /* RULINGS 1480 (his Desk p793 B3 a): keep the player's forces */
+    run(_P,B.seed); } }   /* R583 (his p301 RV2 a) */
 window.addEventListener('popstate',()=>{ try{ if(location.search===_SRCH504)return; location.reload(); }catch(e){} });   /* R443: Back returns to the drawn sheet; R504: a note mark (#xN) only moves the page */
 function clearDerived(){
   clearBentMarks();
@@ -26290,6 +26612,7 @@ function fromURL(){
   {const ev=q.get('eng'); if(ev&&/^e:[a-z0-9.-]+(~[0-9]+)?$/.test(ev)){p.eng=ev; _ENG448=ev;}}   /* R644 (WP5 a): an engagement's '~n' */   /* R448 (BTN2a) */
   if(q.get('ovr')==='1'){p.ovr='1'; _OVR448=true;}   /* R448 (OVR1) */
   if(q.get('offrec')==='1')p.offrec=1;   /* R550b */
+  {const a=q.get('alo'), b=q.get('ala'); if(a&&/^\d+$/.test(a)&&b&&/^[A-Za-z0-9_;]+$/.test(b)){p.alo=a; p.ala=b;}}   /* RULINGS 1480: an aligned sheet's link names the sheet it came from */
   {const v=q.get('ovrC'); if(p.ovr&&v&&/^[a-z_;]+$/.test(v)){p.ovrC=v; _OVRC458=v;}
    const w=q.get('ovrK'); if(p.ovr&&w&&/^[a-z_;]+$/.test(w)){p.ovrK=w; _OVRK458=w;}}   /* R458 */
   /* Olivia 3.3: "accept FWCX- in the seed parameter - strip a case-insensitive
@@ -28403,6 +28726,13 @@ function skyDur(h){
   return `${skyWords(h)} hours`;
 }
 function skyDays(d){ if(d<=1)return 'a day'; if(d<14)return `${skyWords(d)} days`; return `${skyWords(Math.round(d/7))} weeks`; }
+/* RULINGS 1494 (his Desk p804 R5 a): a surname keeps its particles ('van Hauten', 'de Klerk', 'von Bulow'), not only its last word */
+/* RULINGS 1495 S10 (his Desk p805): the Archivist's thin-record lines are not drawn where the record prints formations or people
+   (Baldur 3029: seven lances and five officers under 'A line in a history, and not much more.') */
+function _rich1495(e){ try{ if(!e||typeof _r1495!=='function'||!_r1495('s10'))return false; if((e[17]||[]).some(q=>q&&String(q[2]||'').trim()))return true;
+  const T=((typeof R190U==='object'&&R190U.db)?(R190U.db()||{}):{}).r618||{}, C=T.corelab||{}; return !!(C[e[26]+'|a']||C[e[26]+'|d']); }catch(x){ return false; } }
+function _sur1494(n){ const W=String(n||'').trim().split(/\s+/); let i=W.length-1; if(i<0)return ''; try{ const c=D.forces&&D.forces.engine_rules_r736; if(!(_x736()&&c.r1494!==false&&c.r1494sn!==false))return W[i]; }catch(e){ return W[i]; }
+  while(i>1&&/^(van|von|de|der|den|du|da|di|del|della|des|la|le|ter|ten|zu|vom|op)$/.test(W[i-1]))i--; return W.slice(i).join(' '); }
 /* His agreed Now lines (L1-L5). null: the ordinary line, read on the sky clock. */
 function skyNow(r){
   const s=r&&r.sky; if(!s)return null;
@@ -29324,6 +29654,8 @@ function _forceX0(f,ladder,gs,B,T){
   /* The same description with the ROLE taken out. Used where both sides have
      the same shape and a different job: "Both sides are fielding pursuit
      lances" is a claim about side two's role that nobody made. */
+  { const n81=(typeof _lab1481==='function')?_lab1481(g,f,ladder,t):null; if(n81)return {t:n81, pl:false, shape:bareOf(fill(tpl,null)), t0:t}; }
+  { const a81=(typeof _a1481==='function')?_a1481(g):null; if(a81)return {t:t, pl:pl, shape:bareOf(fill(tpl,null)), a81:a81}; }   /* RULINGS 1482: form F above, form A here (the arrival sentence's label); was RULINGS 1481 and 1480 B6: print's name for a lone formation */
   return {t:t, pl:pl, shape:bareOf(fill(tpl,null))};
 }
 /* The template language the file's own `_grammar` note promises, and which the
@@ -29339,13 +29671,18 @@ function _forceX0(f,ladder,gs,B,T){
                   token. Either half may be empty - `jump{|s}`. */
 function tfill(str,T){
   let pl=false;
-  if(T&&T._cpf9)str=String(str).replace(/\[commander_([12])_poss\] \[force_\1_bare\]/g,(m,n,off,all)=>{ const x=T._cpf9[n], cp=T['commander_'+n+'_poss'], fb=T['force_'+n+'_bare'];   /* R912 CT-S CS2 c: 'two lances of Hauptmann Bel's strike company' */
+  if(T&&(T.a1481_1||T.a1481_2))str=String(str).replace(/\[commander_([12])_poss\] \[force_\1_bare\]|\[force_([12])_named\](,?)|\{force_([12])_named:/g,(m,a,b,cm,v,off,all)=>{ const n=a||b||v, x=T['a1481_'+n];   /* RULINGS 1482 (his Desk p797): the arrival sentence names an A label */
+    if(!x)return m; if(v)return '{a1481_'+n+':'; const st=off===0||/[.!?]\s*$/.test(all.slice(0,off)), k=(cm?'a1481o_':'a1481_')+n, c=T[k];
+    if(st&&c&&/^[a-z]/.test(c.t)){ T[k+'c']={t:c.t.charAt(0).toUpperCase()+c.t.slice(1),pl:c.pl}; return '['+k+'c]'+(cm?',':''); } return '['+k+']'+(cm?',':''); });
+  if(T&&T._cpf9)str=String(str).replace(/\[commander_([12])_poss\] \[force_\1_bare\]( \{arrives\|arrive\} from the| \{comes\|come\} on from the| \{attacks\|attack\} from the| \[edge_\1\] of it)?/g,(m,n,v95,off,all)=>{ const x=T._cpf9[n], cp=T['commander_'+n+'_poss'], fb=T['force_'+n+'_bare'];   /* RULINGS 1495 S4: the verb that follows, for the 'leads' form */   /* R912 CT-S CS2 c: 'two lances of Hauptmann Bel's strike company' */
     if(!x||!cp||!fb||typeof fb!=='object'||fb.t!==x.bare)return m; const st=off===0||/[.!?]\s*$/.test(all.slice(0,off)), bt=st?x.bare.charAt(0).toUpperCase()+x.bare.slice(1):x.bare;
     const cm=T['commander_'+n], cmt=String(cm&&typeof cm==='object'?cm.t:(cm||''));   /* RULINGS 1290 (his p631 T6 'fix', Olivia's P7): a company is its captain's; below captain the lances are 'of a battle company under' their officer */
     const cap=/\b(captain|major|colonel|general|marshal|khan|hauptmann|kommandant|kapitan|kolonel|tai-i|sho-sa|chu-sa|tai-sa|sho-sho|precentor|sang-wei|sang-shao|sang-zhong|sang-jiang)\b/i.test(cmt.replace(/'s$/,''));
     if(x.nm){ const cpt=String(typeof cp==='object'?cp.t:cp); window._CO1404=window._CO1404||{}; window._CO1404[n]={fb:(st?cpt.charAt(0).toUpperCase()+cpt.slice(1):cpt)+' '+x.bare, bt:bt, cmt:cmt, cpt:cpt};   /* RULINGS 1404: filled once the side's line is known */
-      T['cpf9_'+n]={t:'\u00a7\u00a7CO1404:'+n+'\u00a7\u00a7',pl:true}; return '[cpf9_'+n+']'; }
-    T['cpf9_'+n]={t:cap?bt+' of '+(typeof cp==='object'?cp.t:cp)+' '+x.w:bt+' of '+(/^[aeiou]/i.test(x.w)?'an ':'a ')+x.w+' under '+cmt,pl:true}; return '[cpf9_'+n+']'; });
+      T['cpf9_'+n]={t:'\u00a7\u00a7CO1404:'+n+'\u00a7\u00a7',pl:true}; return '[cpf9_'+n+']'+(v95||''); }
+    if(!cap&&v95&&cmt&&typeof _r1495==='function'&&_r1495('s4')){   /* RULINGS 1495 (his Desk p805 S4 a, his four forms): below a company's commander, 'Chu-i Tazuko Yokoyama leads two lances of an assault company in from the west' */
+      T['cpf9_'+n]={t:cmt+' leads '+x.bare+' of '+(/^[aeiou]/i.test(x.w)?'an ':'a ')+x.w,pl:false}; const tl=/arrive/.test(v95)?' in from the':(/come/.test(v95)?' on from the':(/attack/.test(v95)?' in from the':v95)); return '[cpf9_'+n+']'+tl; }
+    T['cpf9_'+n]={t:cap?bt+' of '+(typeof cp==='object'?cp.t:cp)+' '+x.w:bt+' of '+(/^[aeiou]/i.test(x.w)?'an ':'a ')+x.w+' under '+cmt,pl:true}; return '[cpf9_'+n+']'+(v95||''); });
   return String(str).replace(/\[([a-z0-9_]+)\]|\{(?:([a-z0-9_]+):)?([^|{}]*)\|([^{}]*)\}/gi,
     (mm,tok,gov,s,p)=>{
       if(tok!==undefined){
@@ -29994,7 +30331,8 @@ function _blurb0628(r){
   function _ind615(){ try{ const id=(r.pins&&r.pins._aEng)||(r.aFirst&&r.aFirst.eng); if(!id)return null; const DB=(typeof R190U==='object'&&R190U.db)?(R190U.db()||{}):{}, M=(DB.indnames||{})[id]; if(!M)return null;
     const e=(typeof _aRec==='function')?_aRec(id):null; if(!e)return null; const k=e[2]==='IND'?'a':(e[3]==='IND'?'d':null); if(!k||!M[k]||/^(the )?pirates$/i.test(M[k]))return null;
     return {k:k,n:String(M[k]),s:M[k+'s']?String(M[k+'s']):null,p:!!M[k+'p'],pir:e[2]==='PIR'||e[3]==='PIR'}; }catch(x){ return null; } }
-  const _pirTok615=()=>(r.pirDen&&r.pirDen.band)?{t:esc(r.pirDen.band),pl:!!namePlural(r.pirDen.band,null)}:{t:_opened?'the pirates':'pirates',pl:true};   /* R615: as sideTok's own pirate branches */
+  const _pl1478=n=>!!namePlural(n,null)||(typeof _r1478==='function'&&_r1478('pl')&&/ and /.test(String(n)));   /* RULINGS 1478 PB2 (his Desk p790 PB2 a): a list of bands takes a plural verb */
+  const _pirTok615=()=>(typeof _r1478==='function'&&_r1478('t')&&_pir618())?(n=>({t:esc(n),pl:_pl1478(n)}))((_opened&&_pir618(true))||_pir618()):(r.pirDen&&r.pirDen.band)?{t:esc(r.pirDen.band),pl:!!namePlural(r.pirDen.band,null)}:{t:_opened?'the pirates':'pirates',pl:true};   /* R615: as sideTok's own pirate branches */
   /* R357 (his H1, H2, FB1): the kind of a battle not between two powers - the H2 battle's, else the record's where a side is
      independent; and whether a side is independent at all */
   const _indB=_indBattle(r), _npKind=_npKindOf(r), _ffI=_ffOf(r);
@@ -30009,7 +30347,7 @@ function _blurb0628(r){
   function _hTok(h){ const n=_hNm(h); return n?{t:esc(_hThe(n)),pl:namePlural(n,null)}:{t:MC0.first_inline||'an independent command',pl:false}; }
   function _pir618(sh){ try{ const id=(r.pins&&r.pins._aEng)||(r.aFirst&&r.aFirst.eng); if(!id)return null; const M=(((typeof R190U==='object'&&R190U.db)?(R190U.db()||{}):{}).indnames||{})[id]; if(!M)return null; const e=(typeof _aRec==='function')?_aRec(id):null; if(!e)return null; const k=e[2]==='PIR'?'a':(e[3]==='PIR'?'d':null); if(!k||!M[k]||/^(the )?pirates$/i.test(M[k]))return null; return sh?(M[k+'s']||M[k]):M[k]; }catch(x){ return null; } }   /* r618b-7 (L3) */
   const _nuTk864=(()=>{ try{ if(!(typeof _r864==='function'&&_r864('fcn')&&typeof _neu861==='function'))return null; const o={}; for(const [s,c] of [['a',r.attacker],['d',r.defender]]){ const x=_neu861(r,s); if(x&&r.attacker!==r.defender)o[c]={t:x.t,pl:x.pl,nu:1}; } return Object.keys(o).length?o:null; }catch(e){ return null; } })();   /* R864 B1 */
-  const sideTok=(nm,unnamed,code,pl)=>(_nuTk864&&_nuTk864[code])?_nuTk864[code]:(code==='PIR'&&_pir618())?(n=>({t:esc(n),pl:!!namePlural(n,null)}))((_opened&&_pir618(true))||_pir618()):(code==='MERC'&&r.hire&&(r.hire.a||r.hire.d))?_hTok(r.hire.a||r.hire.d)   /* R352 */
+  const sideTok=(nm,unnamed,code,pl)=>(_nuTk864&&_nuTk864[code])?_nuTk864[code]:(code==='PIR'&&_pir618())?(n=>({t:esc(n),pl:_pl1478(n)}))((_opened&&_pir618(true))||_pir618()):(code==='MERC'&&r.hire&&(r.hire.a||r.hire.d))?_hTok(r.hire.a||r.hire.d)   /* R352 */
     : (code==='PIR'&&!_indNm()&&r.pirDen&&r.pirDen.band)?{t:esc(r.pirDen.band),pl:!!namePlural(r.pirDen.band,null)}   /* R381 (his PDB): the band named at its den */
     : (code==='IND'&&!_indNm()&&r.indMil&&(r.indMil.attacker||r.indMil.defender))?{t:esc(r.indMil.attacker||r.indMil.defender),pl:false}   /* R380 (his F2): an invented independent side is a militia */
     : ((code==='IND'||code==='PIR')&&_indNm())?(n=>({t:esc(n),pl:!!namePlural(n,null)}))((_opened&&_indNm(true))||_indNm())   /* R354 (his RB7): an independent side by its own name; R358: a pirate band, short after the opening */
@@ -30560,7 +30898,8 @@ function _blurb0628(r){
   let _hqMeet=null;             // R186: which side the upper_meets sentence named
   if(A&&Bd){
     const fa=forceX(A,la), fb=forceX(Bd,lb);
-    T.force_1={t:fa.t,pl:fa.pl};       T.force_2={t:fb.t,pl:fb.pl};
+    T.force_1={t:fa.t,pl:fa.pl,t0:fa.t0};       T.force_2={t:fb.t,pl:fb.pl,t0:fb.t0};   /* RULINGS 1480 B6: t0, the type behind a name */
+    T._a81={'1':(fa&&fa.a81)||null,'2':(fb&&fb.a81)||null};   /* RULINGS 1482: each side's arrival label (attacker 1, defender 2) */
     /* R197 F1: a lone HQ formation's count is its name - flagged so a counting
        sentence can give it the owner's possessive instead of a bare "the". */
     const _lone=(fx,F)=>!!(fx&&fx.hq&&fx.hq.tier===2&&((F.groups||[]).length<2));
@@ -30569,8 +30908,8 @@ function _blurb0628(r){
     const _types=F=>((F&&F.groups)||[]).map(g=>{ const o=(typeof _ot1435==='function')?_ot1435(g):undefined; return (o!==undefined)?o:(g.formationId||g.formation||g.echelonName||''); }).sort().join('|');   /* RULINGS 1435: the order of battle's types */
     const _sameTypes=(F1,F2)=>!!(F1&&F2&&((F1.groups||[]).length)&&_types(F1)===_types(F2));
     const _poss=(v,pl)=>(v&&/^the /.test(v))?((pl?'their ':'its ')+v.slice(4)):v;
-    T.force_1_bare={t:bareOf(fa.t),pl:fa.pl};
-    T.force_2_bare={t:bareOf(fb.t),pl:fb.pl};
+    T.force_1_bare={t:bareOf(fa.t0||fa.t),pl:fa.t0?NUMCOUNT.test(fa.t0):fa.pl};   /* RULINGS 1480 B6: after a possessive, the type */
+    T.force_2_bare={t:bareOf(fb.t0||fb.t),pl:fb.t0?NUMCOUNT.test(fb.t0):fb.pl};
     /* R188: the deployment line is a PERSON sentence - the HQ rides there. */
     /* R199, HIS RULINGS: every use of force_N_bare follows "[commander]'s", and that
        block takes ONE modifier+noun - never "X and Y" - and, below the rung, no unit. */
@@ -30590,15 +30929,15 @@ function _blurb0628(r){
     const _pw=w=>_EPLs[String(w).toLowerCase()]||(/[^aeiou]y$/i.test(w)?w.slice(0,-1)+'ies':w+'s');
     const _pl=x=>(_EPL[x]&&_EPL[x][1])||_EPLs[String(x).toLowerCase()]||(/ /.test(x)?x.replace(/(\S+)$/,w=>_pw(w)):_pw(x));
     const plz=x=>NUMCOUNT.test(x)?x:((typeof _r775==='function'&&_r775('j1')&&/ and /.test(x))?(/^(an?|the) /.test(x)?x:(/^[aeiou]/i.test(x)?'an ':'a ')+x):_pl(x));   /* R775 j1: 'Both sides field a lance and two more machines' */
-    T.force_1_plural={t:plz(bareOf(fa.t)),pl:true};
-    T.force_2_plural={t:plz(bareOf(fb.t)),pl:true};
+    T.force_1_plural={t:plz(bareOf(fa.t0||fa.t)),pl:true};   /* RULINGS 1481: a plural takes the type, never a name */
+    T.force_2_plural={t:plz(bareOf(fb.t0||fb.t)),pl:true};
     { const ofw=w=>' of '+(/^[aeiou]/i.test(w)?'an ':'a ')+w; T._cpf9=null;   /* R912 CT-S: part of a parent, with its company type (CS2 c, CS3) */
       const cnt9=x=>/^(two|three|four|five|six|seven|eight|nine|ten) (lances|Stars|Level IIs)$/.test(bareOf(String(x.t||''))); if(fa.part9&&!cnt9(fa))fa.part9=null; if(fb.part9&&!cnt9(fb))fb.part9=null;   /* a count only ('two lances'), not 'a command lance and three more machines' */
       try{ const pc=F=>{ const S=F&&F.shape655; return !!(S&&['company','binary','trinary'].indexOf(S.parent)>=0); };   /* RULINGS 1404 (his chat, O18): no type word, so the company by its name */
         if(!fa.part9&&!fa.hq&&cnt9(fa)&&pc(A))fa.part9={nm1404:1}; if(!fb.part9&&!fb.hq&&cnt9(fb)&&pc(Bd))fb.part9={nm1404:2}; }catch(x){}
       if(fa.part9&&!fa.hq||fb.part9&&!fb.hq){ T._cpf9={}; if(fa.part9&&!fa.hq)T._cpf9[1]={bare:bareOf(fa.t),w:fa.part9.w,nm:fa.part9.nm1404}; if(fb.part9&&!fb.hq)T._cpf9[2]={bare:bareOf(fb.t),w:fb.part9.w,nm:fb.part9.nm1404}; }
       T._of9={1:(fa.part9&&!fa.hq&&fa.part9.w)?ofw(fa.part9.w):'', 2:(fb.part9&&!fb.hq&&fb.part9.w)?ofw(fb.part9.w):''};
-      if(fa.t===fb.t&&T._of9[1]&&T._of9[1]===T._of9[2])T.force_1_plural={t:plz(bareOf(fa.t))+T._of9[1],pl:true}; }
+      if((fa.t0||fa.t)===(fb.t0||fb.t)&&T._of9[1]&&T._of9[1]===T._of9[2])T.force_1_plural={t:plz(bareOf(fa.t0||fa.t))+T._of9[1],pl:true}; }
     T.shape_1_plural={t:plz(fa.shape),pl:true};
     T.shape_2_plural={t:plz(fb.shape),pl:true};
     T.n_word_1={t:NUMWORD10[A.units]||String(A.units),pl:A.units!==1};
@@ -30614,8 +30953,8 @@ function _blurb0628(r){
       T.side_more_noun=ask(T.side_more,aMore?r.attacker:r.defender,
         aMore?(aUn||!!r.mercAttacker):(dUn||!!r.mercDefender),{role:'noun',colour:'ok'});
     } }
-    else if(fa.t===fb.t&&/ machines$/.test(fa.t)&&NUMCOUNT.test(fa.t))fkey='equal_count';
-    else if(fa.t===fb.t)fkey='equal_named';
+    else if((fa.t0||fa.t)===(fb.t0||fb.t)&&/ machines$/.test(fa.t)&&NUMCOUNT.test(fa.t))fkey='equal_count';
+    else if((fa.t0||fa.t)===(fb.t0||fb.t))fkey='equal_named';   /* RULINGS 1480 B6: compared by type */
     else if(A.label===Bd.label&&A.units===Bd.units)fkey='equal_shape';
     else if(ratio>=2){
       fkey='numbers';
@@ -30793,7 +31132,7 @@ function _blurb0628(r){
         one?(aUn||!!r.mercAttacker):(dUn||!!r.mercDefender),{role:'noun',colour:'yes'});
       T.side_other_noun=ask(T.side_other,one?r.defender:r.attacker,
         one?(dUn||!!r.mercDefender):(aUn||!!r.mercAttacker),{role:'noun',colour:'yes'});
-      T.force_hired_bare={t:bareOf(hiredT.t),pl:hiredT.pl};
+      T.force_hired_bare={t:bareOf(hiredT.t0||hiredT.t),pl:hiredT.pl};   /* RULINGS 1482: 'a hired' takes the type, never a name */
       T.force_other={t:otherT.t,pl:otherT.pl};
       /* ROUND 43H. "...OF THEIR OWN" WHERE THE FORMATIONS MIRROR.
          Mario, 2 Sep: "when there's a symmetry in the formations (a star ... a
@@ -31027,10 +31366,13 @@ function _blurb0628(r){
     T.commander_1_poss={t:A.commander+"'s",pl:false};
     T.commander_2_poss={t:Bd.commander+"'s",pl:false};
     /* R186 F2: named once already - the deployment calls them by rank. */
-    if(typeof _r774==='function'&&_r774('j8')){ const _rk=x=>String(x||'').replace(/^the /i,'').trim(), _sn=x=>String(x||'').trim().split(/\s+/).pop(), _st=(c,k)=>!!k&&String(c||'').toLowerCase().indexOf(k.toLowerCase()+' ')===0;   /* R774 j8: two commanders of one rank: the short form names him */
+    if(typeof _r774==='function'&&_r774('j8')){ const _rk=x=>String(x||'').replace(/^the /i,'').trim(), _sn=x=>_sur1494(x), _st=(c,k)=>!!k&&String(c||'').toLowerCase().indexOf(k.toLowerCase()+' ')===0;   /* R774 j8: two commanders of one rank: the short form names him */
       if(_hqRef.d&&_st(A.commander,_rk(_hqRef.d)))_hqRef.d=_rk(_hqRef.d)+' '+_sn(Bd.commander); if(_hqRef.a&&_st(Bd.commander,_rk(_hqRef.a)))_hqRef.a=_rk(_hqRef.a)+' '+_sn(A.commander); }
     if(_hqRef.a){T.commander_1={t:_hqRef.a,pl:false}; T.commander_1_poss={t:_hqRef.a+"'s",pl:false};}
     if(_hqRef.d){T.commander_2={t:_hqRef.d,pl:false}; T.commander_2_poss={t:_hqRef.d+"'s",pl:false};}
+    for(const n of ['1','2']){ const L=T._a81&&T._a81[n]; T['a1481_'+n]=null; T['a1481o_'+n]=null; if(!L)continue;   /* RULINGS 1482 (his Desk p797 S0): the arrival label, with 'under' its commander unless it names him */
+      const cm=String((T['commander_'+n]||{}).t||'').trim(), m=L.match(/^(?:the )?(.+?)(?:'s|s')\s/i), who=m?m[1].split(/\s+/).pop():'';
+      T['a1481o_'+n]={t:L,pl:false}; T['a1481_'+n]={t:(!cm||(who&&cm.indexOf(who)>=0))?L:L+', under '+cm+',',pl:false}; }
     let dkey;
     /* P220. On a mercenary sheet the COMMAND is the force - that is the whole
        difference between a mercenary and a state - and the player's own unit was
@@ -31119,7 +31461,7 @@ function _blurb0628(r){
     const _desc2=ask(null,r.defender,dUn||!!r.mercDefender,{role:'attr',colour:'ok'});
     const _named=(fx,sideT,d)=>{
       if(!fx)return fx;
-      if(d&&d.form){
+      if(d&&d.form){ if(fx.t0)fx={t:fx.t0,pl:fx.pl};   /* RULINGS 1480 B6: after the side's adjective, the type */
         /* The descriptor goes after any QUANTITY the description opens with -
            "two Kuritan lances", "a lone Wolf 'Mech" - because a quantity binds
            tighter than a name does and "a Wolf lone 'Mech" is what putting it
@@ -31132,14 +31474,14 @@ function _blurb0628(r){
                     :(d.t+' '+bare);
         return {t:art?artOf(body):(def?'the '+body:body),pl:fx.pl};
       }
-      return {t:fx.t+' from '+((sideT&&sideT.t)||''),pl:fx.pl};
+      return {t:(fx.t0||fx.t)+' from '+((sideT&&sideT.t)||''),pl:fx.pl};   /* RULINGS 1482: the type, never a name, before 'from' */
     };
     T.force_1_named=_named(T.force_1,T.side_1,_desc1);
     T.force_2_named=_named(T.force_2,T.side_2,_desc2);
     const _swap=[['commander_1','commander_2'],['commander_1_poss','commander_2_poss'],
                  ['force_1','force_2'],['force_1_bare','force_2_bare'],
                  ['force_1_named','force_2_named'],
-                 ['shape_1','shape_2'],['side_1','side_2'],['edge_1','edge_2'],['command','command_2']];
+                 ['shape_1','shape_2'],['side_1','side_2'],['edge_1','edge_2'],['command','command_2'],['a1481_1','a1481_2'],['a1481o_1','a1481o_2']];   /* RULINGS 1482: the arrival labels swap with their sides */
     /* RULINGS 1416 (his Desk p725 S1 a): a deployment whose roles are inverted swaps [command] with the sides as well, so the arrival
        sentence names the side its commander leads (Northwind 3132 gave Tara Campbell the attackers' 'Clan Wolf'); a side with no
        command token of its own arrives under its side name */
@@ -31278,9 +31620,9 @@ function _blurb0628(r){
     }
     turn=textOf(raw);
     place=raw?slotOf(raw,which):null;
-    return turn?{text:esc(tfill(turn,T)),id:which,src:src,slot:place}:null;
+    return turn?{text:esc(tfill(turn,T)),id:which,src:src,slot:place,rep:!!(src==='override'&&raw&&typeof raw==='object'&&raw.replaces&&typeof _r1495==='function'&&_r1495('s11'))}:null;   /* RULINGS 1495 S11: an override marked 'replaces' stands in for the mission line */
   })();
-  if(!objEarly&&objective){out.push(objective);AT.objective=out.length;mk('objective');}
+  if(!objEarly&&objective&&!(turnLine&&turnLine.rep)){out.push(objective);AT.objective=out.length;mk('objective');}
 
   /* ROUND 39h. ONE splice, and the whole placement is this. A bit whose block
      never spoke - the forces sentence is silent on a good share of sheets, and
@@ -32091,7 +32433,7 @@ function _renderSheet0(r){
       const w=sizeWord(g,_cult);
       const _fm829=(g.keshik&&typeof _n829==='function'&&_n829()&&_ce741(g,g.formationId))?'Command':g.formation;   /* R829: a Keshik at the place keeps 'Keshik Command Star' */
       const body=(g.keshik?esc(((D.forces||{}).size_words||{}).keshik||'Keshik')+' ':'')+(_fm829?esc(_fm829)+' '+ech:ech);   /* R427 (his KSH5 a) */
-      return (w?esc(w)+' ':'')+(g.pre663?esc(g.pre663)+' ':'')+body;   /* R663 (NM21): 'Bravo First Striker Star' */
+      return (g.poss1495?esc(g.poss1495)+' ':'')+(w?esc(w)+' ':'')+(g.pre663?esc(g.pre663)+' ':'')+body;   /* R663 (NM21): 'Bravo First Striker Star' */   /* RULINGS 1495 S3: 'Flannery's Recon Lance' */
     };
     /* ROUND 40 (S7). The one officer commanding the whole side: the
        highest-ranking leader across every formation, ties going to the first
@@ -33020,7 +33362,8 @@ function _renderSheet0(r){
     /* M9: the card prints the AMBIENT reading. What a crew feels decides the
        conditions and is never shown as a figure. */
     if(typeof r.tempNow==='number'&&r.phi!==null&&r.phi!==undefined){
-      const rate=r.tempRate;
+      let rate=r.tempRate;
+      try{ const c=D.forces&&D.forces.engine_rules_r736; if(_x736()&&c.r1494!==false&&c.r1494pt!==false&&typeof skyKey==='function'&&['polar_night','noon_twilight','midnight_sun'].indexOf(skyKey(r))>=0)rate=0; }catch(e){}   /* RULINGS 1494 (his Desk p804 R2 a): in polar night or polar day the reading holds (no sunrise or no sunset to move it) */
       const move=Math.abs(rate)<0.15?' and steady'
         :Math.abs(rate)<1.5?(rate<0?' and falling':' and rising')
         :(rate<0?' and falling fast':' and rising fast');
@@ -34954,7 +35297,7 @@ function _ca755(r,G,key){ const out=[]; if(!(typeof _r755==='function'&&_r755('c
     else if(drawn.length===1){ const s=drawn[0], nm=the(String(r.units[s].name)), pl=(typeof _pl649c==='function')&&_pl649c(r.units[s].name,code(s));
       pk('A1',[`The College has assigned ${sn(s)} a regiment. ${up(nm)} ${pl?'were':'was'} not asked, and nor was I.`,'A regiment of the College’s choosing. It was in the realm that year; where, the archive won’t say.']); } }
   /* A4: a named person's skill from his rung alone (RULINGS 852 step 4) (A- to E) */
-  if(inB('A-','B','C','D','E')){ for(const s of SD){ const x=seats(s).find(x=>x.recorded&&x.skill716==='rung'&&x.rank&&x.name); if(x){ const su=String(x.name).trim().split(/\s+/).pop();
+  if(inB('A-','B','C','D','E')){ for(const s of SD){ const x=seats(s).find(x=>x.recorded&&x.skill716==='rung'&&x.rank&&x.name); if(x){ const su=_sur1494(x.name);
         pk('A4',[`Nobody wrote down how well ${x.rank} ${su} shot. Rank will have to stand in for talent, as it so often does.`,`The archive has ${x.rank} ${su}'s name, not their gunnery scores. Promotions are a poor guide; ask any Adept.`]); break; } } }
   /* A5: the record is complete for a side (A+, A, A-) */
   if(isA&&e&&T.rc){ for(const s of SD){ let s0=null; try{ s0=(typeof _sd712==='function')?_sd712(e,code(s),s):null; }catch(x){ s0=null; } if(s0&&T.rc[e[26]+'|'+s0]){ pk('A5',[`Every one of ${po(sn(s))} machines is in the record. I counted.`]); break; } } }
@@ -35064,6 +35407,7 @@ function _sheet554(r){
       if((_VD554.qconf||[]).indexOf(id)>=0)rec=PO.GQc.slice();
       else if(e){ let sn=''; try{ const DB=R190U.db(); sn=String(((DB&&DB.sources)||[])[e[6]]||''); }catch(x){}
         if(/Technical Readout|Recognition Guide/i.test(sn))rec=PO.GQh.slice();
+        else if(_rich1495(e)){}   /* RULINGS 1495 S10 */
         else if(!(e[4]||[]).length&&!(e[5]||[]).length)rec=PO.GQt.map(x=>x[0]);
         else if(String(e[9]||'').length<70)rec=PO.GQt.filter(x=>x[1]).map(x=>x[0]); } }
     /* triggered: the rare lines, the grade-gated lines, the militia, the responsive lines */
@@ -35142,6 +35486,7 @@ function _sheet554(r){
     if((_VD554.qconf||[]).indexOf(id)>=0)return PO.GQc;
     if(e){ let sn=''; try{ const DB=R190U.db(); sn=String(((DB&&DB.sources)||[])[e[6]]||''); }catch(x){}
       if(/Technical Readout|Recognition Guide/i.test(sn))return PO.GQh;
+      if(_rich1495(e))return null;   /* RULINGS 1495 S10 */
       if(!(e[4]||[]).length&&!(e[5]||[]).length)return PO.GQt.map(x=>x[0]);
       if(String(e[9]||'').length<70)return PO.GQt.filter(x=>x[1]).map(x=>x[0]); }
     return null; })();
@@ -37192,7 +37537,7 @@ try{ if(_x688('gam6')){ const P=(_VD554.pools||{}).GAm||[]; for(let i=0;i<P.leng
           if(!t0||!g.cmdLead)t0=g; if(!by.has(m.label))by.set(m.label,[]); by.get(m.label).push({x,m,u}); if(!g.f727)set(g,'l727lost',true); }
         if(has(g)&&!R.some(z=>z&&z.lead&&!z.liaison)){ const y=R.find(z=>z&&z.machine&&!z.liaison); if(y)y.lead=true; } }
       /* the Core is one print formation: its record people and record machines in the formation of its senior person, and no other seat there */
-      const isC=z=>z&&z.machine&&!z.liaison&&!MA.has(lc(z.name))&&(z.recorded||z.recMach||z.recRow617)&&!z.comp618, rk=z=>z.recorded?(+z.rung||0):-1;
+      const isC=z=>z&&z.machine&&!z.liaison&&!MA.has(lc(z.name))&&(z.recorded||z.recMach||z.recRow617)&&!z.comp618&&!(z.roster&&typeof _r1476==='function'&&_r1476('c3')), rk=z=>z.recorded?(+z.rung||0):-1;   /* RULINGS 1476 c3: a drawn seat the registry named (roster) is not the Core's */
       let GC=null, top=null; for(const g of f.groups)for(const z of (g.roster||[]))if(isC(z)&&(!top||rk(z)>rk(top))){ top=z; GC=g; }
       if(GC){ const mv=(g,i,to)=>{ const z=g.roster[i]; let u=null; if(Array.isArray(g.units)&&g.units.length>i){ u=g.units[i]; g.units.splice(i,1); } else if(typeof g.units==='number')g.units--; g.roster.splice(i,1);
           const R=to.roster||(to.roster=[]), li=R.findIndex(y=>y&&y.liaison); R.splice(li<0?R.length:li,0,z); if(Array.isArray(to.units))to.units.push(u||(()=>{ try{ return unitByName(z.machine); }catch(e){ return null; } })()); else if(typeof to.units==='number')to.units++; };
@@ -37832,7 +38177,7 @@ function _drawn910(g){ return !!g&&!g.f727&&!g.c727&&!g.pl744&&(!g.label||g.labe
 function _s4on(){ try{ const c=D.forces&&D.forces.engine_rules_r736; return !(c&&c.s4===false); }catch(e){ return true; } }
 (function(){
   const lc=v=>String(v||'').replace(/[‘’]/g,"'").toLowerCase().trim();
-  const recP=z=>!!(z&&(z.recorded||z.recMach||z.recRow617));
+  const recP=z=>!!(z&&((z.recorded&&!(z.roster&&typeof _r1476==='function'&&_r1476('c3')))||z.recMach||z.recRow617));   /* RULINGS 1476 c3: a roster seat is a drawn seat the registry named (RULINGS 74) */
   const generic=new Set(['','a single machine','lance','star','level ii']);
   const loose=g=>!!g&&!g.f727&&!g.c727&&!g.pl744&&!g.cmdLead&&!g.adhoc1314&&(generic.has(lc(g.label))||g.single15||g.pair715);
   const drawnG=g=>loose(g)&&(g.roster||[]).every(z=>!_seat910(z)||!recP(z));
@@ -37958,10 +38303,13 @@ function _s4on(){ try{ const c=D.forces&&D.forces.engine_rules_r736; return !(c&
    the CO's echelon's standard size, then one more (reinforced); the rest leave. Then the side's budget is spent: a new complete formation
    where the structure has room (X3: the type print shows where it can, else drawn), then single 'Mechs into the formations with the
    fewest (up to the reinforced cap, in their type), then better 'Mechs and pilots within their leeway (the R874 settle, never over). */
+function _r1478(k){ try{ const c=D.forces&&D.forces.engine_rules_r736; return _x736()&&c.r1478!==false&&(!k||c['r1478'+k]!==false); }catch(e){ return false; } }   /* RULINGS 1478 (his Desk p790 PB2 a, PB3 a): t the pirate token, pl a list of bands, ld the leader in the note */
+function _r1476(k){ try{ const c=D.forces&&D.forces.engine_rules_r736; return _x736()&&c.r1476!==false&&(!k||c['r1476'+k]!==false); }catch(e){ return false; } }   /* RULINGS 1476 (his Desk p788 CC3 a, CC4 a): c3 roster seats, c4 the record lead */
+function _r1475(){ try{ const c=D.forces&&D.forces.engine_rules_r736; return _x736()&&c.r1475!==false; }catch(e){ return false; } }   /* RULINGS 1475 (his p774 B1 a): C-COMP; r1475 false turns it off */
 window._fb3=function(){ try{ const o=D.forces&&D.forces.pipe_off; return !(o&&o.length&&o.indexOf('FB3')>=0); }catch(e){ return true; } };
 (function(){
   const lc=v=>String(v||'').replace(/[‘’]/g,"'").toLowerCase().trim();
-  const recP=z=>!!(z&&(z.recorded||z.recMach||z.recRow617));
+  const recP=z=>!!(z&&((z.recorded&&!(z.roster&&typeof _r1476==='function'&&_r1476('c3')))||z.recMach||z.recRow617));   /* RULINGS 1476 c3: a roster seat is a drawn seat the registry named (RULINGS 74) */
   const generic=new Set(['','a single machine','lance','star','level ii']);
   const loose=g=>!!g&&!g.f727&&!g.c727&&!g.pl744&&!g.cmdLead&&!g.adhoc1314&&(generic.has(lc(g.label))||g.single15||g.pair715);
   const mc=g=>(g.roster||[]).filter(_seat910).length;
@@ -38014,9 +38362,11 @@ window._fb3=function(){ try{ const o=D.forces&&D.forces.pipe_off; return !(o&&o.
       const CL=String((_c1418&&PL.list&&Object.prototype.hasOwnProperty.call(PL.list,'corelab'))?(PL.list.corelab||''):((T().corelab||{})[P0key||'']||''));   /* RULINGS 1418 C4: the drawn command's Core label (the plan's) */
       const CPP=[].concat(...((_c1418?(PL.commands||[]).slice(0,1):(PL.commands||[])).map(c=>(c&&c.core)||[]))).filter(x=>x&&x.origin==='person'&&x.person&&!(_c1418&&window._px1418(B0,sdL,x.person,_c1418)))   /* RULINGS 1418 C4: the drawn command's Core people only */.map(x=>({p:x.person,f:CL,m:x.variant||x.key||''}));   /* RULINGS 1320 (his chat, Twycross .6): the Core's people are the Core formation's */
       const CMP=(((T().comp||{})[P0key||'']||[]).filter(q=>q&&q.p&&q.f&&!(_c1418&&window._cx1418(B0,sdL,q.p,q.f,_c1418,q.k)))).concat(CL?CPP:[])   /* RULINGS 1418 C4: not another command's person or formation */.filter((q,i,A)=>A.findIndex(y=>lc(y.p)===lc(q.p))===i), LABS=CL?[CL]:[];   /* a person print lists under a formation is that formation's, even where a second command's Core holds him */
+      const c1475=_r1475(), core1475=q=>CPP.some(y=>lc(y.p)===lc(q.p));   /* RULINGS 1475 (C-COMP): a row is the Core's by its role (the plan's Core people), not by its formation's name */
       for(const q of CMP)if(!LABS.some(L=>lc(L)===lc(q.f)))LABS.push(q.f);
       const coreG=()=>f.groups.find(h=>h.c727&&mc(h)>0)||null;
-      const RF=LABS.map((L,i)=>{ const isC=!!CL&&lc(L)===lc(CL); const e={L,i,people:CMP.filter(q=>lc(q.f)===lc(L)),g:()=>labG(L)||(isC?coreG():null)}; const g0=e.g(); e.core=isC||!!(g0&&(g0.c727||g0===coG||g0.cmdLead)); e.co=inCO(g0||{label:L}); e.multi=multiL({label:L});
+      const pl1475=h=>h.f727||(h.lab775&&h.lab775.was)||h.label||'', coreL1475=()=>{ const C=f.groups.filter(h=>h.c727&&mc(h)>0); return C.find(h=>lc(pl1475(h))===lc(CL))||C[0]||null; };   /* RULINGS 1475: the Core's own group, by its print label (R775 may have shortened its label) */
+      const RF=LABS.map((L,i)=>{ const isC=!!CL&&lc(L)===lc(CL); const e={L,i,people:CMP.filter(q=>lc(q.f)===lc(L)),g:()=>(c1475&&isC&&coreL1475())||labG(L)||(isC?coreG():null)}; const g0=e.g(); e.core=isC||!!(g0&&(g0.c727||g0===coG||g0.cmdLead)); e.co=inCO(g0||{label:L}); e.multi=multiL({label:L});
         e.full=()=>{ const g=e.g(); return e.multi||!!(g&&(mc(g)>=std||g.single911)); }; e.miss=()=>{ const g=e.g(); return Math.max(0,std-Math.max(g?mc(g):0,e.people.length)); }; return e; });
       for(const g of f.groups)if(!loose(g)&&mc(g)>0&&!RF.some(e=>e.g()===g))RF.push({ah:!!g.adhoc1314,L:g.f727||g.label,i:RF.length,people:[],g:()=>(mc(g)>0?g:null),core:!!(g.c727||g===coG||g.cmdLead),co:inCO(g),multi:multiL(g),full:()=>mc(g)>=std||!!g.single911||multiL(g),miss:()=>Math.max(0,std-mc(g))});
       seatCap=Math.max(seatCap,S.re*std+RF.filter(e=>!e.co&&!e.multi).reduce((s,e)=>s+Math.max(std,e.people.length,e.g()?mc(e.g()):0),0));   /* the record's other echelons count their recorded formations, folded or not (an ad hoc formation hides them from recF) */
@@ -38096,6 +38446,31 @@ window._fb3=function(){ try{ const o=D.forces&&D.forces.pipe_off; return !(o&&o.
           const bvZ=Z=>Z.reduce((s,z)=>{ const u=uOf(z.machine); return s+(u?price(u,z.gun==null?4:+z.gun,z.pil==null?5:+z.pil):0); },0), B0=(+f.budget||0)+tol;
           let resv=f.groups.filter(h=>h.adhoc1314&&mc(h)>0).reduce((s,h)=>s+bvZ((h.roster||[]).filter(z=>_seat910(z)&&recP(z))),0);   /* the record people waiting in ad hoc formations are held first: an unfold never costs them their seats */
           const sideX=()=>f.groups.filter(h=>mc(h)>0&&(h.c727||mc(h)>2||!(h.roster||[]).some(z=>_seat910(z)&&recP(z)))).reduce((s,h)=>s+bvOf(h),0)+resv;   
+          /* RULINGS 1475 (his p774 B1 a; C-COMP): the Composition rows listed under a Core formation's own name come before its drawn seats, but
+             only where the budget holds them. Each, from wherever the draw left it (a second formation of the same name, or not seated), is
+             placed in the Core; the Core's drawn seats give way, last first and never the lead, while the size or the budget needs it; if he
+             still does not fit, all is put back. A same-name formation left with no record person leaves (its drawn seats free the BV) */
+          const comp1475=e=>{ const g=e.g(), slack=()=>B0-(run+resv+bvOf(g)), same=h=>h!==g&&mc(h)>0&&!h.adhoc1314&&!!h.f727&&!!e.L&&lc(h.f727)===lc(e.L); let n=0, x0=0, gv=0, dr=0;
+            const take=(h,i)=>{ const z=h.roster.splice(i,1)[0]; let u=null; if(Array.isArray(h.units)&&h.units.length>i)u=h.units.splice(i,1)[0]; else if(typeof h.units==='number')h.units--; return {z,u}; };
+            const put=(h,t,i)=>{ const Rr=h.roster||(h.roster=[]), li=Rr.findIndex(y=>y&&y.liaison), at=(i==null||i<0)?(li<0?Rr.length:li):i; Rr.splice(at,0,t.z); if(Array.isArray(h.units))h.units.splice(Math.min(at,h.units.length),0,t.u||uOf(t.z.machine)); else if(typeof h.units==='number')h.units++; };
+            const SG=f.groups.filter(same).map(h=>({h,o:RF.find(o=>o.g&&o.g()===h)}));   /* the same-name formations, as the draw left them */
+            const drawnAt=()=>{ const R=g.roster||[]; for(let k=R.length-1;k>=0;k--)if(_seat910(R[k])&&!recP(R[k])&&!R[k].lead)return k; return -1; };
+            for(const q of e.people){ if(core1475(q))continue; const h=f.groups.find(h=>(h.roster||[]).some(z=>_seat910(z)&&lc(z.name)===lc(q.p)));
+              if(h===g||(h&&!same(h)))continue;   /* in the Core already, or in a formation of its own: as it is */
+              if(mc(g)>=std&&drawnAt()<0)break;   /* the Core full of record seats */
+              let z=null, undo=null;
+              if(h){ const i=h.roster.findIndex(y=>_seat910(y)&&lc(y.name)===lc(q.p)), wl=!!h.roster[i].lead; z=take(h,i).z; let l2=null;
+                if(wl){ l2=(h.roster||[]).filter(_seat910).sort((a,b)=>(recP(b)?1:0)-(recP(a)?1:0)||rg(b)-rg(a))[0]||null; if(l2)l2.lead=true; } z.lead=false; put(g,{z,u:null});
+                undo=()=>{ take(g,g.roster.indexOf(z)); put(h,{z,u:null},i); if(l2)l2.lead=false; z.lead=wl; }; }
+              else { if(!seatRec(e,q))continue; z=(g.roster||[]).find(y=>y&&lc(y.name)===lc(q.p)); if(!z)continue; undo=()=>unseat(g,z); }
+              const D=[]; while(slack()<0||mc(g)>std){ const k=drawnAt(); if(k<0)break; D.push({k,t:take(g,k)}); }
+              if(slack()<0||mc(g)>std){ for(let a=D.length-1;a>=0;a--)put(g,D[a].t,D[a].k); undo(); x0++; continue; }
+              n++; for(const d of D){ if(typeof f.units==='number')f.units--; dropped++; gv++; } }
+            for(const {h,o} of SG){ if((h.roster||[]).some(z=>_seat910(z)&&recP(z)))continue; const Rg=h.roster||[]; if(o&&RF.indexOf(o)>=0)RF.splice(RF.indexOf(o),1);   /* not a formation of its own but the Core's: not one still short */
+              for(let i=Rg.length-1;i>=0;i--){ if(!_seat910(Rg[i]))continue; take(h,i); if(typeof f.units==='number')f.units--; dropped++; dr++; }
+              for(const y of Rg)if(y&&y.liaison&&(g.roster||[]).indexOf(y)<0)g.roster.push(y); h.roster=[]; }
+            if(n||gv||dr){ f.groups=f.groups.filter(h=>mc(h)>0); try{ window._reprice814(f); }catch(err){} }
+            if(n||x0||gv||dr)(r.info||(r.info={}))[side+'.c1475']=[n,x0,gv,dr].join('|'); };   /* placed, held out by the budget, the Core's drawn seats that gave way, a same-name formation's drawn seats that left */
           for(const e of ord){
             if(e.ah){ const g=e.g(); if(!g||done.has(g))continue; resv=Math.max(0,resv-bvZ((g.roster||[]).filter(z=>_seat910(z)&&recP(z)))); if(run+resv+bvOf(g)>B0){ const Rg=g.roster||[]; for(let i=Rg.length-1;i>=0&&run+resv+bvOf(g)>B0;i--){ const z=Rg[i]; if(!_seat910(z)||recP(z))continue; Rg.splice(i,1); if(Array.isArray(g.units)&&g.units.length>i)g.units.splice(i,1); else if(typeof g.units==='number')g.units--; if(typeof f.units==='number')f.units--; dropped++; } }
               if(run+resv+bvOf(g)<=B0||e.core||(g.roster||[]).some(z=>_seat910(z)&&recP(z))){ run+=bvOf(g); done.add(g); continue; }   /* an ad hoc formation's record people stay: the others waiting are held in resv */
@@ -38114,12 +38489,13 @@ window._fb3=function(){ try{ const o=D.forces&&D.forces.pipe_off; return !(o&&o.
                 else { AH.roster=snap.R; AH.units=snap.U; try{ Object.defineProperty(AH,'adhoc1314',{value:snap.A,writable:true,configurable:true,enumerable:false}); }catch(x){} AH.label=snap.L; AH.f727=snap.F; AH.formation=snap.fm; AH.formationId=snap.fi; f.groups=snap.G; f.units=snap.fu; extra=snap.ex; unf=snap.un; for(const z of (AH.roster||[]))if(z)z.lead=false; const S0=(AH.roster||[]).filter(_seat910); const l0=S0.slice().sort((a,b)=>(recP(b)?1:0)-(recP(a)?1:0)||rg(b)-rg(a))[0]; if(l0)l0.lead=true; try{ window._reprice814(f); }catch(x){} } }
               continue; }
             const was=!!e.g();
-            if(e.core&&was&&!e.full())for(const q of e.people){ if(seated(q.p)||mc(e.g())>=std)continue; seatRec(e,q); }   /* the Core's people the draw left out are seated again, first (RULINGS 1320) */
+            if(e.core&&was&&!e.full())for(const q of e.people){ if(c1475&&!core1475(q))continue; if(seated(q.p)||mc(e.g())>=std)continue; seatRec(e,q); }   /* the Core's people the draw left out are seated again, first (RULINGS 1320) */
             if(!e.core&&!e.full()){ if(!was){ for(const q of e.people)if(!seated(q.p))seatRec(e,q); }
               else if(run+(done.has(e.g())?0:bvOf(e.g()))<=B0)for(const q of e.people){ if(seated(q.p)||mc(e.g())>=std)continue; if(!seatRec(e,q))continue; const g1=e.g(), x=(g1.roster||[]).find(z=>z&&lc(z.name)===lc(q.p)); if(x&&run+bvOf(g1)>(+f.budget||0)+tol)unseat(g1,x); } }   /* a fielded formation takes back its people only where they fit */
             if(e.core&&e.g()&&CL&&lc(e.L)===lc(CL)){ const g=e.g(), MS=(((T().mseat814||{})[P0key||''])||[]).filter(s=>s&&lc(s.f)===lc(CL)).map(s=>lc(s.m));
               for(const z of (g.roster||[]))if(_seat910(z)){ const m=lc(z.machine), k=MS.findIndex(s=>m===s||m.indexOf(s+' ')===0||m.indexOf('('+s+')')>=0); if(k>=0)MS.splice(k,1); }
               for(const s of MS){ if(mc(g)>=std)break; const u=unitFor(s,''); const x=u&&mkSeat(u); if(!x)continue; x.recMach=true; const Rr=g.roster||(g.roster=[]), li=Rr.findIndex(y=>y&&y.liaison); Rr.splice(li<0?Rr.length:li,0,x); if(Array.isArray(g.units))g.units.push(u); else if(typeof g.units==='number')g.units++; if(typeof f.units==='number')f.units++; back++; try{ window._reprice814(f); }catch(err){} } }   /* print's listed machines of the Core */
+            if(c1475&&e.core&&was&&!e.multi&&e.g()&&!e.g().single911)comp1475(e);   /* RULINGS 1475 (not a label of several formations, nor a single machine) */
             if(e.core&&was&&!e.full()&&e.g()){ const g=e.g(); for(const q of Q17.values()){ if(mc(g)>=std)break; const nm=String(q[2]||'').trim(); if(!nm||!q[1]||(q[9]&&q[9]!=='Mech')||seated(nm)||CMP.some(y=>lc(y.p)===lc(nm))||(_c1418&&window._px1418(B0,sdL,nm,_c1418)))continue;   /* RULINGS 1418 C4: not another command's person */
                 if(!seatRec(e,{p:nm,m:String(q[1])}))continue; const x=(g.roster||[]).find(z=>z&&lc(z.name)===lc(nm)); if(x&&run+resv+bvOf(g)>B0)unseat(g,x); } }   /* a record person with no formation takes an open seat (S2): the Core's first, while the budget holds him */
             { const g0=e.g(); if(g0&&g0.conv1322&&!done.has(g0)){ resv=Math.max(0,resv-bvZ((g0.roster||[]).filter(z=>_seat910(z)&&recP(z)))); g0.conv1322=false; } }   /* RULINGS 1322: held in resv while ad hoc; not twice */
@@ -38221,7 +38597,7 @@ window._fb3=function(){ try{ const o=D.forces&&D.forces.pipe_off; return !(o&&o.
           for(const g of f.groups){ if(!(mc(g)>0)||g.adhoc1314||g.f727||!loose(g)||(g.roster||[]).some(z=>_seat910(z)&&recP(z)))continue; let nm=null;
             if(Array.isArray(sc)){ const w=sc.find(x=>!used.has(x)); if(w)nm=cap(w)+' '+NOUN; }
             else if(sc==='ord'||sc==='ordn'){ const L=sc==='ord'?ORD:ORDn; const i=L.findIndex(x=>!used.has(x)); if(i>=0)nm=(sc==='ord'?cap(L[i]):L[i])+' '+NOUN; }
-            else if(sc==='poss'){ const ld=(g.roster||[]).find(z=>_seat910(z)&&z.lead)||(g.roster||[]).find(_seat910); const sn=String((ld&&ld.name)||'').trim().split(/\s+/).pop(); if(sn)nm=sn+"'s "+NOUN; }
+            else if(sc==='poss'){ const ld=(g.roster||[]).find(z=>_seat910(z)&&z.lead)||(g.roster||[]).find(_seat910); const sn=_sur1494((ld&&ld.name)||''); if(sn)nm=sn+"'s "+NOUN; }
             if(!nm){ const F0=FL[g.formationId]||{}; const tn=String(F0.name||(g.formation?g.formation+' Lance':'')).trim(); if(tn)nm=clan?tn.replace(/ Lance$/,' Star'):(cs?tn.replace(/ Lance$/,' Level II'):tn); }
             if(!nm){ const us=(g.roster||[]).filter(_seat910).map(z=>uOf(z.machine)).filter(Boolean); const PREF=['recon-lance','fire-lance','striker-lance','pursuit-lance','hunter-lance','assault-lance','battle-lance','security-lance','support-lance'];
               for(const id of PREF){ if(us.length>=3&&FL[id]&&!unmet(id,us)){ g.formationId=id; g.formation=String(FL[id].name||'').replace(/ Lance$/,''); const tn=String(FL[id].name||''); nm=clan?tn.replace(/ Lance$/,' Star'):(cs?tn.replace(/ Lance$/,' Level II'):tn); break; } } }   /* its type read from its machines */
@@ -38472,6 +38848,13 @@ function _r833(k){ try{ const c=D.forces&&D.forces.engine_rules_r736; return typ
         const rg=u=>(typeof u.rung==='number')?u.rung:((typeof R190U==='object'&&R190U&&R190U.rankSen)?R190U.rankSen(f,u.rank):LAD.indexOf(w(u.rank)));
         const nm=u=>((u.rank||'')+' '+(u.name||'')).trim(), M=g=>(g.roster||[]).filter(x=>x&&x.machine&&!x.liaison);
         for(const g of f.groups){ const R=M(g), ld=R.find(x=>x.lead); if(!ld)continue;
+          if(typeof _r1476==='function'&&_r1476('c4')){   /* RULINGS 1476 c4 (his Desk p788 CC4 a; RULINGS 1477): where a record officer sits, no invented seat leads; an invented seat above the lead takes the rank below his */
+            const Rc=R.filter(u=>u.recorded&&!u.roster);
+            if(Rc.some(u=>rg(u)>=2)){ let top=Rc[0]; for(const u of Rc){ if(u===top)continue; if(rg(u)>rg(top)||(rg(u)===rg(top)&&window._nb839&&window._nb839(f,u,top)>0))top=u; }   /* among the record's people seniority decides, as before */
+              if(top!==ld){ const ro=g.roster; ro.splice(ro.indexOf(top),1); ro.splice(ro.indexOf(ld),0,top); ld.lead=false; top.lead=true; I[sd+'.lead1476']=(I[sd+'.lead1476']||0)+1; }
+              const t=Math.max(0,rg(top)-1), tr=LAD[Math.min(Math.max(0,Math.floor(t)),LAD.length-1)];
+              for(const u of R){ if(u===top||u.recorded||!(rg(u)>rg(top))||!tr)continue; const was=nm(u); u.rank=tr; if(typeof u.rung==='number')u.rung=Math.floor(t); if(f.commander===was)f.commander=nm(u); I[sd+'.inv1476']=(I[sd+'.inv1476']||0)+1; }
+              continue; } }
           if(_r833('inv')&&!ld.recorded){ const li=LAD.indexOf(w(ld.rank)); if(li>0)for(const u of R){ if(u===ld||u.recorded)continue; const ui=LAD.indexOf(w(u.rank)); if(ui>li){ const was=nm(u); u.rank=LAD[li-1]; if(typeof u.rung==='number')u.rung=li-1; if(f.commander===was)f.commander=nm(u); I[sd+'.inv833']=(I[sd+'.inv833']||0)+1; } } }
           if(_r833('lead')){ let top=ld; for(const u of R){ if(u===top)continue; const a=rg(u), b=rg(top); if(a>b||(a===b&&window._nb839&&window._nb839(f,u,top)>0)||(a===b&&!(window._nb839&&window._nb839(f,u,top))&&u.recorded&&!top.recorded))top=u;   /* R839 CS1: the numeral first */ }
             if(top!==ld&&(!top.recorded||rg(top)>=2)){ const ro=g.roster; ro.splice(ro.indexOf(top),1); ro.splice(ro.indexOf(ld),0,top); ld.lead=false; top.lead=true; I[sd+'.lead833']=(I[sd+'.lead833']||0)+1; } } }
@@ -39423,9 +39806,12 @@ window._rk1416=function(r){ if(!r||r.fail||!r.forces)return 0; let n=0; const LR
       const ix=w=>{ const i=L.indexOf(String(w||'')); return i; };
       let MB1402=null; try{ const k1402=Object.keys(r.plan724||{}).find(k=>{ const P=r.plan724[k]; return P&&P.identity&&P.identity.side===sd; }); MB1402=k1402&&typeof _T911==='function'?((_T911().fmember911||{})[k1402]||null):null; }catch(e){ MB1402=null; }   /* RULINGS 1402 (his Desk p713 O2 note): a formation whose members' ranks he gives keeps them */
       const lk1402=g=>String(g.f727||(g.lab775&&g.lab775.was)||g.label||'').toLowerCase().replace(/’/g,"'").replace(/\s+/g,' ').trim();
+      let cap1495=99; try{ if(typeof _r1495==='function'&&_r1495('rk')){ const id=window._rid676&&window._rid676(r), e=id&&typeof _aRec==='function'?_aRec(id):null;   /* RULINGS 1495 (his chat, 31 Dec: Icar ranks 'cap at record size'): the shape no higher than the side's size in the record, as F7 caps the commander's formation */
+          if(e){ const sl=_sd712(e,sd==='attacker'?r.attacker:r.defender,sd), sz=String((_aTags(e)||{})['s'+sl]||'').toLowerCase(), CP={lance:2,star:2,'level ii':2,company:3,trinary:3,binary:3,'level iii':3,battalion:4,cluster:4,'level iv':4}; if(CP[sz]!=null)cap1495=CP[sz]; } } }catch(e){}
       f.groups.forEach((g,gi)=>{ const S=(g.roster||[]).filter(z=>z&&z.machine&&!z.liaison); if(S.length<2)return; if(MB1402&&MB1402[lk1402(g)])return; const lead=S.find(z=>z.lead)||S[0];
         const rg=z=>/^cadet\b/i.test(String(z.rank||'').trim())?-1:(z.rung!==null&&z.rung!==undefined&&z.rung!==''&&isFinite(+z.rung))?+z.rung:ix(z.rank); let lr=rg(lead); if(!(lr>=2))return;
-        let sh=lr>=5?C.regiment:(lr>=4?C.battalion:(lr>=3?C.company:C.line)); if(lr<3&&C.line_by_ladder&&C.line_by_ladder[f.ladderKey||f.ladder||cu])sh=C.line_by_ladder[f.ladderKey||f.ladder||cu];
+        const ls=Math.min(lr,cap1495); if(ls<lr)(r.info||(r.info={}))[sd+'.rk1495']=cap1495;
+        let sh=ls>=5?C.regiment:(ls>=4?C.battalion:(ls>=3?C.company:C.line)); if(ls<3&&C.line_by_ladder&&C.line_by_ladder[f.ladderKey||f.ladder||cu])sh=C.line_by_ladder[f.ladderKey||f.ladder||cu];
         if(!Array.isArray(sh))return; const R=window._rng676(window._h676(String(seed||0)+'|'+sd+'|'+gi+'|s7r'));
         /* RULINGS 1323 (his chat, 14 Dec): a half rung (0.5, 1.5, 2.5, 3.5) rolls 1D6 and rounds up on 6 or more, else down; +1 for a command formation,
            first in its echelon (a company's command lance, a battalion's, a regiment's), +1 for a Veteran or Elite formation */
@@ -40212,14 +40598,14 @@ function _ch1408(r,ch){ try{ const YR=((((R190U.db()||{}).r618||{}).nm1408||{}).
 /* RULINGS 1422 (his Desk p735 Q3 a): a formation-table row keyed '#1', '#2' ... (no print name) is named by the type its machines meet, as a drawn formation */
 { const _s1422=solve; solve=_PIPE.wrap('L1422',solve,function(){ const r=_s1422.apply(this,arguments); try{ if(r&&!r.fail&&r.forces){ const RL=(D.oob||{}).rules||{}, FL=RL.formations||{}, PREF=['recon-lance','fire-lance','striker-lance','pursuit-lance','hunter-lance','assault-lance','battle-lance','security-lance','support-lance'];
   const U=(window.__TACGEN_SIDECAR&&window.__TACGEN_SIDECAR.db&&window.__TACGEN_SIDECAR.db.units)||[], M=new Map(U.map(u=>[u.name,u]));
-  for(const sd of ['attacker','defender']){ const f=r.forces[sd]; if(!f||!f.groups)continue; for(const g of f.groups){ const L=String(g.label||'').trim(); if(!/^(Elements of (the )?)?#\d+$/.test(L))continue;
+  for(const sd of ['attacker','defender']){ const f=r.forces[sd]; if(!f||!f.groups)continue; for(const g of f.groups){ const L00=String(g.label||'').trim(), m83=(typeof _r1483==='function'&&_r1483('k5'))?/^((?:Elements of (?:the )?)?#\d+), (.+)$/.exec(L00):null, anc83=m83?m83[2]:'', L=m83?m83[1]:L00; if(!/^(Elements of (the )?)?#\d+$/.test(L))continue;   /* RULINGS 1483 (his Desk p798 K5 a): '#1, <ancestry>' keeps the ancestry */
     const P=(g.roster||[]).filter(z=>z&&z.machine&&!z.liaison).map(z=>({unit:M.get(z.machine)})).filter(e=>e.unit); let tid=null;
     if(P.length>=3)for(const id of PREF){ try{ if(!((window.OOBFORMATION.report(RL,id,P,P.length)||{}).unmet||[]).length){ tid=id; break; } }catch(e){} }
     if(tid&&FL[tid]){ g.formation=String(FL[tid].name||'').replace(/ Lance$/,''); g.formationId=tid; g.co=FL[tid].co||g.co; g.as=FL[tid].as||g.as; }
     try{ Object.defineProperty(g,'key1422',{value:L.replace(/^Elements of (the )?/,''),writable:true,configurable:true,enumerable:false}); }catch(e){}
     const en=g.echelonName||(g.echelon==='star'?'Star':'Lance'); if(!g.echelonName&&g.echelon==='star')g.echelonName='Star';   /* RULINGS 1430 (his Desk p743 S1 note): a Clan side's unnamed Star is named as a drawn Star */
     const nm=(tid&&FL[tid]&&FL[tid].name)?(en==='Lance'?String(FL[tid].name):String(FL[tid].name).replace(/ Lance$/,' '+en)):((g.formation?g.formation+' ':'')+en);
-    g.label=(P.length<=2)?'Elements of the '+nm:null; } } } }catch(e){} return r; }); }   /* two seats or fewer: elements of it, as RULINGS 1164 E4's lances */
+    g.label=(P.length<=2)?'Elements of the '+nm+(anc83?', '+anc83:''):(anc83?nm+', '+anc83:null); } } } }catch(e){} return r; }); }   /* two seats or fewer: elements of it, as RULINGS 1164 E4's lances */
 /* RULINGS 1448 (his Desk p770 X3 b, his wording): where a LAM is seated, an Instructor's note naming the rules for its
    conversion and flight. Sub-switch lm. */
 { const _s1448=solve; solve=function(){ const r=_s1448.apply(this,arguments);
@@ -40227,6 +40613,65 @@ function _ch1408(r,ch){ try{ const YR=((((R190U.db()||{}).r618||{}).nm1408||{}).
         for(const sd of ['attacker','defender']){ const f=r.forces[sd]; for(const g of ((f&&f.groups)||[]))for(const z of ((g&&g.roster)||[]))if(z&&/\bLAM\b/.test(String(z.machine||'')))lam=true; }
         if(lam)r.unmet.push({slot:'lam1448',lam1448:true,why:'For LAM conversion and flight, Interstellar Operations: Alternate Eras pp. 99–109'}); } }catch(e){}
     return r; }; }
+
+/* RULINGS 1480 (his Desk p793 B3 a): Align keeps the player's forces. An aligned sheet's pins carry the sheet it came from (alo,
+   its seed; ala, the pins Align set): that sheet is solved again, and each side whose command, budget and Scale are unchanged
+   fields that sheet's forces; a side whose record forces need otherwise is drawn as aligned. Outermost, so both sheets are whole. */
+{ const _s1480=solve; solve=function(p,s,st){
+    if(!p||p.alo==null||!p.ala||typeof _r1480!=='function'||!_r1480('kf'))return _s1480(p,s,st);
+    const P1=Object.assign({},p); delete P1.alo; delete P1.ala; const r1=_s1480(P1,s,st);
+    if(!r1||r1.fail||!r1.forces)return r1;
+    let r0=null; try{ const P0=Object.assign({},P1); for(const k of String(p.ala).split(';'))delete P0[k]; delete P0._align583; r0=_s1480(P0,(+p.alo)>>>0,Object.assign({},st)); }catch(e){ r0=null; }
+    let kept=0;
+    if(r0&&!r0.fail&&r0.forces)for(const s1 of ['attacker','defender']){ const c=r1[s1], s0=r0.attacker===c?'attacker':(r0.defender===c?'defender':null); if(!s0)continue;
+      const u0=(r0.units||{})[s0]||{}, u1=(r1.units||{})[s1]||{}, f0=r0.forces[s0], f1=r1.forces[s1];
+      if(!f0||!f1||String(u0.name||'')!==String(u1.name||'')||+f0.budget!==+f1.budget||+r0.scale!==+r1.scale)continue;
+      r1.forces[s1]=f0; kept++; }
+    try{ (r1.info||(r1.info={})).kept1480=kept; }catch(e){}
+    return r1; }; }
+
+/* RULINGS 1483 (his Desk p798 K3 a, K4 a): a print label headed by a command echelon (company, battalion, Binary, Trinary) or a command's
+   own name (db.r618.anc1483, data/ancestry-labels.csv) is the formation's ancestry, not its name: below full 'Elements of <label>', full
+   'Ad hoc [Reinforced] [type] <noun>, <label>' (his 14 Dec ad hoc labels; the type, the first CamOps type the group meets, three or more).
+   Outermost, so it reads the labels as every other step leaves them. Sub-switch k3. */
+{ const _s1483=solve; solve=function(p,s,st){ const r=_s1483(p,s,st);
+  try{ if(!r||r.fail||!r.forces||typeof _r1483!=='function'||!_r1483('k3'))return r; const DB=(typeof R190U==='object'&&R190U.db)?(R190U.db()||{}):{}, A=(DB.r618||{}).anc1483; if(!A)return r;
+    const RL=(D.oob||{}).rules||{}, FL=RL.formations||{}, PREF=['recon-lance','fire-lance','striker-lance','pursuit-lance','hunter-lance','assault-lance','battle-lance','security-lance','support-lance'];
+    const U=(window.__TACGEN_SIDECAR&&window.__TACGEN_SIDECAR.db&&window.__TACGEN_SIDECAR.db.units)||[], M=new Map(U.map(u=>[u.name,u])); let n=0;
+    for(const sd of ['attacker','defender']){ const f=r.forces[sd]; if(!f||!f.groups)continue; const clan=String(f.culture||'').toLowerCase()==='clan';
+      for(const g of f.groups){ const L0=String(g.label||'').trim(); if(!L0||/^(Elements of|Ad hoc) /.test(L0))continue; const head=L0.split(',')[0].replace(/\u2019/g,"'").trim(); if(!A[head])continue;
+        const Z=(g.roster||[]).filter(z=>z&&z.machine&&!z.liaison), k=Z.length; if(!k)continue;
+        const noun=g.echelonName||(clan?'Star':'Lance'), std=({'Lance':4,'Star':5,'Nova':5,'Level II':6,'Century':5})[noun]||4;
+        if(k<std){ g.label='Elements of '+L0; n++; continue; }
+        let tw=''; const P=Z.map(z=>({unit:M.get(z.machine)})).filter(e=>e.unit);
+        if(P.length>=3)for(const id of PREF){ try{ if(!((window.OOBFORMATION.report(RL,id,P,P.length)||{}).unmet||[]).length){ tw=String((FL[id]||{}).name||'').replace(/ Lance$/,''); break; } }catch(e){} }
+        g.label='Ad hoc '+(k>std?'Reinforced ':'')+(tw?tw+' ':'')+noun+', '+L0; n++; } }
+    if(n)(r.info||(r.info={})).a1483=n; }catch(e){} return r; }; }
+
+/* RULINGS 1495 (his Desk p805, 31 Dec 2026): last of the solve, labels only. S1 and his note: a formation with no print name and no
+   type (its label the bare echelon, 'Star') that holds the side's commander is its Command formation ('Command Star'); any other takes
+   the first type its machines meet, Support where nothing else is (Support has no requirements, CamOps p. 66). S3: where two of a side's
+   formations would read the same, each takes its lead's surname first ('Flannery's Recon Lance', as Baldur 3029 prints them). Sub-switches s1, s3. */
+{ const _s1495=solve; solve=function(){ const r=_s1495.apply(this,arguments); try{ if(r&&!r.fail&&r.forces&&typeof _r1495==='function'&&_r1495()){
+    const RL=(D.oob||{}).rules||{}, FL=RL.formations||{}, PREF=['recon-lance','fire-lance','striker-lance','pursuit-lance','hunter-lance','assault-lance','battle-lance','security-lance','support-lance'];
+    const U=(window.__TACGEN_SIDECAR&&window.__TACGEN_SIDECAR.db&&window.__TACGEN_SIDECAR.db.units)||[], M=new Map(U.map(u=>[u.name,u]));
+    const seat=z=>z&&z.machine&&!z.liaison, lc=v=>String(v||'').toLowerCase().replace(/\u2019/g,"'").trim(), BARE=['lance','star','level ii','century'], I=r.info||(r.info={});
+    for(const sd of ['attacker','defender']){ const f=r.forces[sd]; if(!f||!f.groups)continue; const CO=String(f.commander||'').trim(), clan=lc(f.culture)==='clan';
+      if(_r1495('s1'))for(const g of f.groups){ if(g.formationId||g.formation||g.cmdLevel||g.lat666)continue; const L=lc(g.label);   /* a Keshik's: 'Keshik Command Star' (R829) */ if(L&&BARE.indexOf(L)<0)continue; if(!L&&!g.echelonName)continue;
+        const Z=(g.roster||[]).filter(seat); if(Z.length<3)continue;
+        const hasCO=!!CO&&Z.some(z=>CO===(String(z.rank||'')+' '+String(z.name||'')).trim()); let tid=hasCO?'command-lance':null;
+        const P=Z.map(z=>({unit:M.get(z.machine)})).filter(e=>e.unit);
+        if(!tid)for(const id of PREF){ try{ if(!((window.OOBFORMATION.report(RL,id,P,P.length)||{}).unmet||[]).length){ tid=id; break; } }catch(e){} }
+        if(!tid)tid='support-lance';
+        const F0=FL[tid]||{}; if(!g.echelonName)g.echelonName=L?String(g.label).trim():(clan?'Star':'Lance'); g.label=null; g.formationId=tid; g.formation=String(F0.name||'').replace(/ Lance$/,'');
+        if(F0.co!=null)g.co=F0.co; if(F0.as!=null)g.as=F0.as; I[sd+'.s1_1495']=tid; }
+      if(_r1495('s3')){ const key=g=>{ if(g.lat666||(g.cmdLevel&&/command/i.test(String(g.formation||''))))return null; const L=String(g.label||'').trim();
+          if(L)return /^(Elements of|Ad hoc|Attached|A single|Two )/i.test(L)?null:lc(L); const k=lc([g.keshik?'keshik':'',g.pre663,g.formation,g.echelonName].filter(Boolean).join(' ')); return k||null; };
+        const C=new Map(); for(const g of f.groups){ const k=key(g); if(!k)continue; if(!C.has(k))C.set(k,[]); C.get(k).push(g); }
+        for(const [k,G] of C){ if(G.length<2)continue; const S=G.map(g=>{ const ld=(g.roster||[]).find(z=>seat(z)&&z.lead)||(g.roster||[]).find(seat); return _sur1494((ld&&ld.name)||''); });
+          if(S.some(x=>!x)||new Set(S.map(lc)).size<S.length)continue;   /* a lead with no name, or two of one surname: left as they are */
+          G.forEach((g,i)=>{ const p=S[i].charAt(0).toUpperCase()+S[i].slice(1)+"'s"; if(String(g.label||'').trim())g.label=p+' '+String(g.label).trim(); else g.poss1495=p; });
+          I[sd+'.s3_1495']=(I[sd+'.s3_1495']||0)+G.length; } } } } }catch(e){ try{ (r.info||(r.info={})).e1495=String(e).slice(0,120); }catch(x){} } return r; }; }
 /* ================= THE DEPLOYMENT PLATE =================
    ROUND 47N. The map diagram, ported from `_stage/mapview/render_sheet.py`,
    `geometry.py` and `arrange.py` so the tool draws exactly what the mockups
